@@ -1,0 +1,124 @@
+<template>
+  <link rel="stylesheet" href="assets/kit.css" />
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+    .h-line {
+      position: absolute;
+      left: 120px;
+      white-space: nowrap;
+      font-stretch: 75%;
+      line-height: 1;
+    }
+    .h-big {
+      font-size: 196px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .h-mid {
+      font-size: 96px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+    .w {
+      display: inline-block;
+    }
+    #h-l1 { top: 312px; }
+    #h-l2 { top: 544px; }
+    #h-l3 { top: 648px; }
+    #h-l4 { top: 756px; font-size: 150px; }
+    #h-ring {
+      position: absolute;
+      left: 290px;
+      top: 930px;
+      width: 500px;
+      height: 500px;
+    }
+    #h-ring svg {
+      position: absolute;
+      inset: 0;
+    }
+    #h-num {
+      position: absolute;
+      left: 0;
+      top: 196px;
+      width: 500px;
+      text-align: center;
+    }
+    #h-cap {
+      position: absolute;
+      left: 0;
+      top: 128px;
+      width: 500px;
+      text-align: center;
+    }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1080" data-height="1920">
+    <div class="k" style="position: absolute; inset: 0">
+    <div class="k-stage"></div>
+    <div id="h-l1" class="h-line h-big"><span class="k-signal">3</span> errores</div>
+    <div id="h-l2" class="h-line h-mid">
+      <span class="w" id="h-w1">que</span> <span class="w" id="h-w2">tu</span>
+      <span class="w" id="h-w3">cliente</span> <span class="w" id="h-w4">ve</span>
+    </div>
+    <div id="h-l3" class="h-line h-mid">
+      <span class="w" id="h-w5">en</span> <span class="w" id="h-w6">los</span>
+      <span class="w" id="h-w7">primeros</span>
+    </div>
+    <div id="h-l4" class="h-line h-big"><span class="k-signal">3</span> segundos</div>
+    <div id="h-ring" data-layout-allow-overlap>
+      <svg width="500" height="500" viewBox="0 0 500 500">
+        <circle cx="250" cy="250" r="226" fill="none" stroke="rgba(239,241,243,0.16)" stroke-width="16" />
+        <circle id="h-arc" cx="250" cy="250" r="226" fill="none" stroke="#e0401f" stroke-width="16" pathLength="100" transform="rotate(-90 250 250)" style="stroke-dasharray: 100 120; stroke-dashoffset: 100" />
+      </svg>
+      <div id="h-num" class="k-ring__num">0,0 s</div>
+      <div id="h-cap" class="k-mono k-dimtext">primer vistazo</div>
+    </div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const tl = gsap.timeline({ paused: true });
+      const num = document.querySelector("#h-num");
+      const clock = { v: 0 };
+      tl.fromTo(
+        ["#h-w1", "#h-w2", "#h-w3", "#h-w4"],
+        { opacity: 0, filter: "blur(6px)" },
+        { opacity: 1, filter: "blur(0px)", duration: 0.13, stagger: 0.067, ease: "power4.out" },
+        0.45,
+      );
+      tl.fromTo(
+        ["#h-w5", "#h-w6", "#h-w7"],
+        { opacity: 0, filter: "blur(6px)" },
+        { opacity: 1, filter: "blur(0px)", duration: 0.13, stagger: 0.067, ease: "power4.out" },
+        0.95,
+      );
+      tl.fromTo("#h-l4", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "expo.out" }, 1.25);
+      tl.to("#h-arc", { strokeDashoffset: 0, duration: 2.0, ease: "none", autoRound: false }, 0.2);
+      tl.fromTo(
+        clock,
+        { v: 0 },
+        {
+          v: 3,
+          duration: 2.0,
+          ease: "none",
+          onUpdate: () => {
+            num.textContent = clock.v.toFixed(1).replace(".", ",") + " s";
+          },
+        },
+        0.2,
+      );
+      tl.set("#h-num", { color: "#EFF1F3" }, 0);
+      tl.set("#h-num", { color: "#e0401f" }, 2.2);
+      tl.to(
+        ["#h-l1", "#h-l2", "#h-l3", "#h-l4", "#h-ring"],
+        { opacity: 0, filter: "blur(8px)", duration: 0.13, stagger: 0.02, ease: "power3.in" },
+        2.42,
+      );
+      window.__timelines["hook"] = tl;
+    })();
+  </script>
+</template>

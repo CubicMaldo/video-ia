@@ -1,0 +1,57 @@
+<template>
+  <link rel="stylesheet" href="assets/kit.css" />
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+    .h-line {
+      position: absolute;
+      left: 120px;
+      white-space: nowrap;
+      font-stretch: 75%;
+      line-height: 1;
+    }
+    .h-big {
+      font-size: 180px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .h-mid {
+      font-size: 96px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+    .w {
+      display: inline-block;
+    }
+    #h-l2 .w, #h-l3 .w {
+      opacity: 0;
+    }
+    #h-l1 { top: 340px; }
+    #h-l2 { top: 580px; }
+    #h-l3 { top: 690px; }
+    #h-tag { position: absolute; left: 120px; top: 1000px; opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1080" data-height="1920">
+    <div class="k" style="position: absolute; inset: 0">
+      <div class="k-stage"></div>
+      <div id="h-l1" class="h-line h-big"><span class="w k-signal" id="h-w1">Hook</span> <span class="w" id="h-w2">corto</span></div>
+      <div id="h-l2" class="h-line h-mid"><span class="w" id="h-w3">que</span> <span class="w" id="h-w4">se</span> <span class="w" id="h-w5">lee</span></div>
+      <div id="h-l3" class="h-line h-mid"><span class="w" id="h-w6">sin</span> <span class="w" id="h-w7">audio</span></div>
+      <div id="h-tag" class="k-tag k-tag--signal">promesa del video</div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#h-l1", { scale: 1.04 }, { scale: 1, duration: 0.5, ease: "expo.out", transformOrigin: "0 50%" }, 0);
+      K.words(tl, ["#h-w3", "#h-w4", "#h-w5"], 0.5);
+      K.words(tl, ["#h-w6", "#h-w7"], 0.9);
+      K.popIn(tl, "#h-tag", 1.3);
+      K.blurOut(tl, ["#h-l1", "#h-l2", "#h-l3", "#h-tag"], 2.82, { stagger: 0.02, duration: 0.13 });
+      window.__timelines["hook"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,17 @@
+{
+  "duration": __D__,
+  "maxGap": 1.5,
+  "cues": [
+    { "id": "hook-open", "at": 0.0, "sfx": "impacts/hits/soft-cinematic-impact_10342426.mp3", "as": "impact-soft.mp3", "vol": 0.8, "track": 12, "dur": 2.5, "fade": 0.8 },
+    { "id": "hook-w1", "at": 0.5, "sfx": "ui/tick_001.wav", "as": "tick.wav", "vol": 0.6 },
+    { "id": "hook-w2", "at": 0.9, "sfx": "ui/tick_001.wav", "as": "tick.wav", "vol": 0.6 },
+    { "id": "hook-tag", "at": 1.3, "sfx": "ui/pop/pop-01-wav_b71550f1.mp3", "as": "pop-a.mp3", "vol": 0.6 },
+    { "id": "hook-out", "at": 2.85, "sfx": "whooshes/swipe-whoosh_b7ae7822.mp3", "as": "whoosh-swipe.mp3", "vol": 0.8, "align": "peak" },
+    { "id": "body-hit", "at": 4.2, "sfx": "impacts/cinematic/ambient-hits-ambient-hit_699e9033.mp3", "as": "hit-ambient.mp3", "vol": 0.8, "track": 12 },
+    { "id": "body-box", "at": 5.0, "sfx": "ui/tick_001.wav", "as": "tick.wav", "vol": 0.7 },
+    { "id": "body-marker", "at": 5.2, "sfx": "ui/pop/pop-02-wav_d2d7debd.mp3", "as": "pop-b.mp3", "vol": 0.7 },
+    { "id": "body-note", "at": 5.4, "sfx": "ui/pop/pop-01-wav_b71550f1.mp3", "as": "pop-a.mp3", "vol": 0.6 },
+    { "id": "payoff-in", "at": __PAYOFF_START__, "sfx": "whooshes/deep-whoosh-1_eab8a6e2.mp3", "as": "whoosh-deep.mp3", "vol": 0.75, "track": 12, "align": "peak" },
+    { "id": "payoff-cta", "at": __CTA_AT__, "sfx": "impacts/hits/soft-cinematic-impact_10342426.mp3", "as": "impact-soft.mp3", "vol": 0.9, "dur": 2.7, "fade": 1.5 }
+  ]
+}

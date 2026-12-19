@@ -1,0 +1,18 @@
+SFX usados (generado por sfx-cues.mjs; no editar a mano)
+
+Inventario completo:
+- impacts/hits/soft-cinematic-impact_10342426.mp3 | CC0 | Rizzard | https://freesound.org/people/Rizzard/sounds/560156
+- ui/tick_001.wav | CC0 | Kenney | -
+- ui/pop/pop-01-wav_b71550f1.mp3 | CC0 | MATRIXXX_ | https://freesound.org/people/MATRIXXX_/sounds/506546
+- impacts/impact_deep.wav | generated | - | -
+- whooshes/swipe-whoosh_b7ae7822.mp3 | CC0 | qubodup | https://freesound.org/people/qubodup/sounds/60007
+- impacts/cinematic/ambient-hits-ambient-hit_699e9033.mp3 | CC0 | waveplaySFX | https://freesound.org/people/waveplaySFX/sounds/529139
+- ui/click_002.wav | CC0 | Kenney | -
+- ui/pop/pop-02-wav_d2d7debd.mp3 | CC0 | MATRIXXX_ | https://freesound.org/people/MATRIXXX_/sounds/506545
+- whooshes/swosh-swoosh-whoosh-air-sound-free-high-_f1dc6045.mp3 | CC0 | qubodup | https://freesound.org/people/qubodup/sounds/60026
+- whooshes/deep-whoosh-1_eab8a6e2.mp3 | CC0 | Kinoton | https://freesound.org/people/Kinoton/sounds/351256
+- whooshes/whoosh/slide-whoosh_06f1cccc.mp3 | CC0 | Mountain_Man | https://freesound.org/people/Mountain_Man/sounds/405456
+- impacts/cinematic/low-impact-wav_a48224d6.mp3 | CC0 | AudioPapkin | https://freesound.org/people/AudioPapkin/sounds/430978
+- impacts/hits/dull-decompression-punch-impact-explodes_0d3d3638.mp3 | CC0 | qubodup | https://freesound.org/people/qubodup/sounds/71274
+- ui/click_001.wav | CC0 | Kenney | -
+- risers/riser_short.wav | generated | - | -

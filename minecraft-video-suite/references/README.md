@@ -1,0 +1,29 @@
+# Referencias Visuales (`references/`)
+
+Base visual real usada para fijar el sistema **v2 — Minecraft Native Motion** ([mc-animation-patterns.md](mc-animation-patterns.md)) y diseñar plantillas en **EffectCraft / FigCraft** dentro de `assets/hud-templates/`.
+
+## Referencias guardadas — `ccLeaf` (`references/ccleaf/`)
+
+| Archivo | Origen / URL | Fecha | Qué aporta al sistema base |
+| :--- | :--- | :--- | :--- |
+| [01-mcicons-vault.png](ccleaf/01-mcicons-vault.png) | `app.ccleaf.com/mcicons/minecraft-assets` | 2026-12-18 | Organización en 11 carpetas Minecraft y presentación de sprites pixel-art nítidos (`nearest-neighbor`) con alto contraste sobre fondo oscuro |
+| [02-animations-minecraft-top.png](ccleaf/02-animations-minecraft-top.png) | `app.ccleaf.com/animations` (`Minecraft`) | 2026-12-18 | **B1** Bow Crafting (grilla **3×3 GUI biselado vanilla** `#8B8B8B`, título dorado con sombra dura, bow grande flotando), **A1** Deep Dark Echo Shard (fondo teal difuminado + pixel cyan + ítem inclinado), **A5** 3D Player Showcase (*corner brackets*), **C1** Mob vs Mob Clash (split vertical con marcador `7\|3`) |
+| [03-animations-minecraft-grid.png](ccleaf/03-animations-minecraft-grid.png) | `app.ccleaf.com/animations` (`Minecraft`, scroll) | 2026-12-18 | **A4** Mob Stats Polaroid (foto inclinada + marco claro mate + stats flotando al lado), **D1** Ancient City Location Title (pixel cyan flotando **sin caja** + subtítulo espaciado), **C3** Gapple Counter (**cero caja**, manzana + `+64` flotando), **D2** Player Nametag (flecha roja curva + tag oscuro translúcido vanilla), **C2** Tier List madera/inventario |
+| [04-editor-deep-dark-showcase.png](ccleaf/04-editor-deep-dark-showcase.png) | `app.ccleaf.com/animations/790/...` | 2026-12-18 | Animación *scramble/cipher* de 4 s sincronizada con pista de SFX dedicada (waveform al arranque) y controles separados (`Colors`, `Text`, `Media`, `Values`) |
+| [05-animations-for-you.png](ccleaf/05-animations-for-you.png) | `app.ccleaf.com/animations` (`For you`) | 2026-12-18 | Referencias adicionales: plan en mapa 3 pasos, slots de objetivo (`BASE #10`), timer 3D, nametag con flecha roja y libro abierto de stats |
+
+## Referencias pendientes — `@SpeedSilver`
+
+Cuando se quiera alinear también el pacing/edición narrativa con `@SpeedSilver`, agrega 2–3 capturas propias aquí:
+
+| Archivo | Video / URL | Timestamp | Qué observar (pacing, color, HUD, 3D, SFX) |
+| :--- | :--- | :--- | :--- |
+| [speedsilver-sword4000-style.md](speedsilver-sword4000-style.md) | 9 videos: SpeedSilver `s1ZCQMiXBhw` `KnlAF_djhdc` `eKKaWAHKvoU` `cc5ng3CCd5A` · Sword4000 `TS1A7gCl6eQ` `1IW-8X27IWk` `Vge-ohrqlW0` | Intros 0–30 s + barridos; 2ª pasada: 40 videos (metadatos, miniaturas, 37 transcripciones) y 9 completos | Tráilers 3D medidos, 31 patrones de MG con timestamps, plantillas de arranque, miniaturas por tipo y vistas, hooks por era, narración en off vs en vivo, corte respecto a la palabra, comedia verbal y visual, cortes y loudness medidos, cama musical, estructura del video largo |
+| [speedsilver-sword4000/3d/](speedsilver-sword4000/3d/) | 22 frames de tráilers y renders (`ss-` SpeedSilver, `sw-` Sword4000) | En el nombre (`0m04s`) | Encuadre, luz, poses y rigs para `mc-blender-cinematic` |
+| [speedsilver-sword4000/mg/](speedsilver-sword4000/mg/) | 47 frames de motion graphics (20 nuevos `ss-mg_*`) | En el nombre | Mapa, tarjetas colgadas, calendario, receta, roster, contador, botón Difficulty, tarjeta de evento, suscripción animada, sponsor en cuadro, subtítulos (`C6`, `C7`, `D6`, `D7`, `D9`, `D10`, `E1`–`E6`, `E10`–`E12`) |
+| [speedsilver-sword4000/humor/](speedsilver-sword4000/humor/) | 4 frames de comedia visual | En el nombre | Viñeta extra en tarjeta, subtítulo de amenaza, reacción sin tratamiento |
+| [speedsilver-sword4000/thumbs/](speedsilver-sword4000/thumbs/) | 12 miniaturas con vistas en el nombre + 3 mosaicos de los 40 videos | Año y vistas en el nombre | Tipos de miniatura y contraejemplos |
+| [dimaxxing-style.md](dimaxxing-style.md) | @dimaxxing (66 videos, muestra de 10) y @dimaxxed (3) | Canal completo + intros 0–60 s | Miniaturas por tipo y vistas, fórmula de hook, 12 mecánicas de comedia verbal y 10 técnicas de comedia visual, cortes y palabras/min medidos, loudness y cama musical, censo de 231 temas, stack de mods de look y sonido |
+| [dimaxxing/frames/](dimaxxing/frames/) · [dimaxxing/thumbs/](dimaxxing/thumbs/) | 44 frames (`dx-`, `dx-humor_`, `dxd-`) y 18 miniaturas | En el nombre | Zooms, GUI nativa, bingo, comentarios, tarjetas de capítulo; mosaicos de miniaturas por fecha |
+
+Los frames son de videos de terceros: se usan solo como referencia local, están en `.gitignore` y no se copian a plantillas ni exports.

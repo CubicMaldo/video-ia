@@ -1,0 +1,8 @@
+{
+  "Tag": "HOSTILE MOB",
+  "Mob Name": "CREEPER",
+  "Stat 1": "HEALTH        20 HP",
+  "Stat 2": "MAX DAMAGE    43 (CLOSE)",
+  "Stat 3": "FUSE TIMER    30 TICKS",
+  "Mob Image": "c:\\Users\\Maldonado\\Documents\\Projects\\video-ia\\minecraft-video-suite\\assets\\hud-templates\\_sprites\\creeper_portrait.png"
+}

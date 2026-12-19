@@ -1,0 +1,146 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "Bricolage";
+      src: url("assets/fonts/BricolageGrotesque-Var.ttf") format("truetype");
+      font-weight: 200 800;
+      font-stretch: 75% 100%;
+    }
+    @font-face {
+      font-family: "JBMono";
+      src: url("assets/fonts/JetBrainsMono-400.woff2") format("woff2");
+      font-weight: 400;
+    }
+    #root {
+      --paper: #eeebe4;
+      --ink: #151515;
+      --accent: #e3412b;
+      position: absolute;
+      inset: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Bricolage", sans-serif;
+      overflow: hidden;
+    }
+    .h-line {
+      position: absolute;
+      left: 120px;
+      white-space: nowrap;
+      font-stretch: 75%;
+      line-height: 1;
+    }
+    .h-big {
+      font-size: 172px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .h-mid {
+      font-size: 84px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+    .acc {
+      color: var(--accent);
+    }
+    .w {
+      display: inline-block;
+    }
+    #h-l1 { top: 330px; }
+    #h-l2 { top: 548px; }
+    #h-l3 { top: 648px; }
+    #h-l4 { top: 752px; font-size: 140px; }
+    #h-timer {
+      position: absolute;
+      left: 120px;
+      top: 1000px;
+      width: 420px;
+    }
+    #h-count {
+      font-family: "JBMono", monospace;
+      font-size: 64px;
+      line-height: 1;
+      padding: 22px 34px;
+      border: 4px solid var(--ink);
+      border-radius: 999px;
+      display: inline-block;
+    }
+    #h-track {
+      margin-top: 28px;
+      width: 420px;
+      height: 10px;
+      background: rgba(21, 21, 21, 0.12);
+    }
+    #h-fill {
+      width: 100%;
+      height: 100%;
+      background: var(--accent);
+      transform-origin: 0 50%;
+    }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1080" data-height="1920">
+    <div id="h-l1" class="h-line h-big"><span class="acc">3</span> errores</div>
+    <div id="h-l2" class="h-line h-mid">
+      <span class="w" id="h-w1">que</span> <span class="w" id="h-w2">tu</span>
+      <span class="w" id="h-w3">cliente</span> <span class="w" id="h-w4">ve</span>
+    </div>
+    <div id="h-l3" class="h-line h-mid">
+      <span class="w" id="h-w5">en</span> <span class="w" id="h-w6">los</span>
+      <span class="w" id="h-w7">primeros</span>
+    </div>
+    <div id="h-l4" class="h-line h-big"><span class="acc">3</span> segundos</div>
+    <div id="h-timer">
+      <div id="h-count">0,0 s</div>
+      <div id="h-track"><div id="h-fill"></div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const tl = gsap.timeline({ paused: true });
+      const count = document.querySelector("#h-count");
+      const clock = { v: 0 };
+      const words = ["#h-w1", "#h-w2", "#h-w3", "#h-w4"];
+      const words2 = ["#h-w5", "#h-w6", "#h-w7"];
+
+      tl.fromTo(
+        words,
+        { opacity: 0, filter: "blur(6px)" },
+        { opacity: 1, filter: "blur(0px)", duration: 0.13, stagger: 0.067, ease: "power4.out" },
+        0.45,
+      );
+      tl.fromTo(
+        words2,
+        { opacity: 0, filter: "blur(6px)" },
+        { opacity: 1, filter: "blur(0px)", duration: 0.13, stagger: 0.067, ease: "power4.out" },
+        0.95,
+      );
+      tl.fromTo(
+        "#h-l4",
+        { opacity: 0, filter: "blur(8px)" },
+        { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "expo.out" },
+        1.25,
+      );
+      tl.fromTo("#h-fill", { scaleX: 0 }, { scaleX: 1, duration: 2.0, ease: "none" }, 0.2);
+      tl.fromTo(
+        clock,
+        { v: 0 },
+        {
+          v: 3,
+          duration: 2.0,
+          ease: "none",
+          onUpdate: () => {
+            count.textContent = clock.v.toFixed(1).replace(".", ",") + " s";
+          },
+        },
+        0.2,
+      );
+      tl.set("#h-count", { color: "#151515", borderColor: "#151515", backgroundColor: "rgba(0,0,0,0)" }, 0);
+      tl.set("#h-count", { color: "#EEEBE4", borderColor: "#E3412B", backgroundColor: "#E3412B" }, 2.2);
+      tl.to(
+        ["#h-l1", "#h-l2", "#h-l3", "#h-l4", "#h-timer"],
+        { opacity: 0, filter: "blur(8px)", duration: 0.13, stagger: 0.02, ease: "power3.in" },
+        2.42,
+      );
+      window.__timelines["hook"] = tl;
+    })();
+  </script>
+</template>

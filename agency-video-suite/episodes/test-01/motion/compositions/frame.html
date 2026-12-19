@@ -1,0 +1,48 @@
+<template>
+  <link rel="stylesheet" href="assets/kit.css" />
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+  </style>
+  <div id="root" data-composition-id="frame" data-width="1080" data-height="1920">
+    <div class="k" style="position: absolute; inset: 0">
+    <div class="k-ruler-top" data-layout-ignore></div>
+    <div class="k-ruler-left" data-layout-ignore></div>
+    <div class="k-crop k-crop--tl" data-layout-ignore></div>
+    <div class="k-crop k-crop--tr" data-layout-ignore></div>
+    <div class="k-crop k-crop--bl" data-layout-ignore></div>
+    <div class="k-crop k-crop--br" data-layout-ignore></div>
+    <div id="f-head" class="k-meta k-mono k-dimtext" style="left: 120px; right: 120px; top: 140px" data-layout-ignore>
+      <span>AUDITORÍA · PRIMER PANTALLAZO</span><span id="f-tc">00:00.0</span>
+    </div>
+    <div id="f-foot" class="k-meta k-mono k-dimtext" style="left: 120px; right: 120px; bottom: 120px" data-layout-ignore>
+      <span>TEST-01</span><span>1080 × 1920</span>
+    </div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const tl = gsap.timeline({ paused: true });
+      const tc = document.querySelector("#f-tc");
+      const clock = { t: 0 };
+      tl.fromTo(
+        clock,
+        { t: 0 },
+        {
+          t: 24.4,
+          duration: 24.4,
+          ease: "none",
+          onUpdate: () => {
+            const s = clock.t;
+            tc.textContent = "00:" + String(Math.floor(s)).padStart(2, "0") + "." + Math.floor((s % 1) * 10);
+          },
+        },
+        0,
+      );
+      window.__timelines["frame"] = tl;
+    })();
+  </script>
+</template>

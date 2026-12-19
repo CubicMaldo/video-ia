@@ -1,0 +1,82 @@
+# Renders, exports y caches pesados
+episodes/*/exports/*.mp4
+episodes/*/exports/*.mov
+episodes/*/exports/*.mkv
+episodes/*/blender/*.mp4
+episodes/*/blender/*.exr
+episodes/*/blender/*.blend1
+episodes/*/blender/*.blend2
+episodes/*/blender/frames/
+episodes/*/blender/render/
+episodes/*/blender/render*/
+episodes/*/blender/*.png
+episodes/*/blender/**/*.png
+episodes/*/blender/*.jpg
+episodes/*/blender/**/*.jpg
+episodes/*/motion/*.mp4
+episodes/*/motion/*.mov
+episodes/*/edit/*.wav
+episodes/*/qa/contact-sheet.jpg
+episodes/*/qa/*.png
+episodes/*/qa/report.json
+
+# Backups locales
+_backups/
+**/_backups/
+
+# Assets binarios pesados (dejar README y .gitkeep)
+assets/worlds/*
+!assets/worlds/.gitkeep
+assets/rigs/*
+!assets/rigs/.gitkeep
+assets/sfx/*
+!assets/sfx/.gitkeep
+assets/music/*
+!assets/music/.gitkeep
+assets/fonts/*
+!assets/fonts/.gitkeep
+assets/hud-templates/*
+!assets/hud-templates/.gitkeep
+
+# Junction local para Claude Code (la fuente unica es .agents/skills/)
+.claude/
+
+# Junctions a skills universales en ..\_shared\skills\
+.agents/skills/humanizer/
+.agents/skills/script-method/
+.agents/skills/script-brief/
+.agents/skills/script-hooks/
+.agents/skills/script-structure/
+.agents/skills/script-retention/
+.agents/skills/script-proof/
+.agents/skills/script-track/
+.agents/skills/video-motion-graphics/
+.agents/skills/video-pacing-edit/
+.agents/skills/video-jury/
+.agents/skills/hyperframes/
+.agents/skills/video-repurpose-clips/
+.agents/skills/mc-explainer/
+
+# Sistema / Python
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+references/diorama-cri2green/
+
+# Frames de videos de terceros: solo referencia local
+references/speedsilver-sword4000/
+references/dimaxxing/
+
+# Miniaturas de terceros: solo referencia local
+references/thumbnails/*
+!references/thumbnails/refs.csv
+
+.agents/skills/video-variants/
+.agents/skills/video-edit-blueprint/
+assets/texturepacks/*
+!assets/texturepacks/.gitkeep
+!assets/texturepacks/README.md
+episodes/*/audio/*.wav
+episodes/*/audio/sfx/*.wav

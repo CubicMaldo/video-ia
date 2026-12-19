@@ -1,0 +1,14 @@
+# Binarios pesados de audio/media (mantener estructura en Git)
+assets/sfx/**/*.wav
+assets/sfx/**/*.mp3
+assets/sfx/**/*.ogg
+assets/sfx/**/*.ogx
+assets/sfx/**/*.oga
+assets/sfx/**/*.m4a
+assets/sfx/**/*.flac
+.DS_Store
+Thumbs.db
+
+assets/music/**
+
+assets/sfx/catalog.json

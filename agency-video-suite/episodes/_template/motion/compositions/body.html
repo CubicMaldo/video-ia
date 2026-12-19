@@ -1,0 +1,66 @@
+<template>
+  <link rel="stylesheet" href="assets/kit.css" />
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+    #b-f1, #b-f2, #b-f3 {
+      transform: scaleX(0);
+    }
+    #b-t1, #b-box, #b-m1, #b-n1 {
+      opacity: 0;
+    }
+  </style>
+  <div id="root" data-composition-id="body" data-width="1080" data-height="1920">
+    <div class="k" style="position: absolute; inset: 0">
+      <div class="k-stage"></div>
+
+      <div id="b-bar" class="k-seg" style="left: 120px; width: 840px; top: 300px">
+        <div class="k-seg__item"><div class="k-seg__fill" id="b-f1"></div></div>
+        <div class="k-seg__item"><div class="k-seg__fill" id="b-f2"></div></div>
+        <div class="k-seg__item"><div class="k-seg__fill" id="b-f3"></div></div>
+      </div>
+      <div id="b-t1" class="k-title" style="left: 120px; top: 344px; width: 768px">
+        <div class="k-mono k-title__num">01 / 03</div>
+        <div class="k-title__txt">Primer punto en dos líneas máximo</div>
+      </div>
+
+      <div id="b-card" class="k-browser" style="left: 96px; top: 600px; width: 888px; height: 1040px">
+        <div class="k-browser__chrome">
+          <div class="k-browser__dot" style="left: 28px"></div>
+          <div class="k-browser__dot" style="left: 56px"></div>
+          <div class="k-browser__dot" style="left: 84px"></div>
+          <div class="k-browser__url k-mono">EJEMPLO FICTICIO</div>
+        </div>
+        <div class="k-nav" style="left: 56px; right: 56px; top: 106px; height: 48px">
+          <div class="k-logo">Logo</div>
+          <div class="k-burger"></div>
+        </div>
+        <div class="k-hero-h" style="left: 56px; top: 180px; width: 700px">Titular del ejemplo</div>
+        <div id="b-box" class="k-redbox" style="left: 28px; top: 158px; width: 760px; height: 130px"></div>
+        <div id="b-m1" class="k-marker" style="left: 728px; top: 128px">1</div>
+        <div id="b-n1" class="k-note k-mono" style="left: 56px; top: 310px">qué falla</div>
+        <div class="k-skel" style="left: 56px; top: 400px; width: 680px"></div>
+        <div class="k-skel" style="left: 56px; top: 434px; width: 460px"></div>
+        <div class="k-hatch" style="left: 56px; top: 520px; width: 776px; height: 400px" data-layout-ignore>
+          <div class="k-hatch__label k-mono">imagen</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const tl = gsap.timeline({ paused: true });
+      K.whipIn(tl, "#b-card", 0);
+      tl.fromTo("#b-bar", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, 0.25);
+      K.wipe(tl, "#b-f1", 1.2);
+      K.blurIn(tl, "#b-t1", 1.2);
+      K.boxIn(tl, "#b-box", 2.0);
+      K.popIn(tl, "#b-m1", 2.2);
+      K.popIn(tl, "#b-n1", 2.4);
+      window.__timelines["body"] = tl;
+    })();
+  </script>
+</template>

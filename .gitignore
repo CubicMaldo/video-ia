@@ -1,0 +1,41 @@
+# Proyectos y clientes locales (excluidos del monorepo público)
+proyectos/
+
+# Secretos y entorno
+.env
+.env.*
+!.env.example
+
+# Sistema / temporales
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+_backups/
+**/_backups/
+
+# Binarios pesados de media / caches que no deben subirse
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.ogg
+*.flac
+*.exr
+*.blend
+*.blend1
+*.blend2
+*.zip
+*.tar.gz
+*.7z
+
+# Referencias locales / entornos virtuales
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+.claude/

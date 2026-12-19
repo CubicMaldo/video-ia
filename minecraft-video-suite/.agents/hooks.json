@@ -1,0 +1,26 @@
+{
+  "suite-session-check": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "powershell -NoProfile -ExecutionPolicy Bypass -File ..\\tools\\session-start-hook.ps1",
+        "timeout": 10
+      }
+    ]
+  },
+  "post-export-qa-reminder": {
+    "enabled": false,
+    "PostToolUse": [
+      {
+        "matcher": "call_mcp_tool",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"Write-Output '{}'\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "suite-session-check": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "powershell -NoProfile -ExecutionPolicy Bypass -File ..\\tools\\session-start-hook.ps1",
+        "timeout": 10
+      }
+    ]
+  }
+}

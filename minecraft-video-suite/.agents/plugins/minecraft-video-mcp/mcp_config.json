@@ -1,0 +1,38 @@
+{
+  "mcpServers": {
+    "blender": {
+      "command": "uvx",
+      "args": [
+        "mcp-for-blender"
+      ]
+    },
+    "effectcraft": {
+      "command": "C:\\Program Files\\ArtCraft\\EffectCraft\\effectcraft-cli.exe",
+      "args": [
+        "mcp",
+        "--bridge",
+        "9877"
+      ]
+    },
+    "figcraft": {
+      "command": "C:\\Program Files\\ArtCraft\\FigCraft\\figcraft-cli.exe",
+      "args": [
+        "mcp",
+        "--when-closed",
+        "launch",
+        "--automation-read-root",
+        "C:\\Users\\Maldonado\\Documents\\Projects\\video-ia\\minecraft-video-suite",
+        "--automation-write-root",
+        "C:\\Users\\Maldonado\\Documents\\Projects\\video-ia\\minecraft-video-suite"
+      ]
+    },
+    "filmcraft": {
+      "command": "powershell.exe",
+      "args": [
+        "-NoProfile",
+        "-Command",
+        "$env:FILMCRAFT_CONTROL_TOKEN=[Environment]::GetEnvironmentVariable('FILMCRAFT_CONTROL_TOKEN','User'); & 'C:\\Program Files\\ArtCraft\\FilmCraft\\filmcraft-cli.exe' --bridge 127.0.0.1:9878 mcp"
+      ]
+    }
+  }
+}

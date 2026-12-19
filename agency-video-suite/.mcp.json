@@ -1,0 +1,32 @@
+{
+  "mcpServers": {
+    "effectcraft": {
+      "command": "C:\\Program Files\\ArtCraft\\EffectCraft\\effectcraft-cli.exe",
+      "args": [
+        "mcp",
+        "--bridge",
+        "9877"
+      ]
+    },
+    "figcraft": {
+      "command": "C:\\Program Files\\ArtCraft\\FigCraft\\figcraft-cli.exe",
+      "args": [
+        "mcp",
+        "--when-closed",
+        "launch",
+        "--automation-read-root",
+        "C:\\Users\\Maldonado\\Documents\\Projects\\video-ia\\agency-video-suite",
+        "--automation-write-root",
+        "C:\\Users\\Maldonado\\Documents\\Projects\\video-ia\\agency-video-suite"
+      ]
+    },
+    "filmcraft": {
+      "command": "C:\\Program Files\\ArtCraft\\FilmCraft\\filmcraft-cli.exe",
+      "args": [
+        "--bridge",
+        "127.0.0.1:9878",
+        "mcp"
+      ]
+    }
+  }
+}

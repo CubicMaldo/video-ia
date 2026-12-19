@@ -1,0 +1,20 @@
+episodes/*/exports/**/*.mp4
+episodes/*/exports/**/*.mov
+episodes/*/motion/*.mp4
+episodes/*/motion/.hyperframes/
+episodes/*/edit/**/*.wav
+episodes/*/edit/**/*.mp4
+episodes/*/qa/*.png
+episodes/*/qa/*.jpg
+episodes/*/qa/report.json
+_backups/
+**/_backups/
+.claude/
+assets/music/
+assets/sfx/
+
+# Miniaturas de terceros: solo referencia local
+references/thumbnails/*
+!references/thumbnails/refs.csv
+
+# Junctions a ..\_shared\skills\

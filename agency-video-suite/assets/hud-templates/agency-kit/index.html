@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="assets/kit.js"></script>
+    <link rel="stylesheet" href="assets/kit.css" />
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #202326; }
+      #root { position: absolute; inset: 0; }
+      .page { position: absolute; inset: 0; }
+      #pg2, #pg3 { visibility: hidden; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="3" data-width="1080" data-height="1920">
+      <div class="k" style="position: absolute; inset: 0">
+        <div class="k-stage"></div>
+
+        <div id="pg1" class="page">
+          <div class="k-seg" style="left: 120px; width: 840px; top: 300px">
+            <div class="k-seg__item"><div class="k-seg__fill"></div></div>
+            <div class="k-seg__item"><div class="k-seg__fill" style="transform: scaleX(0.5)"></div></div>
+            <div class="k-seg__item"></div>
+          </div>
+          <div class="k-title" style="left: 120px; top: 344px; width: 768px">
+            <div class="k-mono k-title__num">01 / 03</div>
+            <div class="k-title__txt">Título de error en dos líneas máximo</div>
+          </div>
+          <div class="k-browser" style="left: 96px; top: 600px; width: 888px; height: 1040px">
+            <div class="k-browser__chrome">
+              <div class="k-browser__dot" style="left: 28px"></div>
+              <div class="k-browser__dot" style="left: 56px"></div>
+              <div class="k-browser__dot" style="left: 84px"></div>
+              <div class="k-browser__url k-mono">EJEMPLO FICTICIO</div>
+            </div>
+            <div class="k-nav" style="left: 56px; right: 56px; top: 106px; height: 48px">
+              <div class="k-logo">Logo</div>
+              <div class="k-burger"></div>
+            </div>
+            <div class="k-hero-h" style="left: 56px; top: 180px; width: 700px">Titular del hero</div>
+            <div class="k-redbox" style="left: 28px; top: 158px; width: 600px; height: 110px"></div>
+            <div class="k-marker" style="left: 596px; top: 128px">1</div>
+            <div class="k-note k-mono" style="left: 56px; top: 286px">nota redline</div>
+            <div class="k-skel" style="left: 56px; top: 380px; width: 640px"></div>
+            <div class="k-skel" style="left: 56px; top: 414px; width: 440px"></div>
+            <div class="k-btn-row" style="left: 56px; top: 470px; width: 720px">
+              <div class="k-btn">Secundario</div>
+              <div class="k-btn">Otro</div>
+              <div class="k-btn--primary k-btn">Principal</div>
+            </div>
+            <div class="k-hatch" style="left: 56px; top: 680px; width: 776px; height: 300px">
+              <div class="k-hatch__label k-mono">imagen</div>
+            </div>
+          </div>
+          <div class="k-check" style="left: 120px; top: 1680px; width: 768px">
+            <div class="k-check__box"><svg width="44" height="44" viewBox="0 0 44 44"><path d="M7 23 L18 34 L37 10" fill="none" style="stroke: var(--k-signal)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+            <div class="k-check__q">Ítem de checklist</div>
+          </div>
+        </div>
+
+        <div id="pg2" class="page">
+          <div style="position: absolute; left: 120px; top: 290px; display: flex; gap: 16px">
+            <span class="k-tag">etiqueta</span><span class="k-tag k-tag--signal">señal</span>
+          </div>
+          <div class="k-stat" style="left: 120px; top: 380px; width: 420px">
+            <div id="s-num" class="k-stat__num k-signal">0</div>
+            <div class="k-stat__label">dato con fuente visible</div>
+            <div class="k-stat__src k-mono">FUENTE · nombre, año</div>
+          </div>
+          <div class="k-phone" style="left: 600px; top: 300px; transform: scale(0.6); transform-origin: 0 0">
+            <div class="k-phone__screen">
+              <div class="k-hero-h" style="left: 48px; top: 140px; width: 480px; font-size: 56px">Hero en móvil</div>
+              <div class="k-skel" style="left: 48px; top: 320px; width: 420px"></div>
+              <div class="k-skel" style="left: 48px; top: 356px; width: 300px"></div>
+              <div class="k-btn k-btn--primary" style="position: absolute; left: 48px; top: 430px">Acción</div>
+              <div class="k-phone__fold" style="top: 700px"></div>
+            </div>
+          </div>
+          <div class="k-split" style="left: 120px; top: 1080px; width: 840px; height: 300px">
+            <div class="k-split__side" style="background: var(--k-line)"><span class="k-tag k-split__label">antes</span></div>
+            <div class="k-split__side" style="background: var(--k-chalk)"><span class="k-tag k-tag--signal k-split__label">después</span></div>
+          </div>
+          <div class="k-lower" style="left: 120px; top: 1440px">
+            <div id="l-bar" class="k-lower__bar"></div>
+            <div>
+              <div class="k-lower__kicker k-mono">KICKER · CONTEXTO</div>
+              <div class="k-lower__title">Lower third de una línea</div>
+            </div>
+          </div>
+          <div class="k-progress" style="left: 120px; top: 1640px; width: 840px"><div id="p-bar" class="k-progress__bar"></div></div>
+        </div>
+
+        <div id="pg3" class="page">
+          <div class="k-quote" style="left: 120px; top: 300px; width: 840px">
+            <div class="k-quote__txt">Cita real, con nombre y fecha. Nunca inventada.</div>
+            <div class="k-quote__who k-mono">NOMBRE · CARGO · FECHA</div>
+          </div>
+          <div style="position: absolute; left: 120px; top: 640px; font-size: 72px; font-weight: 760; font-stretch: 80%; line-height: 1.1">
+            <span id="t-hl" class="k-hl">subrayado</span> y <span id="t-st" class="k-strike">tachado</span>
+          </div>
+          <div class="k-rows" style="left: 120px; top: 800px; width: 840px">
+            <div class="k-rows__item"><span>Fila de comparación</span><span class="k-mono">valor</span></div>
+            <div class="k-rows__item"><span>Otra fila</span><span class="k-mono">valor</span></div>
+          </div>
+          <div class="k-toast" style="left: 120px; top: 1080px; width: 720px">
+            <div class="k-toast__icon"></div>
+            <div class="k-toast__txt">Notificación tipo toast</div>
+          </div>
+          <div class="k-browser__url k-mono" style="position: absolute; left: 120px; right: 120px; top: 1260px; color: var(--k-chalk); background: var(--k-line)"><span id="t-url"></span><span class="k-caret"></span></div>
+          <div class="k-endcard" style="left: 120px; top: 1400px; width: 840px">
+            <div class="k-mono k-dimtext">CIERRE · CTA ÚNICO</div>
+            <div class="k-endcard__cta">¿Lo pruebas?</div>
+          </div>
+          <div id="t-rip" class="k-ripple" style="left: 0; top: 0; opacity: 0"></div>
+          <svg id="t-cur" class="k-cursor" viewBox="0 0 52 64">
+            <path d="M4 4 L4 52 L17 40 L26 60 L35 56 L26 36 L44 36 Z" style="fill: var(--k-ground); stroke: var(--k-chalk)" stroke-width="3.5" stroke-linejoin="round" />
+          </svg>
+        </div>
+
+        <div class="k-ruler-top"></div>
+        <div class="k-ruler-left"></div>
+        <div class="k-crop k-crop--tl"></div>
+        <div class="k-crop k-crop--tr"></div>
+        <div class="k-crop k-crop--bl"></div>
+        <div class="k-crop k-crop--br"></div>
+        <div class="k-meta k-mono k-dimtext" style="left: 120px; right: 120px; top: 140px">
+          <span>AGENCY-KIT · COMPONENTES</span><span id="pg-tc">00:00.0</span>
+        </div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      K.clock(tl, "#pg-tc", 3);
+      tl.set("#pg1", { visibility: "hidden" }, 1);
+      tl.set("#pg2", { visibility: "visible" }, 1);
+      K.countUp(tl, "#s-num", 0, 3, 1.05, { duration: 0.4 });
+      K.wipe(tl, "#l-bar", 1.1);
+      K.progress(tl, "#p-bar", 0.72, 1.1, { duration: 0.5 });
+      tl.set("#pg2", { visibility: "hidden" }, 2);
+      tl.set("#pg3", { visibility: "visible" }, 2);
+      K.highlight(tl, "#t-hl", 2.05);
+      K.strike(tl, "#t-st", 2.2);
+      K.typeOn(tl, "#t-url", "tudominio.com/landing", 2.05, { duration: 0.5 });
+      tl.set("#t-cur", { x: 700, y: 1700 }, 2);
+      K.click(tl, "#t-cur", 760, 1150, 2.2, { travel: 0.3, ripple: "#t-rip" });
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

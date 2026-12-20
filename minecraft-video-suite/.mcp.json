@@ -6,6 +6,13 @@
         "mcp-for-blender"
       ]
     },
+    "colab-mcp": {
+      "command": "uvx",
+      "args": [
+        "git+https://github.com/googlecolab/colab-mcp"
+      ],
+      "timeout": 30000
+    },
     "effectcraft": {
       "command": "C:\\Program Files\\ArtCraft\\EffectCraft\\effectcraft-cli.exe",
       "args": [

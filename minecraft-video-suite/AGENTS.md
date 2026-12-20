@@ -17,6 +17,7 @@ Reglas operativas para cualquier agente que trabaje en esta carpeta (Antigravity
 8. **Sound design en slow-mo.** En speed-ramp, freeze-frame o slow-mo, baja el pitch de los SFX y no encimes varias explosiones o impactos en el clímax (feedback del piloto `test-01-mc`, 2026-12-18).
 9. **Estándar de acabado v3 en plantillas HUD.** Prohibido entregar plantillas planas (rectángulos sólidos + texto duplicado). Toda plantilla en `assets/hud-templates/` debe pasar el checklist GPU de `assets/hud-templates/README.md` y `references/mc-animation-patterns.md` (vara visual: `A1`, `B1`, `C1` v3) e inspeccionarse visualmente en `preview_on_scene.png` antes de darla por lista.
 10. **Montaje snappy con solape (feedback de `test-02-mc`, 2026-12-19).** Los overlays se pueden y conviene solaparlos: el siguiente entra por una pista superior antes de que acabe el anterior, y un gráfico puede cruzar el corte de plano y salir (desplazamiento + fade) sobre el siguiente. Evita gráficos quietos: añade una deriva lenta. La tarjeta final va grande (hazla grande en la plantilla, no escalando el render). Exporta cada overlay con cola de sobra para poder alargarlo en el montaje.
+11. **Storyboard antes de animar:** ninguna animación completa empieza sin storyboard aprobado; sigue la skill `storyboard` (primero escrito, después preguntar si el visual es real o generado).
 
 ## Skills disponibles
 
@@ -35,6 +36,7 @@ Reglas operativas para cualquier agente que trabaje en esta carpeta (Antigravity
 
 - `tools/check-env.ps1` — Verifica binarios, MCPs, addons de Blender y referencias.
 - `tools/qa-export.ps1` — Valida specs técnicos, loudness (`loudnorm`/`ebur128`), silencios, frames negros y genera `contact-sheet.jpg`.
+- `tools/colab-render.ps1` — Renderiza un `.blend` en una GPU de Google Colab (ver [docs/COLAB.md](docs/COLAB.md)).
 - `tools/backup-scene.ps1` — Copia rápida con timestamp en `_backups/` junto al archivo o en la carpeta indicada.
 - Inventario completo y estado real en [docs/TOOLS.md](docs/TOOLS.md).
 

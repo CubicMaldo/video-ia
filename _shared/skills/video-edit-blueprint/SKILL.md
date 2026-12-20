@@ -136,6 +136,7 @@ El diálogo siempre manda (voz clara y por encima). Diseña tres pistas con inte
 ## Paso 4 — Ciclo Borrador → *Picture Lock* → Audio → Iteración
 
 Ningún esquema ni primer render es definitivo (asume que el **primer borrador está al 60–70 %**):
+   Antes de animar, el storyboard de la skill `storyboard` debe estar aprobado.
 1. Con `edit-plan.md` aprobado y assets listos, construye gráficos (`video-motion-graphics` o `hyperframes`) y monta la secuencia (`video-pacing-edit`).
 2. **Revisión visual antes del audio final (*picture lock*):** comprueba jerarquía de texto, cortes bruscos entre animaciones seguidas, texturas ancladas al movimiento, duración suficiente de lectura y detalles de encuadre/puntuación. Corrige primero lo visual.
 3. Con la imagen cerrada, aplica la pasada final de **música y SFX** guiada por `references/` y el Pilar 4.

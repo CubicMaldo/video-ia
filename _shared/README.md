@@ -26,6 +26,7 @@ Cada proyecto enlaza estas carpetas mediante **junctions de Windows** dentro de 
 | **Producción** | **`hyperframes`** | Motion graphics HTML/CSS/JS/GSAP → MP4 (HeyGen, Apache 2.0; útil sobre todo para UI/SaaS/launch videos; requiere Node ≥ 22.19). |
 | **Producción** | **`video-pacing-edit`** | Edición, poda, J/L cuts, música y SFX en **FilmCraft** en vivo (-14 LUFS / -1.5 dBTP). |
 | **Producción** | **`video-repurpose-clips`** | Convierte un video largo en 3–7 Shorts puntuados (`clips.json`) usando `transcribe.ps1` + `cut-clips.ps1`. |
+| **Preproducción** | **`storyboard`** | Storyboard escrito primero y visual real o generado antes de animar. |
 | **QA** | **`video-jury`** | Auditoría basada en evidencia con `qa-export.ps1` (`report.json` + `contact-sheet.jpg`). |
 | **Alcance** | **`video-variants`** | Variaciones de edición para Trial Reels y sistema de miniaturas/A-B para YouTube. |
 

@@ -19,3 +19,4 @@ Esta carpeta es un esqueleto genérico. Adáptala al nicho antes de producir el 
 3. Guion con el método SCRIPT: `script-method` → `script-brief` → `script-hooks` → `script-structure` → `script-retention` → `script-proof` → `script-track`.
 4. Todo export pasa por `tools/qa-export.ps1` y `video-jury`.
 5. Con el master aprobado: `video-variants` (Trial Reels + miniaturas).
+6. **Storyboard antes de animar:** ninguna animación completa empieza sin storyboard aprobado; sigue la skill `storyboard` (primero escrito, después preguntar si el visual es real o generado).

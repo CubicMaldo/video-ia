@@ -10,6 +10,7 @@ Reglas operativas para cualquier agente en esta carpeta (Antigravity, Claude Cod
 4. **Método SCRIPT obligatorio** (compartido en `..\_shared\skills\`): `script-method` → `script-brief` → `script-hooks` → `script-structure` → `script-retention` → `script-proof` (con `humanizer` + `facts.md`) → `script-track`.
 5. **Audio primero + Backup antes de mutar + QA con evidencia.** Episodio nuevo con `tools/new-episode.ps1`; SFX solo vía `motion/cues.json` (nada de lechos en bucle; cada sonido responde a una acción visible); render, master y QA con `tools/render-episode.ps1`. Un `verdict: FAIL` en `qa/report.json` bloquea la aprobación de `video-jury`.
 6. **Identidad en un solo sitio.** Colores, fuentes, radios y patrones viven en el bloque `.k { ... }` de `kit.css`; las escenas usan `var(--k-*)`, nunca hex sueltos.
+7. **Storyboard antes de animar:** ninguna animación completa empieza sin storyboard aprobado; sigue la skill `storyboard` (primero escrito, después preguntar si el visual es real o generado).
 
 ## Skills disponibles
 

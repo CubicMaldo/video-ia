@@ -23,7 +23,7 @@ Ambos harnesses quedan **totalmente limpios** fuera de esta carpeta (verificado:
 | :--- | :--- | :--- |
 | **`blender`** | `uvx mcp-for-blender` | Abrir Blender 4.5 → `View3D > Sidebar > MCP for Blender` → conectar |
 | **`effectcraft`** | `effectcraft-cli.exe mcp --bridge 9877` | Abrir EffectCraft con `effectcraft.exe --control 9877` (`open-suite.ps1` ya lo hace) |
-| **`figcraft`** | `figcraft-cli.exe mcp --when-closed launch --automation-read-root <suite> --automation-write-root <suite>` | Permitir agentes en `Preferences > AI agents` **y** que `%APPDATA%\FigCraft\state.json` tenga `prefs.agents.readRoot`/`writeRoot` = `<suite>` (la UI no expone ese campo; vacío = `Documents\ArtCraft\Agents\FigCraft` y el MCP rechaza la ventana). Editar con FigCraft cerrado |
+| **`figcraft`** | `figcraft-cli.exe mcp --attach 9879` (app abierta con `figcraft --control 9879 --automation-read-root <suite> --automation-write-root <suite>`, lo hace `tools/open-suite.ps1`)` | Permitir agentes en `Preferences > AI agents` **y** que `%APPDATA%\FigCraft\state.json` tenga `prefs.agents.readRoot`/`writeRoot` = `<suite>` (la UI no expone ese campo; vacío = `Documents\ArtCraft\Agents\FigCraft` y el MCP rechaza la ventana). Editar con FigCraft cerrado |
 | **`filmcraft`** | `powershell` wrapper que carga `FILMCRAFT_CONTROL_TOKEN` (User) y ejecuta `filmcraft-cli.exe --bridge 127.0.0.1:9878 mcp` | Iniciar con `filmcraft.exe --control 9878` **con el mismo token** (64 hex) en el entorno: usa `open-suite.ps1 -Only FilmCraft`. Abrirlo desde el Explorador deja el bridge apagado |
 
 Token de FilmCraft (una sola vez; el wrapper de `.mcp.json` lo lee del registro, así que no depende del entorno heredado por Claude):

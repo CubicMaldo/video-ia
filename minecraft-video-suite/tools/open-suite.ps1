@@ -13,9 +13,11 @@ if ($token -notmatch '^[0-9a-fA-F]{64}$') {
 }
 $env:FILMCRAFT_CONTROL_TOKEN = $token
 
+$suiteRoot = Split-Path -Parent $PSScriptRoot
+
 $apps = @(
     @{ Name = 'EffectCraft'; Exe = 'C:\Program Files\ArtCraft\EffectCraft\effectcraft.exe'; Args = @('--control', '9877') },
-    @{ Name = 'FigCraft';    Exe = 'C:\Program Files\ArtCraft\FigCraft\figcraft.exe';       Args = @() },
+    @{ Name = 'FigCraft';    Exe = 'C:\Program Files\ArtCraft\FigCraft\figcraft.exe';       Args = @('--control', '9879', '--automation-read-root', $suiteRoot, '--automation-write-root', $suiteRoot) },
     @{ Name = 'FilmCraft';   Exe = 'C:\Program Files\ArtCraft\FilmCraft\filmcraft.exe';     Args = @('--control', '9878') }
 )
 
@@ -51,7 +53,7 @@ Write-Output ''
 Write-Output 'Recordatorio:'
 Write-Output '  - FilmCraft: iniciado con --control 9878 (MCP bridge 127.0.0.1:9878).'
 Write-Output '  - EffectCraft: iniciado con --control 9877 (MCP bridge 9877).'
-Write-Output '  - FigCraft: asegurate de permitir AI agents en Preferences > AI agents.'
+Write-Output '  - FigCraft: iniciado con --control 9879 y roots = suite; asegurate de permitir AI agents en Preferences > AI agents.'
 if (-not $OnlyArtCraft) {
     Write-Output '  - Blender: abre View3D > Sidebar > MCP for Blender y pulsa conectar.'
 }

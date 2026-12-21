@@ -35,6 +35,8 @@ Skill de **Minecraft Video Suite** basado en el tutorial ***"How to Make Movies 
 
 ---
 
+> **Cadencia variable:** una captura no permite cambiar la cadencia de un solo personaje. Filma a velocidad nativa y lleva los momentos expresivos a Blender o a sprites ([cadencia-variable.md](../../../references/cadencia-variable.md), sección 6).
+
 ## Técnicas clave del video (manual → autónomo)
 
 ### 1. Block Override (quitar o aparecer bloques con keyframes)

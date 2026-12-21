@@ -25,12 +25,8 @@
       "command": "C:\\Program Files\\ArtCraft\\FigCraft\\figcraft-cli.exe",
       "args": [
         "mcp",
-        "--when-closed",
-        "launch",
-        "--automation-read-root",
-        "C:\\Users\\Maldonado\\Documents\\Projects\\video-ia\\minecraft-video-suite",
-        "--automation-write-root",
-        "C:\\Users\\Maldonado\\Documents\\Projects\\video-ia\\minecraft-video-suite"
+        "--attach",
+        "9879"
       ]
     },
     "filmcraft": {

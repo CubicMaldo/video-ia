@@ -1,0 +1,116 @@
+{
+  "minecraft": {
+    "project": "minecraft-video-suite",
+    "youtube": [
+      "minecraft",
+      "minecraft but",
+      "minecraft facts",
+      "minecraft update",
+      "minecraft explained",
+      "minecraft mod survival",
+      "minecraft experiment"
+    ],
+    "tiktok": [
+      "minecraft",
+      "minecraftmemes",
+      "minecraftshorts",
+      "minecraftbuilds"
+    ],
+    "instagram": [
+      "minecraft",
+      "minecraftmemes",
+      "minecraftreels"
+    ],
+    "reddit": [
+      "Minecraft",
+      "minecraftmemes",
+      "MinecraftBuilds"
+    ],
+    "topic": "minecraft|mojang",
+    "min_like_pct": {
+      "UULF": 1.0,
+      "UUSH": 1.5
+    },
+    "min_views": 10000,
+    "youtube_channels": {
+      "JudeLow": "UC2gufCjSyNihNbOEZE50bwQ",
+      "camman18": "UCiZ2z8F8ilr6SC7lOaxAQ4g",
+      "AngelStax": "UCXk4c3kV4vBgyLE915A3ewQ",
+      "SeikelOMG": "UCkU4g1kI0LUv1PoNvYcsswQ"
+    }
+  },
+  "agency": {
+    "project": "agency-video-suite",
+    "youtube": [
+      "web design",
+      "ai website design",
+      "landing page design",
+      "web design clients",
+      "claude code website",
+      "saas design",
+      "diseño web"
+    ],
+    "tiktok": [
+      "webdesign",
+      "webdesigner",
+      "websitedesign",
+      "aitools",
+      "saas"
+    ],
+    "instagram": [
+      "webdesign",
+      "websitedesign",
+      "uidesign",
+      "aiwebsite"
+    ],
+    "reddit": [
+      "webdev",
+      "web_design",
+      "SaaS",
+      "Entrepreneur"
+    ],
+    "topic": "web ?design|websites?|landing page|\\bsaas\\b|ui/?ux|web dev|frontend|vibe cod|diseño web|p[aá]ginas? web",
+    "min_like_pct": {
+      "UULF": 0.6,
+      "UUSH": 0.6
+    },
+    "min_views": 2000,
+    "youtube_channels": {}
+  },
+  "_exclude": [
+    "kpop demon hunters",
+    "demon hunters",
+    "huntrix",
+    "rumi",
+    "jinu",
+    "skibidi",
+    "sigma",
+    "rizz",
+    "gyatt",
+    "brainrot",
+    "brain rot",
+    "ohio",
+    "fanum",
+    "mewing",
+    "italian brainrot",
+    "tung tung",
+    "tralalero",
+    "labubu",
+    "6 7",
+    "six seven",
+    "squid game",
+    "granny",
+    "baby shark",
+    "sprunki",
+    "incredibox",
+    "gen alpha",
+    "slop",
+    "skit",
+    "grimace",
+    "jj",
+    "mikey",
+    "maizen",
+    "sheru bhai",
+    "dubai chocolate"
+  ]
+}

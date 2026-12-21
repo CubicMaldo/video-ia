@@ -2,6 +2,18 @@
 
 Base visual real usada para fijar el sistema **v2 — Minecraft Native Motion** ([mc-animation-patterns.md](mc-animation-patterns.md)) y diseñar plantillas en **EffectCraft / FigCraft** dentro de `assets/hud-templates/`.
 
+## Lenguaje de movimiento
+
+- [cadencia-variable.md](cadencia-variable.md): cadencia por emoción inspirada en *Spider-Man: Into the Spider-Verse*. Niveles, tabla de emociones, recetas probadas por herramienta y fuentes.
+
+## Referencias en video — `references/ccleaf/minecraft/` (`338` carpetas en `19` grupos, `2026-12-20`)
+
+- **Organización por mecánica de *display* / animación** (`01-pop-up-items/` … `19-transitions-physics-fx/`, sin separar por `P0/P1`).
+- **`index.json`:** índice maestro de las `338` entradas con rutas relativas actualizadas (`folder`, `category_group` y `files.*`).
+- **Todas las `338` carpetas** (`<id>-<slug>/` y `variant-<id>-<slug>/`) tienen nombre descriptivo (`0` stubs), `preview.mp4`, `thumb.mp4` y **`customizacion.md`** (descripción, specs y tabla `Campo | Tipo | Valor por defecto`).
+- **`266` carpetas** incluyen además **`template.json`** (`json_data` completo con parámetros, sliders, colores y toggles como `Toggle Short Form`, `Toggle Fog`, `Toggle Particles`).
+- **Uso planificado:** guía de **display/mecánica de animación**, timing y campos editables para construir el sistema reutilizable en **HyperFrames** documentado en [docs/HYPERFRAMES-TEMPLATE-SYSTEM.md](../docs/HYPERFRAMES-TEMPLATE-SYSTEM.md) *(planificado, aún no implementado)*.
+
 ## Referencias guardadas — `ccLeaf` (`references/ccleaf/`)
 
 | Archivo | Origen / URL | Fecha | Qué aporta al sistema base |

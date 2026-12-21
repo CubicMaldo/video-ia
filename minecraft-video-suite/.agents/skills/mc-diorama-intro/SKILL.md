@@ -83,6 +83,8 @@ Usa obligatoriamente los tokens del sistema **v2 — Minecraft Native Motion** (
   3. `item-arc`: Distribuye `N` sprites en un semicírculo (`x = cx + r*cos(θ)`, `y = cy - r*sin(θ)`) entrando en cascada con `stagger: 0.04s`.
   4. `vignette-and-cutaway`: Viñeta radial sutil (`rgba(0,0,0,0.35)` en bordes) + soporte para cortes secos de memes de 12–24 frames sin transición.
 
+- **Cadencia:** skins y sprites protagonistas siguen [cadencia-variable.md](../../../references/cadencia-variable.md); paneos, texto y viñeta van en todos los fotogramas.
+
 ### Capa 3 — Montaje y Audio (`FilmCraft` + `_shared/`)
 - **Audio primero:** Genera la voz (`faster-whisper` / `kokoro-onnx` / `piper`) y extrae timestamps con `transcribe.ps1` **antes** de animar; los timestamps dictan en qué frame entra cada bloque, cada ítem y cada paneo.
 - **SFX obligatorios (libres de Content ID):** Usa `sfx-find` y `sfx-cues` (`cues.json` + `credits.txt`) con Kenney CC0, Sonniss GDC o `earshot` para colocar:

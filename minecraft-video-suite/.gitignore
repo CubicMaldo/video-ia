@@ -73,6 +73,7 @@ references/dimaxxing/
 # Miniaturas de terceros: solo referencia local
 references/thumbnails/*
 !references/thumbnails/refs.csv
+references/ccleaf/minecraft/
 
 .agents/skills/video-variants/
 .agents/skills/video-edit-blueprint/
@@ -81,3 +82,5 @@ assets/texturepacks/*
 !assets/texturepacks/README.md
 episodes/*/audio/*.wav
 episodes/*/audio/sfx/*.wav
+
+**/_orig.ecproj

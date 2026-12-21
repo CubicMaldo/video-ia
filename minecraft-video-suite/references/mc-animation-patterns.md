@@ -19,6 +19,7 @@ Reemplaza el sistema v1 (oscuro/táctico tipo dashboard SaaS descartado). Basado
 | **Nametag Vanilla (D2)** | Negro `#000000` al `55%` alfa, sin borde, flecha roja sólida `#FF2A2A` | Fiel al nametag real dentro de Minecraft |
 | **Paletas temáticas** | **Deep Dark:** `#45F3FF` (sombra `#073138`, backdrop `#061C22`) · **Crafting/Gold:** `#FFD84D` (sombra `#3B2800`, backdrop `#0F1C26`) · **Counter/Gold:** `#FFE066` · **Danger/Alert:** `#FF3B3B` · **White MC:** `#FFFFFF` (sombra `#1B1B1B`) | Color con intención de bioma/mecánica; **cero gradientes violetas ni glow neón genérico** |
 | **Sprites / Media** | `RGBA` real reescalado con **`Image.NEAREST`** (sin cajas negras ni blur) | Ítems/bloques desde Minecraft Java local o `MCPrep` / renders Blender, flotando inclinados con sombra proyectada |
+| **Cadencia de movimiento** | `C2` por defecto en sprites y personajes; de `C1` a `C6` según la emoción. Texto, cifras y paneles en todos los fotogramas | Norma completa en [cadencia-variable.md](cadencia-variable.md) |
 | **Regla slow-mo / SFX** | Bajar pitch del SFX en speed-ramp/freeze y no encimar explosiones | Cumple regla #8 de `AGENTS.md` |
 
 ---
@@ -127,7 +128,7 @@ En la primera pasada las 17 plantillas quedaron **demasiado planas** (figuras s�
 - **Receta mínima de polish GPU en EffectCraft:**
   1. **Fondo/panel:** `ec.generate.gradientramp` radial (nunca rectángulos de color sólido plano) + `ec.noise.fractal` sutil en modo `Screen` cuando aplique atmósfera.
   2. **Luz del héroe:** halo radial con `layer.setBlendMode` `Screen` + `ec.blur.gaussian`, y partículas `ec.sim.ccparticlesystems2` en `Add` (coordenadas en **píxeles de la capa**, nunca `0..1`).
-  3. **Tipografía y sprites:** `ec.perspective.bevelalpha` en titulares grandes, doble `ec.perspective.dropshadow` (sombra corta dura + sombra ambiental blanda), `ec.generate.cclightsweep` animado, `ec.blur.directional` en entradas rápidas y `ec.stylize.glow` contenido en sprites (`threshold: 70–74`, `intensity: 0.22–0.28`).
+  3. **Tipografía y sprites:** `ec.perspective.bevelalpha` en titulares grandes, doble `ec.perspective.dropshadow` (sombra corta dura + sombra ambiental blanda), `ec.generate.cclightsweep` animado, `ec.blur.directional` en entradas rápidas de texto y paneles (no en sprites con [cadencia variable](cadencia-variable.md)) y `ec.stylize.glow` contenido en sprites (`threshold: 70–74`, `intensity: 0.22–0.28`).
   4. **Prohibido:** poner `ec.stylize.ccvignette` sobre un sólido negro cubriendo la comp (apaga blancos y colores), usar bordes violetas (`A3`), o reutilizar el rig facial `Player FancyFeet` (`player_3d.png`).
 - **Personajes 3D:** seguir siempre [mc-blender-cinematic](../.agents/skills/mc-blender-cinematic/SKILL.md) — **rigs planos sin expresiones (`Simple Rig`)**, texturas **Bare Bones**, sombras suaves, `Dynamic Sky` azul tráiler y `Glare` modo `Bloom` controlado.
 - **Revisión obligatoria:** abrir `preview_on_scene.png` (compuesto sobre escena oscura) y verificar cero cajas negras, cero texto montado/ilegible, cero bordes fuera de marca y contraste alto.

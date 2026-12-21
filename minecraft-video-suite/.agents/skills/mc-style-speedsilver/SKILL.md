@@ -26,7 +26,10 @@ Revisa `references/` **antes** de definir paleta cromática, fuentes definitivas
    - Personajes con **rigs planos sin expresiones faciales** (`Simple Rig`, sin extremidades hiper-articuladas ni caras con cejas/dientes): la emoción se comunica con **poses y movimiento corporal tipo caricatura**.
    - Entornos limpios (referencia: texturas **Bare Bones**), cielo **Dynamic Sky** azul tipo tráiler con horizonte claro, sombras suaves/aplanadas, `Color Balance` limpio y `Glare` en modo `Bloom` controlado (ver [mc-blender-cinematic](../mc-blender-cinematic/SKILL.md)).
    - *Nota:* el estilo exacto de iluminación varía por escena; esta guía orienta el lenguaje base, no fija un preset rígido.
-5. **Sound design como columna vertebral:**
+5. **Cadencia variable por emoción (estilo *Into the Spider-Verse*):**
+   - El personaje se mueve por poses sostenidas, un poco entrecortado pero con arcos fluidos; su número de poses por segundo cambia con lo que siente. La cámara sigue continua.
+   - Leer [cadencia-variable.md](../../../references/cadencia-variable.md) antes de animar personajes, mobs o sprites protagonistas.
+6. **Sound design como columna vertebral:**
    - Cada aparición de UI, transición o cambio de escena lleva cue de SFX (`whoosh`, `riser`, `impact`, click).
    - La música baja bajo la voz y se corta en seco en pausas dramáticas o cómicas.
 

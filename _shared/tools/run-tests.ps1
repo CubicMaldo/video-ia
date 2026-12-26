@@ -95,6 +95,18 @@ if (Test-Path -LiteralPath $mcTest) {
     }
 }
 
+Run-Check 'Python trend-scout.py --selftest' {
+    $prevEap = $ErrorActionPreference
+    $ErrorActionPreference = 'Continue'
+    $out = & python (Join-Path $Tools 'trend-scout.py') --selftest 2>&1
+    $code = $LASTEXITCODE
+    $ErrorActionPreference = $prevEap
+    if ($code -ne 0) {
+        $out | ForEach-Object { "$_" } | Out-Host
+        throw "trend-scout selftest fallo (exit $code)"
+    }
+}
+
 # 4. Tests Blender-Python (bpy)
 if (-not $SkipBlender) {
     $blender = Resolve-BlenderExe

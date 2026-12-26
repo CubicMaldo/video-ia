@@ -310,6 +310,18 @@ def reddit(cfg, days, limit):
 PLATFORMS = {"youtube": youtube, "tiktok": tiktok, "instagram": instagram, "reddit": reddit}
 
 
+def concentration(rows, top_n=5):
+    """Devuelve (autores_unicos, top_n_share_pct) sobre las vistas de rows."""
+    by_author = collections.Counter()
+    for r in rows:
+        by_author[r["author"]] += max(0, int(r.get("views") or 0))
+    total = sum(by_author.values())
+    if not total:
+        return len(by_author), 0.0
+    top_views = sum(v for _, v in by_author.most_common(top_n))
+    return len(by_author), round(100.0 * top_views / total, 1)
+
+
 def render(niche, results, audios=None, audio_notes=None):
     md = [f"# Tendencias {niche} - {dt.date.today()}\n"]
     allrows = []
@@ -323,6 +335,8 @@ def render(niche, results, audios=None, audio_notes=None):
         allrows += [(r["title"], r["author"]) for r in rows]
         if not rows:
             continue
+        uniq_authors, top5_pct = concentration(rows, 5)
+        md.append(f"_Señal de espacio: {len(rows)} resultados · {uniq_authors} autores distintos · Top-5 concentra {top5_pct}% de vistas_\n")
         md.append("| score | vistas | likes % | dias | autor | idea | link |\n|---|---|---|---|---|---|---|")
         per_author = collections.Counter()
         top = []
@@ -390,6 +404,10 @@ def selftest():
     ig_g = group_audios("instagram", ig_rows, cfg, 7, extra_meta=ig_meta)
     assert len(ig_g) == 1 and ig_g[0]["is_trending"] and ig_g[0]["outliers"] == 1 and ig_g[0]["total_reels"] == 12000
     assert "## Audios en tendencia" in render("minecraft", {}, audios=ig_g, audio_notes=["test"])
+    # Concentracion Top-5: 10 autores iguales -> Top-5 = 50.0%
+    c_rows = [dict(title=f"v{i}", author=f"a{i}", views=1000, age=2, url="") for i in range(10)]
+    assert concentration(c_rows, 5) == (10, 50.0)
+    assert "Top-5 concentra 50.0% de vistas" in render("minecraft", {"youtube shorts": (c_rows, None)})
     print("selftest OK")
 
 

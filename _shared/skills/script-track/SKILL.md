@@ -40,7 +40,7 @@ Cada techo pide un arreglo distinto; aplicar el remedio del techo equivocado rom
 3. Marca como **hits** los episodios con `hit_ratio ≥ 3` (aunque sean pocos miles de vistas) y compáralos lado a lado: formato, primer segundo sin sonido y tipo de idea.
 4. Aplica las reglas de iteración:
    - **1 debilidad por subida:** elige **un único cuello de botella** del episodio recién medido (ej. intro `0–8 s`, portada, caída a mitad → falta progresión), escríbelo en `next_experiment` y **cópialo al campo «Único experimento» del siguiente `brief.md`**. No cambies 5 cosas a la vez.
-   - **Evalúa *craft* (`craft_check`):** anota brevemente en esa columna qué habilidad mejoró, siguió igual o empeoró frente al video anterior (`idea`, `packaging`, `intro`, `medio`).
+   - **Evalúa *craft* (`craft_check`) e hipótesis:** anota en `craft_check` qué habilidad mejoró, siguió igual o empeoró frente al video anterior (`idea`, `packaging`, `intro`, `medio`), y contrasta las **3 hipótesis pre-publicación** de `brief.md` (*quién · clic/frame 0 · retención*) marcando explícitamente qué supuesto se cumplió y cuál falló.
    - **Rachas:** tras un hit (≥ 3×–5× mediana), haz los **siguientes 5 Shorts** con ese mismo formato y un giro nuevo (sin aflojar la calidad ni saltar a otro concepto).
    - **Ventana de pivote:** no juzgues un formato en los primeros **10 Shorts** (suelen rendir debajo de la mediana; respeta **1 estilo × 10 videos**). Si a los **20–30 Shorts** no hay un hit real, **cambia la idea/formato** (no el horario ni la frecuencia).
 5. Escribe **3 reglas** nuevas y añádelas a `references/` o al `brief.md` del siguiente episodio.

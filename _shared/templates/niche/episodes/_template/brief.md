@@ -39,6 +39,7 @@ Si no pasa el test de 1 oración, vuelve al tablero antes de producir.
 - **Test de 1 oración (sin contexto extra):**
 - **Stakes y progresión (qué está en juego y qué escala):**
 - **Packaging aprobado:** título candidato (`+` 2 alt. si es largo) · formato probado + giro · tono/vibe · concepto visual de miniatura (largo) o frame `0–1 s` sin sonido (Short)
+- **3 hipótesis pre-publicación:** quién · por qué clic/frame 0 · qué lo retiene
 - **Único experimento (1 debilidad de `retention-tracker.csv`):**
 
 ## Base medida vs. Meta *(solo en v2, rediseños o pruebas A/B)*

@@ -4,7 +4,7 @@ Base visual real usada para fijar el sistema **v2 — Minecraft Native Motion** 
 
 ## Lenguaje de movimiento
 
-- [cadencia-variable.md](cadencia-variable.md): cadencia por emoción inspirada en *Spider-Man: Into the Spider-Verse*. Niveles, tabla de emociones, recetas probadas por herramienta y fuentes.
+- [cadencia-variable.md](cadencia-variable.md): cadencia por emoción y movimiento de cuerpo rígido inspirados en *Spider-Man: Into the Spider-Verse*, *The Lego Movie* y *The Lego Batman Movie*. Niveles, tabla de emociones, *brick blur* / *replacement*, recetas probadas por herramienta y fuentes.
 
 ## Referencias en video — `references/ccleaf/minecraft/` (`338` carpetas en `19` grupos, `2026-12-20`)
 
@@ -37,5 +37,14 @@ Cuando se quiera alinear también el pacing/edición narrativa con `@SpeedSilver
 | [speedsilver-sword4000/thumbs/](speedsilver-sword4000/thumbs/) | 12 miniaturas con vistas en el nombre + 3 mosaicos de los 40 videos | Año y vistas en el nombre | Tipos de miniatura y contraejemplos |
 | [dimaxxing-style.md](dimaxxing-style.md) | @dimaxxing (66 videos, muestra de 10) y @dimaxxed (3) | Canal completo + intros 0–60 s | Miniaturas por tipo y vistas, fórmula de hook, 12 mecánicas de comedia verbal y 10 técnicas de comedia visual, cortes y palabras/min medidos, loudness y cama musical, censo de 231 temas, stack de mods de look y sonido |
 | [dimaxxing/frames/](dimaxxing/frames/) · [dimaxxing/thumbs/](dimaxxing/thumbs/) | 44 frames (`dx-`, `dx-humor_`, `dxd-`) y 18 miniaturas | En el nombre | Zooms, GUI nativa, bingo, comentarios, tarjetas de capítulo; mosaicos de miniaturas por fecha |
+| [voxlo-style.md](voxlo-style.md) | `@voxlo.mp4` — Reel `Dgn99T8TyYn` (*Time Only Moves When He's Here*, 2:42, 234K likes) | Completo (0–162 s) + contacto intro 0–30 s | **Estructuración de idea, guion, gags y premisas**: mecánica real de Minecraft (chunks/random ticks/logoff) narrada en 1ª persona por un aldeano niño; callbacks, humor seco, contraste cósmico-cotidiano y giro emocional |
+| [skitlessq-style.md](skitlessq-style.md) | `@skitlessq` (`instagram.com/skitlessq`) — 5 Reels (`DfNTwTvRf1C` 3.2M, `Dd9QKeqzhhI` 2.2M, `DeUmXt4zBGv` 1.7M, `Dc3wHsTz-i5` 1.6M, `DgdPB6kROBC` 1.0M) | Completos (11–59 s) + contact sheets + grid | **Animación 3D corta de Minecraft (11–59 s)**: acting con ojos 2D planos sin boca, contrapicados cómicos, plano-contraplano rápido, impact flash blanco, caption pixel superior sin caja (con cuenta regresiva viva) y remate en seco |
+| [minecraft-official-trailers-style.md](minecraft-official-trailers-style.md) | 18 tráileres oficiales, de 1.14 a 26.3 y *Deep Freeze* ([hojas](minecraft-official-trailers/)) | Completos, un cuadro cada 2 o 3 s | **Look por defecto de los episodios nuevos**: luz por situación, niebla y dispersión, materiales, oclusión ambiental, fuentes que emiten, partículas y color, con medidas y las llamadas de `mc_look.py` |
 
 Los frames son de videos de terceros: se usan solo como referencia local, están en `.gitignore` y no se copian a plantillas ni exports.
+
+## Hooks propios y descomposición conceptual (otros nichos)
+
+- **[hooks-swipe.md](hooks-swipe.md):** registro vivo de hooks propios medidos desde `episodes/retention-tracker.csv`.
+- **Al añadir un referente de otro nicho** (no solo forma/FPS/LUFS), anota por qué funcionó su concepto en 5 campos:
+  `| Referente | Concepto en 1 frase | Objetivo | Progresión | Incertidumbre | Payoff |`

@@ -1,0 +1,2 @@
+rank,url,id,duration_s,width,height,fps,cuts_gt_018,cuts_per_min,lufs_i,tempo_median_pct,tempo_quiet_pct,tempo_active_pct,subject,format,notes
+1,https://www.instagram.com/reel/DhRL-YhIGaS/,DhRL-YhIGaS,26.33,1080,1920,24.0,60,136.7,-14.0,27.9,2.8,96.1,Avant-garde archival collage (Opus 5.6),archival_film_ai,Prompt completo por compases (84 BPM) + 7 archivos CC0 + grade unificado; 18.7-20.1s silencio detectado por tempo.py

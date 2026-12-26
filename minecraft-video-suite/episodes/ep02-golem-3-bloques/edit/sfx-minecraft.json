@@ -1,0 +1,626 @@
+[
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0001_entity.player.attack.strong.wav",
+  "cuadro": 1,
+  "desde": 0,
+  "cuadros": 5
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0001_entity.villager.hurt.wav",
+  "cuadro": 1,
+  "desde": 0,
+  "cuadros": 6
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0024_block.wood.fall.wav",
+  "cuadro": 24,
+  "desde": 23,
+  "cuadros": 14
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0051_block.wood.hit.wav",
+  "cuadro": 51,
+  "desde": 50,
+  "cuadros": 5
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0059_block.wood.hit.wav",
+  "cuadro": 59,
+  "desde": 58,
+  "cuadros": 5
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0073_item.armor.equip_iron.wav",
+  "cuadro": 73,
+  "desde": 72,
+  "cuadros": 14
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0093_item.armor.equip_iron.wav",
+  "cuadro": 93,
+  "desde": 92,
+  "cuadros": 14
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0109_entity.iron_golem.step.wav",
+  "cuadro": 109,
+  "desde": 108,
+  "cuadros": 13
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0109_block.iron.hit.wav",
+  "cuadro": 109,
+  "desde": 108,
+  "cuadros": 5
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0121_entity.iron_golem.step.wav",
+  "cuadro": 121,
+  "desde": 120,
+  "cuadros": 13
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0121_block.iron.hit.wav",
+  "cuadro": 121,
+  "desde": 120,
+  "cuadros": 5
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0142_block.gravel.step.wav",
+  "cuadro": 142,
+  "desde": 141,
+  "cuadros": 4
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0146_block.gravel.step.wav",
+  "cuadro": 146,
+  "desde": 145,
+  "cuadros": 4
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0150_block.gravel.step.wav",
+  "cuadro": 150,
+  "desde": 149,
+  "cuadros": 4
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0154_block.gravel.step.wav",
+  "cuadro": 154,
+  "desde": 153,
+  "cuadros": 4
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0158_block.gravel.step.wav",
+  "cuadro": 158,
+  "desde": 157,
+  "cuadros": 4
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0162_block.gravel.step.wav",
+  "cuadro": 162,
+  "desde": 161,
+  "cuadros": 4
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0166_block.gravel.step.wav",
+  "cuadro": 166,
+  "desde": 165,
+  "cuadros": 4
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0170_block.gravel.step.wav",
+  "cuadro": 170,
+  "desde": 169,
+  "cuadros": 4
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0174_block.gravel.step.wav",
+  "cuadro": 174,
+  "desde": 173,
+  "cuadros": 4
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0142_entity.iron_golem.step.wav",
+  "cuadro": 142,
+  "desde": 141,
+  "cuadros": 11
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0142_block.iron.hit.wav",
+  "cuadro": 142,
+  "desde": 141,
+  "cuadros": 5
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0154_entity.iron_golem.step.wav",
+  "cuadro": 154,
+  "desde": 153,
+  "cuadros": 11
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0154_block.iron.hit.wav",
+  "cuadro": 154,
+  "desde": 153,
+  "cuadros": 5
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0166_entity.iron_golem.step.wav",
+  "cuadro": 166,
+  "desde": 165,
+  "cuadros": 11
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0166_block.iron.hit.wav",
+  "cuadro": 166,
+  "desde": 165,
+  "cuadros": 5
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0178_entity.iron_golem.step.wav",
+  "cuadro": 178,
+  "desde": 177,
+  "cuadros": 11
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0178_block.iron.hit.wav",
+  "cuadro": 178,
+  "desde": 177,
+  "cuadros": 5
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0190_entity.iron_golem.step.wav",
+  "cuadro": 190,
+  "desde": 189,
+  "cuadros": 11
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0190_block.iron.hit.wav",
+  "cuadro": 190,
+  "desde": 189,
+  "cuadros": 5
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0202_entity.iron_golem.step.wav",
+  "cuadro": 202,
+  "desde": 201,
+  "cuadros": 12
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0202_block.iron.hit.wav",
+  "cuadro": 202,
+  "desde": 201,
+  "cuadros": 5
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0214_entity.iron_golem.step.wav",
+  "cuadro": 214,
+  "desde": 213,
+  "cuadros": 12
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0214_block.iron.hit.wav",
+  "cuadro": 214,
+  "desde": 213,
+  "cuadros": 5
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0226_entity.iron_golem.step.wav",
+  "cuadro": 226,
+  "desde": 225,
+  "cuadros": 12
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0226_block.iron.hit.wav",
+  "cuadro": 226,
+  "desde": 225,
+  "cuadros": 5
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0238_entity.iron_golem.step.wav",
+  "cuadro": 238,
+  "desde": 237,
+  "cuadros": 11
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0238_block.iron.hit.wav",
+  "cuadro": 238,
+  "desde": 237,
+  "cuadros": 5
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0250_entity.iron_golem.step.wav",
+  "cuadro": 250,
+  "desde": 249,
+  "cuadros": 12
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0250_block.iron.hit.wav",
+  "cuadro": 250,
+  "desde": 249,
+  "cuadros": 5
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0262_entity.iron_golem.step.wav",
+  "cuadro": 262,
+  "desde": 261,
+  "cuadros": 11
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0262_block.iron.hit.wav",
+  "cuadro": 262,
+  "desde": 261,
+  "cuadros": 5
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0176_block.gravel.step.wav",
+  "cuadro": 176,
+  "desde": 175,
+  "cuadros": 5
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0184_block.gravel.step.wav",
+  "cuadro": 184,
+  "desde": 183,
+  "cuadros": 5
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0192_block.gravel.step.wav",
+  "cuadro": 192,
+  "desde": 191,
+  "cuadros": 5
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0188_item.armor.equip_leather.wav",
+  "cuadro": 188,
+  "desde": 187,
+  "cuadros": 9
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0194_block.gravel.place.wav",
+  "cuadro": 194,
+  "desde": 193,
+  "cuadros": 4
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0223_block.gravel.place.wav",
+  "cuadro": 223,
+  "desde": 222,
+  "cuadros": 8
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0251_block.gravel.place.wav",
+  "cuadro": 251,
+  "desde": 250,
+  "cuadros": 11
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0268_entity.iron_golem.step.wav",
+  "cuadro": 268,
+  "desde": 267,
+  "cuadros": 12
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0268_block.iron.hit.wav",
+  "cuadro": 268,
+  "desde": 267,
+  "cuadros": 5
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0280_entity.iron_golem.step.wav",
+  "cuadro": 280,
+  "desde": 279,
+  "cuadros": 11
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0280_block.iron.hit.wav",
+  "cuadro": 280,
+  "desde": 279,
+  "cuadros": 5
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0292_entity.iron_golem.step.wav",
+  "cuadro": 292,
+  "desde": 291,
+  "cuadros": 12
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0292_block.iron.hit.wav",
+  "cuadro": 292,
+  "desde": 291,
+  "cuadros": 5
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0304_entity.iron_golem.step.wav",
+  "cuadro": 304,
+  "desde": 303,
+  "cuadros": 11
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0304_block.iron.hit.wav",
+  "cuadro": 304,
+  "desde": 303,
+  "cuadros": 5
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0316_entity.iron_golem.step.wav",
+  "cuadro": 316,
+  "desde": 315,
+  "cuadros": 12
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0316_block.iron.hit.wav",
+  "cuadro": 316,
+  "desde": 315,
+  "cuadros": 5
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0328_entity.iron_golem.step.wav",
+  "cuadro": 328,
+  "desde": 327,
+  "cuadros": 12
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0328_block.iron.hit.wav",
+  "cuadro": 328,
+  "desde": 327,
+  "cuadros": 5
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0340_entity.iron_golem.step.wav",
+  "cuadro": 340,
+  "desde": 339,
+  "cuadros": 12
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0340_block.iron.hit.wav",
+  "cuadro": 340,
+  "desde": 339,
+  "cuadros": 5
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0352_entity.iron_golem.step.wav",
+  "cuadro": 352,
+  "desde": 351,
+  "cuadros": 12
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0352_block.iron.hit.wav",
+  "cuadro": 352,
+  "desde": 351,
+  "cuadros": 5
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0364_entity.iron_golem.step.wav",
+  "cuadro": 364,
+  "desde": 363,
+  "cuadros": 13
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0364_block.iron.hit.wav",
+  "cuadro": 364,
+  "desde": 363,
+  "cuadros": 5
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0281_block.gravel.place.wav",
+  "cuadro": 281,
+  "desde": 280,
+  "cuadros": 6
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0323_block.gravel.place.wav",
+  "cuadro": 323,
+  "desde": 322,
+  "cuadros": 8
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0362_block.gravel.place.wav",
+  "cuadro": 362,
+  "desde": 361,
+  "cuadros": 6
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0284_block.gravel.step.wav",
+  "cuadro": 284,
+  "desde": 283,
+  "cuadros": 4
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0326_block.gravel.step.wav",
+  "cuadro": 326,
+  "desde": 325,
+  "cuadros": 4
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0386_block.gravel.place.wav",
+  "cuadro": 386,
+  "desde": 385,
+  "cuadros": 3
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0392_block.gravel.place.wav",
+  "cuadro": 392,
+  "desde": 391,
+  "cuadros": 3
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0398_block.gravel.place.wav",
+  "cuadro": 398,
+  "desde": 397,
+  "cuadros": 3
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0423_item.armor.equip_iron.wav",
+  "cuadro": 423,
+  "desde": 422,
+  "cuadros": 16
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0437_entity.iron_golem.attack.wav",
+  "cuadro": 437,
+  "desde": 436,
+  "cuadros": 7
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0439_block.gravel.break.wav",
+  "cuadro": 439,
+  "desde": 438,
+  "cuadros": 8
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0439_block.iron.hit.wav",
+  "cuadro": 439,
+  "desde": 438,
+  "cuadros": 17
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0484_item.armor.equip_leather.wav",
+  "cuadro": 484,
+  "desde": 483,
+  "cuadros": 9
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0488_block.gravel.break.wav",
+  "cuadro": 488,
+  "desde": 487,
+  "cuadros": 6
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0488_block.iron.hit.wav",
+  "cuadro": 488,
+  "desde": 487,
+  "cuadros": 12
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0502_block.iron.hit.wav",
+  "cuadro": 502,
+  "desde": 501,
+  "cuadros": 3
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0523_item.armor.equip_leather.wav",
+  "cuadro": 523,
+  "desde": 522,
+  "cuadros": 9
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0535_block.azalea.step.wav",
+  "cuadro": 535,
+  "desde": 534,
+  "cuadros": 7
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0568_item.armor.equip_iron.wav",
+  "cuadro": 568,
+  "desde": 567,
+  "cuadros": 14
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0586_block.azalea.step.wav",
+  "cuadro": 586,
+  "desde": 585,
+  "cuadros": 6
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0602_item.armor.equip_iron.wav",
+  "cuadro": 602,
+  "desde": 601,
+  "cuadros": 14
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0638_block.iron_trapdoor.open.wav",
+  "cuadro": 638,
+  "desde": 637,
+  "cuadros": 3
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0646_block.iron_trapdoor.open.wav",
+  "cuadro": 646,
+  "desde": 645,
+  "cuadros": 3
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0654_block.iron_trapdoor.open.wav",
+  "cuadro": 654,
+  "desde": 653,
+  "cuadros": 3
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0667_item.armor.equip_iron.wav",
+  "cuadro": 667,
+  "desde": 666,
+  "cuadros": 9
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0668_block.gravel.place.wav",
+  "cuadro": 668,
+  "desde": 667,
+  "cuadros": 14
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0697_entity.iron_golem.step.wav",
+  "cuadro": 697,
+  "desde": 696,
+  "cuadros": 15
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0697_block.gravel.break.wav",
+  "cuadro": 697,
+  "desde": 696,
+  "cuadros": 7
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0697_block.iron.hit.wav",
+  "cuadro": 697,
+  "desde": 696,
+  "cuadros": 16
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0715_item.armor.equip_leather.wav",
+  "cuadro": 715,
+  "desde": 714,
+  "cuadros": 6
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0721_item.armor.equip_leather.wav",
+  "cuadro": 721,
+  "desde": 720,
+  "cuadros": 6
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0727_item.armor.equip_leather.wav",
+  "cuadro": 727,
+  "desde": 726,
+  "cuadros": 6
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0751_item.armor.equip_iron.wav",
+  "cuadro": 751,
+  "desde": 750,
+  "cuadros": 14
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0760_entity.iron_golem.attack.wav",
+  "cuadro": 760,
+  "desde": 759,
+  "cuadros": 6
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0762_block.iron.hit.wav",
+  "cuadro": 762,
+  "desde": 761,
+  "cuadros": 14
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0762_entity.player.attack.knockback.wav",
+  "cuadro": 762,
+  "desde": 761,
+  "cuadros": 4
+ },
+ {
+  "archivo": "clips/sfx-minecraft/sfx-minecraft_0762_entity.player.hurt.wav",
+  "cuadro": 762,
+  "desde": 761,
+  "cuadros": 7
+ }
+]

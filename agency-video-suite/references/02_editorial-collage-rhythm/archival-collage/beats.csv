@@ -1,0 +1,12 @@
+url,reel_name,beat_order,time_range,beat_type,on_screen_text,visual_note,b2b_fit
+https://www.instagram.com/reel/DhRL-YhIGaS/,DhRL_archival,1,0.00-1.54s,overture,"Nothing exists but thoughts! / the universe is composed...",Pintura clasica -> haz de luz -> aceleracion 1 frame/img redondas centradas + flash,Medio (intro conceptual)
+https://www.instagram.com/reel/DhRL-YhIGaS/,DhRL_archival,2,1.54-4.40s,concentric_morph,,Iris azul -> turbina -> cupula -> colisionador -> roseton con centro fijo + circulo rojo a mano cruzando cortes,Muy alto (M11 + centro fijo)
+https://www.instagram.com/reel/DhRL-YhIGaS/,DhRL_archival,3,4.40-7.25s,silhouette_rhyme,,Manos rezando -> catedral -> cohete -> flecha roja cruzando cortes -> pulmon RX a bombardero -> ballena a cohete,Alto (rima de silueta)
+https://www.instagram.com/reel/DhRL-YhIGaS/,DhRL_archival,4,7.25-10.11s,liturgy_rhyme,"A WHEEL IN THE MIDDLE OF A WHEEL",Nave gotica oro/azul <-> hangar -> hostia a oblea de silicio -> angel a satelite,Alto (contraste analogico/tech)
+https://www.instagram.com/reel/DhRL-YhIGaS/,DhRL_archival,5,10.11-12.97s,anatomy_voltage,,Arbol vascular rojo -> rayos X -> relampago -> microscopia -> relieve 3D -> eclipse (omitido en prompt),Medio
+https://www.instagram.com/reel/DhRL-YhIGaS/,DhRL_archival,6,12.97-15.83s,archive_fire,,Banda optica de audio en el borde + archivo carmesi + fenaquistiscopio + grabados (omitido en prompt),Alto (recurso estetico)
+https://www.instagram.com/reel/DhRL-YhIGaS/,DhRL_archival,7,15.83-18.68s,cataclysm,,Gran Ola Hokusai -> hongo nuclear -> fuego Turner -> El Grito duotono rojo (omitido en prompt),Medio
+https://www.instagram.com/reel/DhRL-YhIGaS/,DhRL_archival,8,18.68-20.04s,silence_hold,"there was silence in heaven...",Unico plano largo casi quieto + disolucion a nube de puntos 3D (respiro medido por tempo.py),Muy alto (contraste de ritmo)
+https://www.instagram.com/reel/DhRL-YhIGaS/,DhRL_archival,9,20.04-21.50s,knockout_type,"THERE ARE NO DIFFERENCES OF DEGREE",Una palabra gigante por pulso actuando como mascara de video saturado en movimiento,Muy alto (M10 hook SaaS)
+https://www.instagram.com/reel/DhRL-YhIGaS/,DhRL_archival,10,21.54-24.40s,locked_center_dive,"The centre and periphery...",Cabeza fija al centro con halos cambiando cada 2-4 frames -> zoom infinito por 12 discos anidados,Muy alto (M12 producto centro)
+https://www.instagram.com/reel/DhRL-YhIGaS/,DhRL_archival,11,24.40-26.30s,mosaic_pullback,,Mosaico de frames propios del video que al alejarse reconstruye el iris/ojo final,Alto (cierre firma)

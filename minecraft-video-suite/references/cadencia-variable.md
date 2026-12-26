@@ -1,7 +1,7 @@
-# Cadencia variable — Lenguaje de movimiento inspirado en *Spider-Man: Into the Spider-Verse*
+# Cadencia variable — Lenguaje de movimiento (*Spider-Verse*, *The Lego Movie* y *The Lego Batman Movie*)
 
 > **Qué es:** la norma de animación de personajes, mobs y objetos protagonistas de la suite. Complementa la paleta, el acabado y el ritmo de [mc-animation-patterns.md](mc-animation-patterns.md) y [mc-style-speedsilver](../.agents/skills/mc-style-speedsilver/SKILL.md); no los reemplaza.
-> **Fecha:** 2026-12-21. Fuentes en la sección 9. Las recetas de la sección 6 se probaron en las herramientas instaladas.
+> **Actualizado:** 2026-12-23 (calibración de fluidez a **30 fps** con referencia `@skitlessq`). Fuentes en la sección 9. Las recetas de la sección 6 se probaron en las herramientas instaladas.
 
 ## 1. La idea
 
@@ -24,24 +24,28 @@ Si faltan los arcos y el espaciado, bajar la cadencia solo produce una animació
 
 | Término | Significado |
 | :--- | :--- |
-| **FPS del proyecto** | Fotogramas del archivo final: 30 o 60. No se tocan |
+| **FPS del proyecto** | Fotogramas del archivo final: **30 fps por defecto** (o 60). No bajar a 24 fps: a 24, `C2` cae a 12 poses/s y se percibe demasiado *choppy* |
 | **Hold** | Fotogramas que dura una pose antes de cambiar |
 | **En unos, doses, treses…** | Hold de 1, 2, 3… fotogramas. Viene de la animación a mano, sobre 24 fps |
 | **Cadencia** | Poses nuevas por segundo: FPS del proyecto ÷ hold |
 
-### Niveles del sistema
+### Niveles del sistema (calibración fluida 30 fps — Spider-Verse + `@skitlessq`)
 
-El cine trabaja a 24 fps y la suite a 30 o 60. Usa los niveles `C`, no los números de hold sueltos, para que el efecto se vea igual en ambos.
+La suite trabaja a **30 fps** (o 60). Usa los niveles `C`, no los números de hold sueltos, para que el efecto se vea igual en ambos. **Regla de fluidez:** mantener el sello *snappy* sin caer en rigidez excesiva — usar **`C1` (30 poses/s)** en acción rápida, desplazamientos, golpes, esquives y acercamientos, y **`C2` (15 poses/s)** en poses contenidas, actuación y remates cómicos.
 
-| Nivel | Hold a 30 fps | Hold a 60 fps | Poses/s | Equivalente en cine (24 fps) | Sensación |
+| Nivel | Hold a 30 fps | Hold a 60 fps | Poses/s | Equivalente en cine (24 fps) | Sensación y uso |
 | :--- | :---: | :---: | :---: | :--- | :--- |
-| `C1` | 1 | 2 | 30 | unos (24/s) | Dominio, gracia, ligereza |
-| **`C2` (base)** | **2** | **4** | **15** | doses (12/s) | Dibujo animado, nítido y vivo |
-| `C3` | 3 | 6 | 10 | treses (8/s) | Torpe, nervioso, artesanal |
-| `C4` | 4 | 8 | 7,5 | cuatros (6/s) | Pesado, roto, amenazante |
-| `C6` | 6 | 12 | 5 | seises (4/s) | Golpe, shock, *glitch*. Solo momentos breves |
+| **`C1` (acción/fluido)** | **1** | **2** | **30** | unos (24/s) | Fluido y curado: combate, carreras, saltos, esquives, golpes, giros rápidos, acercamientos a cámara |
+| **`C2` (base expresiva)** | **2** | **4** | **15** | doses (12/s) | Toque *choppy* controlado: poses claras, diálogo/actuación, anticipación, remates cómicos |
+| `C3` *(uso breve)* | 3 | 6 | 10 | treses (8/s) | Torpe, nervioso o duda puntual (**máx. ~0,8 s** seguidos; evitar tramos largos que se sientan trabados) |
+| `C4` *(uso breve)* | 4 | 8 | 7,5 | cuatros (6/s) | Pesado, amenazante (mobs colosales tipo Warden/Golem en pisada o carga) |
+| `C6` *(impacto)* | 6 | 12 | 5 | seises (4/s) | Golpe, shock, *impact frame*. Solo 1–2 poses breves |
 
 ## 3. Qué hicieron en las películas
+
+### *Spider-Man: Into the Spider-Verse* y *Across the Spider-Verse*
+
+Aportan la **cadencia expresiva**, el contraste entre personajes/partes del cuerpo y los *smears* limpios sin *motion blur*.
 
 | Hecho | Solidez |
 | :--- | :--- |
@@ -54,24 +58,40 @@ El cine trabaja a 24 fps y la suite a 30 o 60. Usa los niveles `C`, no los núme
 | Hobie, en la secuela *Across the Spider-Verse*: chaqueta en cuatros, cuerpo en treses, partes en doses y guitarra a veces en seises (Alan Hawkins, jefe de animación de personajes) [4] | Equipo |
 | Miles empieza en doses junto a un Peter en unos, y pasa a unos cuando gana confianza [5][6] | Lectura muy extendida de comentaristas. No encontramos una cita del equipo que la confirme |
 
-**Qué es nuestro:** la tabla de emociones de la sección 4 es una regla de esta suite. Amplía la lectura de Miles y el caso de Hobie; no es una tabla del estudio.
+### *The Lego Movie* (2014) y *The Lego Batman Movie* (2017)
 
-## 4. La emoción decide la cadencia
+Aportan el **criterio de cuerpo rígido**: cómo lograr un movimiento lleno de vida sin *squash and stretch* ni deformación orgánica, igual que el `Simple Rig` de Minecraft.
 
-Se empieza en `C2`. Se cambia solo cuando el estado del personaje cambia.
+| Hecho | Solidez |
+| :--- | :--- |
+| En *The Lego Movie* animaron en doses y treses para imitar el *stop-motion* físico y respetar las limitaciones reales del juguete: sin *squash and stretch* ni dobleces imposibles en brazos o piernas (Phil Lord, Chris McKay y Rob Coleman) [7] | Equipo |
+| Evitaron el *motion blur* CGI estándar y lo sustituyeron por ***brick blur***: una tira o estela de piezas con los colores del personaje que sugiere la velocidad sin romper la estética de bloques (Aidan Sarsfield, supervisor de CG) [8] | Equipo |
+| En *The Lego Batman Movie* usaron piezas negras y amarillas detrás de Batman como *brick blur* en lugar de desenfoque tradicional o *smears* dibujados [9] | Equipo / cobertura técnica |
+| En *The Lego Batman Movie* mezclaron cadencias según la parte y la velocidad: cuerpos en cuatros o seises con bocas en doses, y paso a unos en secuencias de acción muy rápidas donde los holds largos resultaban bruscos [9] | Equipo / cobertura técnica |
+| En lugar de deformar mallas rígidas, aplicaron ***replacement animation*** (sustitución de piezas): cambiar una capucha/expresión por otra o reemplazar un brazo/prop por uno distinto en el fotograma siguiente [10] | Equipo / cobertura técnica |
+| Aunque mantuvieron los personajes rígidos sin *motion blur*, reintrodujeron desenfoque parcial selectivo en agua, salpicaduras y ciertos paneos rápidos para que no vibraran ni perdieran lectura [10] | Equipo / cobertura técnica |
+| Todos los efectos visuales (agua, humo, fuego, explosiones) se construyeron con piezas del propio mundo para sostener la ilusión física [7][8][10] | Equipo |
+
+**Qué tomamos de cada una:** *Spider-Verse* guía cuándo y por qué cambia la cadencia (sección 4). *The Lego Movie* y *The Lego Batman Movie* guían cómo se mueve un cuerpo **rígido y modular** sin deformarlo: holds en `C2`/`C3`/`C4`, *replacement* de piezas, *brick blur* con cubos y VFX del mismo lenguaje de bloques.
+
+**Qué es nuestro:** la tabla de emociones de la sección 4 es una regla de esta suite. Amplía la lectura de Miles, el caso de Hobie y la mezcla de cadencias de *Lego Batman*; no es una tabla de ningún estudio.
+
+## 4. La emoción y la velocidad deciden la cadencia
+
+A **30 fps**, alterna con criterio entre **`C2` (15 poses/s)** para poses/actuación y **`C1` (30 poses/s)** para cualquier movimiento rápido o fluido (como hace `@skitlessq` en sus últimos videos y *The Lego Batman Movie* en acción). No fuerces `C2` ni `C3` en acciones largas donde se pierda fluidez.
 
 | Estado o momento | Cadencia | Cómo se anima | Ejemplo en Minecraft |
 | :--- | :--- | :--- | :--- |
-| Normal, curioso | `C2` | Poses claras, cabeza que se adelanta al cuerpo | Jugador que se asoma a una cueva |
-| Inseguro, novato, asustado | `C3` | Anticipación larga, correcciones pequeñas, pose que no termina de asentarse | Primera noche sin refugio |
-| Gana confianza | `C3 → C2 → C1` | Cada escalón coincide con un logro visible | El mismo salto fallado y luego clavado |
-| Dominio, vuelo, elegancia | `C1` | Arcos amplios y continuos | Elytra, combo perfecto |
-| Enojo, ataque | `C2`, golpe en `C6`, salida en `C1` | Pose extrema sostenida y descarga rápida | Golpe crítico con maza |
-| Peso, amenaza | `C4` | Pocas poses, muy separadas; el suelo responde en unos | Warden, Ravager |
-| Sobrenatural, *glitch* | Cuerpo `C3`, parte alterada `C6` | Las partes cambian en fotogramas distintos | Enderman antes de teletransportarse |
+| Normal, actuación, poses | `C2` (a 30 fps) | Poses claras, cabeza que se adelanta al cuerpo; suave y nítido | Jugador que se asoma o reacciona |
+| Acción rápida, carrera, combate, esquive | `C1` | Arcos amplios y continuos; fluidez curada | 1v1, esquive, salto, caída, acercamiento a cámara |
+| Inseguro, duda breve | `C3` *(breve)* → `C2` | Anticipación corta (< 0,8 s) antes de pasar a `C2`/`C1` | Duda antes de abrir una puerta o saltar |
+| Gana confianza | `C2 → C1` | El salto a `C1` coincide con el logro visible | El mismo salto fallado y luego clavado |
+| Enojo, ataque | `C2` en carga, golpe en `C6` (1–2 poses), descarga en `C1` | Pose extrema sostenida y descarga fluida | Golpe crítico con espada o maza |
+| Peso, amenaza | `C4` *(breve)* o `C2` | Pocas poses muy separadas; suelo y cámara en `C1` | Warden, Ravager, Golem |
+| Sobrenatural, *glitch* | Cuerpo `C2`/`C3`, parte alterada `C6` | Las partes cambian en fotogramas distintos | Enderman antes de teletransportarse |
 | Shock, revelación | `C6`, 1 o 2 poses | Silueta congelada; cámara y partículas siguen | Ver el `0` en el contador de tótems |
-| Tristeza, agotamiento | `C3` | Poca amplitud, caídas lentas | Perder el mundo hardcore |
-| Cámara lenta | `C1` o `C2` | Se aplica después de ralentizar | Clímax |
+| Tristeza, agotamiento | `C2` con poca amplitud (o `C3` muy breve) | Caídas lentas sin que se sienta trabado | Perder el mundo hardcore |
+| Cámara lenta | `C1` | Fluido sobre el tiempo final | Clímax |
 
 ### Cómo cambiar de nivel
 
@@ -90,7 +110,7 @@ Se empieza en `C2`. Se cambia solo cuando el estado del personaje cambia.
 | Accesorios (capa, arma, ítem en mano) | Igual que el cuerpo, o un nivel más lento si el personaje es caótico |
 | Mobs de fondo | `C2` constante, sin competir con el protagonista |
 | Mundo, cielo, agua, luz | Todos los fotogramas |
-| Partículas y bloques que caen | Todos los fotogramas; `C2` si son dibujo 2D hecho a mano |
+| Partículas, fluidos y bloques que caen | Todos los fotogramas (como en *Lego Batman*, para que no vibren); `C2` si son dibujo 2D o sprites hechos a mano |
 | Sprites protagonistas en HUD | `C2` en la entrada y en el gesto; un nivel distinto si el beat lo pide |
 | Texto, cifras, barras, mapas y paneles | Todos los fotogramas. La lectura manda |
 
@@ -101,7 +121,9 @@ Máximo **tres cadencias visibles a la vez**, sin contar la cámara, y **una sol
 - **Pose a pose.** Primero anticipación, contacto, extremo y asentamiento; cada pose debe leerse como silueta. El `Simple Rig` no tiene cara, así que la pose carga toda la emoción.
 - **Diseña arcos y espaciado en unos** y aplica la cadencia al final. Ajusta los keyframes para que los extremos caigan en un fotograma que se muestra.
 - **Espaciado desigual.** Separa mucho las poses en la parte rápida y júntalas al llegar. Un espaciado uniforme convierte el hold en trabado.
-- **Sin *motion blur* en entidades con cadencia.** Para un movimiento muy rápido, usa un *smear* de 1 o 2 fotogramas con lenguaje de bloques: extremidad estirada, copia dura de la pose anterior o rastro de píxeles.
+- **Cuerpo rígido, sin *squash & stretch* orgánico.** Al estilo de *The Lego Movie*, no dobles ni comprimas extremidades del `Simple Rig` como goma. Vende la fuerza con la pose, la anticipación y el tiempo de hold. Cuando una acción o expresión necesite una forma que el rig no tiene, usa **sustitución de pieza** (*replacement*): cambia el ítem, la textura o una variante rígida en el fotograma de contacto.
+- **Sin *motion blur* en entidades con cadencia.** Para un movimiento muy rápido, usa un ***brick blur*** / *smear* de 1 o 2 fotogramas con lenguaje de bloques (criterio de *The Lego Movie* y *Lego Batman*): estela corta de cubos o píxeles con los colores del personaje, extremidad reemplazada por una tira rígida o copia dura de la pose anterior.
+- **VFX del propio mundo.** Siempre que la toma lo permita, humo, chispas, salpicaduras y explosiones usan cubos o partículas pixeladas de Minecraft en lugar de simulaciones realistas ajenas al estilo.
 - **Holds vivos.** En una pausa de más de 0,5 s, conserva una deriva mínima en la misma cadencia. El shock es la excepción.
 
 ### Dos fallos que hay que prevenir
@@ -225,7 +247,11 @@ La última prueba es la decisiva y se hace viendo el clip en movimiento, no con 
 4. [befores & afters, 2023](https://beforesandafters.com/2023/06/17/the-across-the-spider-verse-spider-punk-character-hobie-was-animated-with-different-frame-rates-for-different-parts-of-his-own-body-and-accessories/): Alan Hawkins, sobre la secuela.
 5. [ComicBook.com, 2019](https://comicbook.com/marvel/news/spider-man-into-the-spider-verse-vfx-animation-break-down): resumen de un video de Corridor Crew, ajeno a la producción.
 6. [Marilajane, 2024](https://marilajane.substack.com/p/into-the-spider-verse-animation-techniques): análisis de una autora ajena a la producción.
+7. [*The Credits* (Motion Picture Association), 2014](https://motionpictures.org/2014/02/how-the-lego-movie-got-its-stop-motion-look/): *The Lego Movie*, animación en doses/treses y limitaciones físicas del juguete (Phil Lord, Chris McKay, Rob Coleman).
+8. [*fxguide*, 2014](https://www.fxguide.com/featured/brick-by-brick-how-animal-logic-crafted-the-lego-movie/): *The Lego Movie*, *brick blur* y VFX de ladrillos en Animal Logic (Aidan Sarsfield).
+9. [*Animation Magazine*, 2017](https://www.animationmagazine.net/2017/02/clicking-into-place/): *The Lego Batman Movie*, mezcla de cadencias (cuerpos en cuatros/seises, bocas en doses, acción en unos) y *brick blur* (Chris McKay, Rob Coleman).
+10. [*fxguide*, 2017](https://www.fxguide.com/featured/the-batman-movie-keeping-it-real/): *The Lego Batman Movie*, *replacement animation*, sustitución de piezas/expresiones y *motion blur* selectivo en agua y paneos.
 
 Para profundizar en el problema técnico de simular sobre animación escalonada: [charla de SIGGRAPH 2023](https://history.siggraph.org/learning/fitting-variable-rate-animation-into-a-modern-feature-film-pipeline-by-oskarsson-and-chazot).
 
-**Pendiente:** no hay fotogramas de la película en `references/`; la investigación se basa en entrevistas. La tabla de emociones se ajustará con el primer clip piloto.
+**Pendiente:** no hay fotogramas de las películas (*Spider-Verse*, *The Lego Movie*, *The Lego Batman Movie*) en `references/`; la investigación se basa en entrevistas y cobertura técnica. La tabla de emociones y el *brick blur* se ajustarán con el primer clip piloto.

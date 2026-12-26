@@ -1,0 +1,650 @@
+{
+ "version": 1,
+ "duration": 36.55,
+ "source": {
+  "asr": "parakeet-ultra",
+  "device": "NVIDIA GeForce RTX 2050",
+  "language": "es",
+  "mode": "libre",
+  "times": "parakeet-ultra"
+ },
+ "words": [
+  {
+   "id": "w_0001",
+   "text": "El",
+   "start": 0.0,
+   "end": 0.24,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0002",
+   "text": "primer",
+   "start": 0.24,
+   "end": 0.56,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0003",
+   "text": "huevo",
+   "start": 0.56,
+   "end": 1.12,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0004",
+   "text": "le",
+   "start": 1.12,
+   "end": 1.28,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0005",
+   "text": "pareció",
+   "start": 1.28,
+   "end": 1.84,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0006",
+   "text": "un",
+   "start": 1.84,
+   "end": 2.08,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0007",
+   "text": "accidente.",
+   "start": 2.08,
+   "end": 3.04,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0008",
+   "text": "El",
+   "start": 3.04,
+   "end": 3.28,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0009",
+   "text": "segundo",
+   "start": 3.28,
+   "end": 3.84,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0010",
+   "text": "ya",
+   "start": 4.08,
+   "end": 4.4,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0011",
+   "text": "venía",
+   "start": 4.4,
+   "end": 4.96,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0012",
+   "text": "apuntado.",
+   "start": 4.96,
+   "end": 6.24,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0013",
+   "text": "Estaba",
+   "start": 6.24,
+   "end": 6.64,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0014",
+   "text": "en",
+   "start": 6.64,
+   "end": 6.8,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0015",
+   "text": "un",
+   "start": 6.8,
+   "end": 7.12,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0016",
+   "text": "mundo",
+   "start": 7.12,
+   "end": 7.44,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0017",
+   "text": "donde",
+   "start": 7.44,
+   "end": 7.92,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0018",
+   "text": "los",
+   "start": 7.92,
+   "end": 8.16,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0019",
+   "text": "que",
+   "start": 8.16,
+   "end": 8.4,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0020",
+   "text": "jugaban",
+   "start": 8.4,
+   "end": 9.2,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0021",
+   "text": "eran",
+   "start": 9.2,
+   "end": 9.52,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0022",
+   "text": "los",
+   "start": 9.52,
+   "end": 9.76,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0023",
+   "text": "mobs.",
+   "start": 9.76,
+   "end": 10.64,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0024",
+   "text": "Una",
+   "start": 10.64,
+   "end": 10.96,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0025",
+   "text": "oveja",
+   "start": 10.96,
+   "end": 11.44,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0026",
+   "text": "lo",
+   "start": 11.44,
+   "end": 11.6,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0027",
+   "text": "esquiló",
+   "start": 11.6,
+   "end": 12.32,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0028",
+   "text": "y",
+   "start": 12.32,
+   "end": 12.32,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0029",
+   "text": "se",
+   "start": 12.48,
+   "end": 12.72,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0030",
+   "text": "quedó",
+   "start": 12.72,
+   "end": 13.04,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0031",
+   "text": "con",
+   "start": 13.04,
+   "end": 13.28,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0032",
+   "text": "la",
+   "start": 13.28,
+   "end": 13.52,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0033",
+   "text": "lana.",
+   "start": 13.52,
+   "end": 14.24,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0034",
+   "text": "Por",
+   "start": 14.48,
+   "end": 14.8,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0035",
+   "text": "suerte",
+   "start": 14.8,
+   "end": 15.2,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0036",
+   "text": "encontró",
+   "start": 15.36,
+   "end": 15.92,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0037",
+   "text": "una",
+   "start": 15.92,
+   "end": 16.16,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0038",
+   "text": "aldea.",
+   "start": 16.16,
+   "end": 16.88,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0039",
+   "text": "Lo",
+   "start": 16.88,
+   "end": 17.12,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0040",
+   "text": "recibieron",
+   "start": 17.12,
+   "end": 17.6,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0041",
+   "text": "con",
+   "start": 17.76,
+   "end": 17.92,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0042",
+   "text": "un",
+   "start": 17.92,
+   "end": 18.16,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0043",
+   "text": "bote,",
+   "start": 18.16,
+   "end": 18.72,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0044",
+   "text": "aunque",
+   "start": 18.72,
+   "end": 19.2,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0045",
+   "text": "no",
+   "start": 19.2,
+   "end": 19.44,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0046",
+   "text": "había",
+   "start": 19.44,
+   "end": 19.68,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0047",
+   "text": "agua",
+   "start": 19.68,
+   "end": 20.0,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0048",
+   "text": "cerca.",
+   "start": 20.0,
+   "end": 20.56,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0049",
+   "text": "El",
+   "start": 20.76,
+   "end": 21.0,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0050",
+   "text": "paseo",
+   "start": 21.0,
+   "end": 21.48,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0051",
+   "text": "terminó",
+   "start": 21.48,
+   "end": 21.96,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0052",
+   "text": "entre",
+   "start": 21.96,
+   "end": 22.2,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0053",
+   "text": "cuatro",
+   "start": 22.2,
+   "end": 22.52,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0054",
+   "text": "paredes.",
+   "start": 22.52,
+   "end": 23.24,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0055",
+   "text": "El",
+   "start": 23.24,
+   "end": 23.48,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0056",
+   "text": "aldeano",
+   "start": 23.48,
+   "end": 23.96,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0057",
+   "text": "miró",
+   "start": 24.12,
+   "end": 24.44,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0058",
+   "text": "su",
+   "start": 24.44,
+   "end": 24.6,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0059",
+   "text": "oferta,",
+   "start": 24.6,
+   "end": 25.16,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0060",
+   "text": "le",
+   "start": 25.16,
+   "end": 25.4,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0061",
+   "text": "rompió",
+   "start": 25.4,
+   "end": 25.88,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0062",
+   "text": "la",
+   "start": 25.88,
+   "end": 26.04,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0063",
+   "text": "mesa",
+   "start": 26.04,
+   "end": 26.44,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0064",
+   "text": "y",
+   "start": 26.44,
+   "end": 26.6,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0065",
+   "text": "se",
+   "start": 26.6,
+   "end": 26.76,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0066",
+   "text": "la",
+   "start": 26.76,
+   "end": 26.92,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0067",
+   "text": "volvió",
+   "start": 26.92,
+   "end": 27.4,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0068",
+   "text": "a",
+   "start": 27.4,
+   "end": 27.56,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0069",
+   "text": "poner,",
+   "start": 27.56,
+   "end": 28.2,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0070",
+   "text": "hasta",
+   "start": 28.2,
+   "end": 28.44,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0071",
+   "text": "que",
+   "start": 28.44,
+   "end": 28.6,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0072",
+   "text": "salió",
+   "start": 28.6,
+   "end": 29.0,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0073",
+   "text": "un",
+   "start": 29.0,
+   "end": 29.16,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0074",
+   "text": "diamante.",
+   "start": 29.16,
+   "end": 30.04,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0075",
+   "text": "Le",
+   "start": 30.04,
+   "end": 30.2,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0076",
+   "text": "pagó",
+   "start": 30.2,
+   "end": 30.52,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0077",
+   "text": "una",
+   "start": 30.52,
+   "end": 30.76,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0078",
+   "text": "esmeralda",
+   "start": 30.76,
+   "end": 31.4,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0079",
+   "text": "y",
+   "start": 31.4,
+   "end": 31.56,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0080",
+   "text": "le",
+   "start": 31.56,
+   "end": 31.64,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0081",
+   "text": "prometió",
+   "start": 31.64,
+   "end": 32.12,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0082",
+   "text": "que",
+   "start": 32.12,
+   "end": 32.28,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0083",
+   "text": "era",
+   "start": 32.28,
+   "end": 32.52,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0084",
+   "text": "temporal.",
+   "start": 32.52,
+   "end": 33.48,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0085",
+   "text": "El",
+   "start": 33.48,
+   "end": 33.72,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0086",
+   "text": "vecino",
+   "start": 33.72,
+   "end": 34.36,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0087",
+   "text": "llevaba",
+   "start": 34.36,
+   "end": 35.0,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0088",
+   "text": "ahí",
+   "start": 35.0,
+   "end": 35.4,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0089",
+   "text": "desde",
+   "start": 35.4,
+   "end": 35.72,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0090",
+   "text": "la",
+   "start": 35.72,
+   "end": 35.96,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0091",
+   "text": "beta.",
+   "start": 35.96,
+   "end": 36.52,
+   "paragraph": "p_002"
+  }
+ ]
+}

@@ -51,9 +51,11 @@ Consulta [niche-profiles.md](niche-profiles.md) y posiciona el video en estos 6 
 - **Corte al pico de audio:** cuando cortes al ritmo de la música, coloca el cambio visual **ligeramente *antes* del pico** (la luz llega antes que el sonido), nunca tarde.
 
 ### Pilar 2 — Variedad visual sana (sin papilla visual)
+**Regla de un trabajo (*One Job Rule*):** cada visual/B-roll/gráfico debe justificar un rol exacto (`Prove it` → siempre prueba/captura real licenciada; `Set the feeling`; `Show the contrast`; o `Just me` sin gráfico en líneas puente y cierre) y aterrizar en la **palabra exacta** que lo nombra. En *callbacks* se reusa el mismo visual; si el *payoff* depende del color real, no se sobreescribe con un filtro global. Si no hay trabajo claro, no se agrega gráfico.
+
 Asigna un rol explícito a cada capa visual:
 - **A-roll** (sujeto visto y oído, o plano ancla principal en *faceless*): personal, alta autoridad. Resérvalo para momentos cortos, seguros y de mayor peso.
-- **B-roll / demos / gameplay / 3D:** ilustra lo dicho y comunica más rápido y claro que una cabeza parlante; úsalo como columna vertebral visual.
+- **B-roll / demos / gameplay / 3D:** ilustra lo dicho y comunica más rápido y claro que una cabeza parlante; úsalo como columna vertebral visual. En episodios montados en FilmCraft, ancla cada clip a la frase exacta de `voice.words.json` en `edit/broll.json` (con `license` y `source` explícitos; prioriza material propio/licenciado) usando `_shared/tools/broll.py`.
 - **Stock footage:** solo como apoyo puntual; en exceso se siente perezoso.
 - **Motion graphics:** reservados para explicar lo complejo o lo aburrido-pero-esencial de forma rápida y legible.
 - **Contexto inmediato para no iniciados:** nunca asumas que el espectador conoce el evento, el torneo o la jerga del nicho; aclara rápido qué ocurre y por qué importa. Recorta tomas repetitivas, descarta clips con **títulos quemados** heredados del crudo, usa **pantalla dividida** cuando agilice comparaciones o simultaneidad, y **limpia logotipos o ruido visual** que distraigan.

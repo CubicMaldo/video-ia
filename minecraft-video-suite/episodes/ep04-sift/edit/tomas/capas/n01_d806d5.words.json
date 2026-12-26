@@ -1,0 +1,342 @@
+{
+ "version": 1,
+ "duration": 28.22,
+ "source": {
+  "asr": "parakeet-ultra",
+  "device": "NVIDIA GeForce RTX 2050",
+  "language": "es",
+  "mode": "libre",
+  "times": "parakeet-ultra"
+ },
+ "words": [
+  {
+   "id": "w_0001",
+   "text": "Lo",
+   "start": 0.0,
+   "end": 0.32,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0002",
+   "text": "saqué,",
+   "start": 0.32,
+   "end": 1.6,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0003",
+   "text": "tapé",
+   "start": 1.6,
+   "end": 2.16,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0004",
+   "text": "el",
+   "start": 2.16,
+   "end": 2.32,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0005",
+   "text": "hueco",
+   "start": 2.32,
+   "end": 3.04,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0006",
+   "text": "y",
+   "start": 3.6,
+   "end": 3.92,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0007",
+   "text": "ya",
+   "start": 3.92,
+   "end": 4.24,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0008",
+   "text": "estaba",
+   "start": 4.24,
+   "end": 4.56,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0009",
+   "text": "dentro",
+   "start": 4.72,
+   "end": 5.44,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0010",
+   "text": "otra",
+   "start": 5.44,
+   "end": 6.08,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0011",
+   "text": "vez.",
+   "start": 6.08,
+   "end": 7.36,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0012",
+   "text": "Al",
+   "start": 9.2,
+   "end": 9.52,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0013",
+   "text": "otro",
+   "start": 9.52,
+   "end": 9.84,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0014",
+   "text": "día",
+   "start": 9.84,
+   "end": 10.08,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0015",
+   "text": "le",
+   "start": 10.08,
+   "end": 10.32,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0016",
+   "text": "pedí",
+   "start": 10.32,
+   "end": 10.88,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0017",
+   "text": "que",
+   "start": 10.88,
+   "end": 11.2,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0018",
+   "text": "no",
+   "start": 11.2,
+   "end": 11.52,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0019",
+   "text": "me",
+   "start": 11.68,
+   "end": 11.92,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0020",
+   "text": "siguiera.",
+   "start": 11.92,
+   "end": 13.36,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0021",
+   "text": "Me",
+   "start": 14.56,
+   "end": 14.88,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0022",
+   "text": "salvó",
+   "start": 14.88,
+   "end": 15.28,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0023",
+   "text": "de",
+   "start": 15.28,
+   "end": 15.52,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0024",
+   "text": "pisar",
+   "start": 15.52,
+   "end": 16.0,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0025",
+   "text": "el",
+   "start": 16.0,
+   "end": 16.24,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0026",
+   "text": "mismo",
+   "start": 16.24,
+   "end": 16.8,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0027",
+   "text": "charco.",
+   "start": 16.8,
+   "end": 18.08,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0028",
+   "text": "Caminamos",
+   "start": 18.08,
+   "end": 19.12,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0029",
+   "text": "todo",
+   "start": 19.12,
+   "end": 19.44,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0030",
+   "text": "el",
+   "start": 19.44,
+   "end": 19.76,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0031",
+   "text": "día,",
+   "start": 19.76,
+   "end": 20.72,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0032",
+   "text": "hasta",
+   "start": 20.72,
+   "end": 21.12,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0033",
+   "text": "una",
+   "start": 21.12,
+   "end": 21.28,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0034",
+   "text": "montaña",
+   "start": 21.28,
+   "end": 21.6,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0035",
+   "text": "hueca.",
+   "start": 21.76,
+   "end": 22.8,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0036",
+   "text": "Crucé",
+   "start": 22.8,
+   "end": 23.44,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0037",
+   "text": "yo",
+   "start": 23.44,
+   "end": 23.44,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0038",
+   "text": "solo.",
+   "start": 23.76,
+   "end": 24.72,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0039",
+   "text": "Ya",
+   "start": 24.72,
+   "end": 24.96,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0040",
+   "text": "sabía",
+   "start": 24.96,
+   "end": 25.36,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0041",
+   "text": "lo",
+   "start": 25.36,
+   "end": 25.52,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0042",
+   "text": "que",
+   "start": 25.52,
+   "end": 25.6,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0043",
+   "text": "debía",
+   "start": 25.6,
+   "end": 26.16,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0044",
+   "text": "hacer.",
+   "start": 26.16,
+   "end": 26.8,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0045",
+   "text": "A",
+   "start": 26.8,
+   "end": 26.96,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0046",
+   "text": "la",
+   "start": 26.96,
+   "end": 27.12,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0047",
+   "text": "obscuridad.",
+   "start": 27.12,
+   "end": 28.08,
+   "paragraph": "p_001"
+  }
+ ]
+}

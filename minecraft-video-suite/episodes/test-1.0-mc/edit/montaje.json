@@ -1,0 +1,9 @@
+{
+  "fps": 24,
+  "cuadros": 960,
+  "video": "../exports/test-1.0-mc-limpio.mp4",
+  "voz": "voice.wav",
+  "palabras": "voice.words.json",
+  "sonidos": {"SFX Minecraft": "sfx-minecraft.wav", "SFX externos": "sfx-externos.wav"},
+  "frases": [[0, 0.6], [2.9, 3.3], [4.0, 4.3], [6.0, 7.1], [13.6, 15.1], [26.88, 29.28], [32.44, 35.44]]
+}

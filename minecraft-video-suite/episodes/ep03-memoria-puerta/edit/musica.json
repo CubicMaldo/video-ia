@@ -1,0 +1,14 @@
+[
+ {
+  "archivo": "clips/musica/musica_0001_place-inicio.wav",
+  "cuadro": 1,
+  "desde": 0,
+  "cuadros": 65
+ },
+ {
+  "archivo": "clips/musica/musica_0189_place-voz-0720.wav",
+  "cuadro": 189,
+  "desde": 188,
+  "cuadros": 88
+ }
+]

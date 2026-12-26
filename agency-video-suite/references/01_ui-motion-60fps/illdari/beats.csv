@@ -1,0 +1,15 @@
+url,reel_name,beat_order,time_range,beat_type,on_screen_text,visual_note,b2b_fit
+https://x.com/Illdari_M/status/2135124282795499804,Strava_concept_AI,1,0.0-1.2s,kinetic_hook,"Going for a [bloque naranja]",Tipografia cine en blanco con blur direccional entrando directo a carrusel oscuro,Muy alto (hook)
+https://x.com/Illdari_M/status/2135124282795499804,Strava_concept_AI,2,1.3-3.8s,selector_3d,"Walk / Run / Ride",Botones circulares a pantalla completa con cursor + hover + anillo naranja,Muy alto (UI focal)
+https://x.com/Illdari_M/status/2135124282795499804,Strava_concept_AI,3,4.2-5.1s,morph_to_map,"Make it count!",El boton Run cae y se convierte en pin sobre mapa oscuro inclinado 3D,Muy alto (Candela v3)
+https://x.com/Illdari_M/status/2135124282795499804,Strava_concept_AI,4,5.4-9.3s,live_route_3d,"05:30 / Every Run has a story / Your fastest 5k",Camara siguiendo ruta luminosa en mapa 3D con HUD inferior y pines de hitos,Muy alto (Candela v3)
+https://x.com/Illdari_M/status/2135124282795499804,Strava_concept_AI,5,9.6-11.8s,tint_blur_brand,"STRAVA Captures it",Barrido vertical naranja -> fondo claro -> lockup limpio de marca,Muy alto (transicion)
+https://x.com/Illdari_M/status/2135124282795499804,Strava_concept_AI,6,12.2-15.6s,phone_3d_flip,"you can share it",iPhone 3D sube y gira 180 con motion blur mostrando el mapa dentro + estela naranja orbital,Muy alto (EffectCraft/GLTF)
+https://x.com/Illdari_M/status/2135124282795499804,Strava_concept_AI,7,16.0-20.2s,clean_end,"Start your story / [logo]",Cierre limpio en blanco con tipografia centrada y marca quieta,Muy alto
+https://www.instagram.com/p/DeZVKpSM6D-/,Spotify_3D_globe,1,0.0-1.6s,logo_bloom,,Logo Spotify emerge con profundidad y desenfoque en negro,Alto
+https://www.instagram.com/p/DeZVKpSM6D-/,Spotify_3D_globe,2,1.6-3.7s,search_ui,"Get me Nemzzz top 3",Barrido de luz -> barra de busqueda tipada -> foco limpio,Alto (demo UI)
+https://www.instagram.com/p/DeZVKpSM6D-/,Spotify_3D_globe,3,4.2-6.4s,hover_list,"GEEKIN / DILEMMA / ESCAPE",Filas con blur que enfocan al pasar el cursor + clic con corte seco de musica,Muy alto (interaccion)
+https://www.instagram.com/p/DeZVKpSM6D-/,Spotify_3D_globe,4,6.9-13.4s,globe_lyrics,"Spotted a dime / Corner of my eye",Letras rodando en esfera 3D con fuerte blur de movimiento y palabra activa iluminada,Medio (editorial/music)
+https://www.instagram.com/p/DeZVKpSM6D-/,Spotify_3D_globe,5,13.9-18.7s,visual_backing,"With the angel eyes / I'm hypnotised",Fotos/texturas reales detras de la letra 3D cambiando con cada verso,Alto (contraste material)
+https://www.instagram.com/p/DeZVKpSM6D-/,Spotify_3D_globe,6,19.2-25.1s,blinds_grid_out,,Regreso a la lista Spotify -> salida en persiana horizontal y rejilla hacia negro,Alto (transicion cierre)
+https://www.instagram.com/p/Ddb3luis5ac/,30_motion_tips,1,0.0-5.0s,result_first,"30 Days / 30 Motion tips / Day 25",Demostracion del efecto gooey limpio antes de mostrar interfaz de AE,Alto (hook tutorial)

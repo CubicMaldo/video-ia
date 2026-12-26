@@ -1,0 +1,122 @@
+[
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0001_punch-impact-sound-wav.wav",
+  "cuadro": 1,
+  "desde": 0,
+  "cuadros": 5
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0001_hit-impact.wav",
+  "cuadro": 1,
+  "desde": 0,
+  "cuadros": 6
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0001_boom-1-wav.wav",
+  "cuadro": 1,
+  "desde": 0,
+  "cuadros": 6
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0024_hit-impact.wav",
+  "cuadro": 24,
+  "desde": 22,
+  "cuadros": 16
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0109_boom-1-wav.wav",
+  "cuadro": 109,
+  "desde": 108,
+  "cuadros": 10
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0121_boom-1-wav.wav",
+  "cuadro": 121,
+  "desde": 120,
+  "cuadros": 10
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0205_fx-swoosh-light.wav",
+  "cuadro": 205,
+  "desde": 202,
+  "cuadros": 15
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0233_fx-swoosh-light.wav",
+  "cuadro": 233,
+  "desde": 230,
+  "cuadros": 14
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0375_tension-build-aiff.wav",
+  "cuadro": 375,
+  "desde": 268,
+  "cuadros": 107
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0438_swinging-staff-whoosh-low-03-wav.wav",
+  "cuadro": 438,
+  "desde": 435,
+  "cuadros": 6
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0439_boom-1-wav.wav",
+  "cuadro": 439,
+  "desde": 438,
+  "cuadros": 11
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0439_metal-impact.wav",
+  "cuadro": 439,
+  "desde": 438,
+  "cuadros": 12
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0697_boom-1-wav.wav",
+  "cuadro": 697,
+  "desde": 696,
+  "cuadros": 13
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0697_metal-impact.wav",
+  "cuadro": 697,
+  "desde": 696,
+  "cuadros": 14
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0761_swinging-staff-whoosh-low-05-wav.wav",
+  "cuadro": 761,
+  "desde": 758,
+  "cuadros": 8
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0762_hit-impact.wav",
+  "cuadro": 762,
+  "desde": 761,
+  "cuadros": 8
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0762_boom-1-wav.wav",
+  "cuadro": 762,
+  "desde": 761,
+  "cuadros": 8
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0762_metal-impact.wav",
+  "cuadro": 762,
+  "desde": 761,
+  "cuadros": 11
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0771_swoosh-11-wav.wav",
+  "cuadro": 771,
+  "desde": 764,
+  "cuadros": 31
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0775_reversed-riser-wav.wav",
+  "cuadro": 775,
+  "desde": 762,
+  "cuadros": 14
+ }
+]

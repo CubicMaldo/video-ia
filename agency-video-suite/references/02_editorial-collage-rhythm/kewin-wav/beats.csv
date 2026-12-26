@@ -1,0 +1,15 @@
+url,reel_name,beat_order,time_range,beat_type,on_screen_text,visual_note,b2b_fit
+https://www.instagram.com/kewin.wav/reel/DZQcbTxKqqF/,cant_get_enuff,1,0.0-1.9s,word_grid,"i / can't / get",Circulos naranja multiplicandose en grilla al beat sobre fondo negro,Alto (hook ritmico)
+https://www.instagram.com/kewin.wav/reel/DZQcbTxKqqF/,cant_get_enuff,2,2.0-3.1s,photo_burst,"enuff",Corte seco a retrato fotografico real con tipografia minima,Alto (contraste tactil)
+https://www.instagram.com/kewin.wav/reel/DZQcbTxKqqF/,cant_get_enuff,3,3.2-5.1s,elastic_grid,"LOVE TO ME / What You Do",Grilla elastica de celdas (foto + color + tipo) redimensionandose en sincronia,Muy alto (CSS Grid + GSAP)
+https://www.instagram.com/kewin.wav/reel/DZQcbTxKqqF/,cant_get_enuff,4,5.3-6.9s,type_to_footage,"it's / NEVER",Fondo plano limpio -> estallido tipografico sobre video real con skate/disco,Alto (transicion de escala)
+https://www.instagram.com/kewin.wav/reel/DZQcbTxKqqF/,cant_get_enuff,5,7.1-9.5s,vector_to_live,"too",Ilustracion minimalista sobre amarillo -> corte a persona real con patron de puntos,Medio
+https://www.instagram.com/kewin.wav/reel/DZQcbTxKqqF/,cant_get_enuff,6,9.5-11.1s,brand_end,"scrap / kewin.wav",Cierre tipografico minimalista en plano limpio,Alto
+https://www.instagram.com/kewin.wav/reel/Db8OKcPqxB4/,birdbrain,1,0.0-2.1s,radial_bloom,"Wa / Better then em all",Flor/geometria radial abriendo en capas con barra lateral editorial,Medio
+https://www.instagram.com/kewin.wav/reel/Db8OKcPqxB4/,birdbrain,2,2.3-3.5s,panel_slide,"8",Desplazamiento lateral de paneles con numero ancla en esquina,Alto (transicion)
+https://www.instagram.com/kewin.wav/reel/Db8OKcPqxB4/,birdbrain,3,3.7-5.1s,minimal_diagram,"another wall",Geometria limpia sobre crema con lineas conectoras tensadas a un nodo,Muy alto (diagramas SaaS)
+https://www.instagram.com/kewin.wav/reel/Db8OKcPqxB4/,birdbrain,4,5.3-7.6s,editorial_collage,"MANIFESTO.",Collage de foto real + textura + recorte grafico con movimiento lateral,Medio
+https://www.instagram.com/kewin.wav/reel/Db8OKcPqxB4/,birdbrain,5,7.8-9.7s,cone_reveal,,Cono/haz geometrico abriendo mascara de foto real en movimiento,Alto (mask reveal)
+https://www.instagram.com/kewin.wav/reel/DbigtPDKHr5/,grid_tutorial,1,0.0-6.0s,hook_showcase,"DYNAMIC GRIDS",4 ejemplos rapidos de grillas elasticas antes de abrir AE,Alto (formato demo)
+https://www.instagram.com/kewin.wav/reel/DbigtPDKHr5/,grid_tutorial,2,47.1-49.6s,easing_spec,"0.00, 0.74, 0.00, 0.99",Curva exacta en Graph Editor (salida brusca + cola sedosa sin rebote),Muy alto (token motion)
+https://www.instagram.com/kewin.wav/reel/DbigtPDKHr5/,grid_tutorial,3,54.4-56.8s,grid_payoff,"Switch The Swag / 8",Resultado final de grilla elastica con 4 paneles sincronizados,Muy alto (bento vivo)

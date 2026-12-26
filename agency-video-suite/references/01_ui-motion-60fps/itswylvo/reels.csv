@@ -1,0 +1,10 @@
+rank,url,duration_s,width,height,fps,cuts_gt_018,cuts_per_min,lufs_i,views_label,views_est,follower_multiple,likes,comments,reposts,shares,publish_date,subject,format,notes
+1,https://www.instagram.com/itswylvo/reel/DhNAEwFBMjN/,14.31,1920,1080,60.0,0,0.0,-14.1,98.6 mil,98600,126.2,4723,69,166,746,2026-12-21,Shazam,meta_breakdown,Outlier #1: 34.4x mas vistas que el spec ad suelto (2869); barra de capitulos + guias vectoriales
+2,https://www.instagram.com/itswylvo/reel/DhQeWEshOAv/,29.03,1920,1080,30.0,19,39.3,-14.1,89.2 mil,89200,114.2,3936,45,107,274,2026-12-22,General Translation,spec_ad,89.2K en 6h; 4.41% likes; codigo + 6 idiomas + RTL Billing UI + tags precio
+3,https://www.instagram.com/itswylvo/reel/DhLfa1uBRmJ/,28.01,1920,1080,60.0,7,15.0,-14.1,58.1 mil,58100,74.4,1469,30,30,735,2026-12-20,Tapstitch,spec_ad,1.27% shares; historia e-commerce completa con macro bordado + Shopify toast + caja real
+4,https://www.instagram.com/itswylvo/reel/DhN_kUyhU9I/,25.43,1920,1080,24.0,25,59.0,-14.1,16.2 mil,16200,20.7,766,16,19,179,2026-12-21,TwelveLabs,spec_ad,4.73% likes; 99796 frames + lupa + prompt + countdown 3-2-1 sobre Saturn V
+5,https://www.instagram.com/itswylvo/reel/DhPbzqhhFd4/,27.9,1920,1080,60.0,1,2.2,-14.1,3684,3684,4.7,99,3,7,19,2026-12-22,ChatGPT,meta_breakdown,1.9x mas vistas que spec ad suelto (1914); barra de capitulos 9 etapas
+6,https://www.instagram.com/itswylvo/reel/DhGk-VGhAR2/,14.31,1920,1080,30.0,3,12.6,-14.1,2869,2869,3.7,,,,,,Shazam,spec_ad,Mismo edit sin marco breakdown (2.9K vs 98.6K)
+7,https://www.instagram.com/itswylvo/reel/DhKmjcThaGS/,26.01,1920,1080,30.0,1,2.3,-14.0,2326,2326,3.0,45,1,6,9,2026-12-20,Dub Links,meta_breakdown,Barra 8 etapas; cinta UTM + Short link + QR + Track every click/sale
+8,https://www.instagram.com/itswylvo/reel/DhDfTFCBiuI/,27.9,1920,1080,30.0,2,4.3,-14.1,1914,1914,2.5,,,,,,ChatGPT,spec_ad,Spec ad limpio (sin marco breakdown)
+9,https://www.instagram.com/itswylvo/reel/DhFO8VWhcWL/,26.01,1280,720,30.0,13,30.0,-14.0,1802,1802,2.3,,,,,,Dub Links,spec_ad,Spec ad limpio (sin marco breakdown)

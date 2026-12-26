@@ -1,0 +1,20 @@
+[
+  [1, 1, "Solo iba a tocar la puerta.", "Puño en la nariz del aldeano; Golem detrás"],
+  [2, 59, "El aldeano abrió antes.", "Toca la puerta dos veces; el Golem gira"],
+  [3, 128, "El único testigo fue un Golem.", "Gira hacia el jugador y pisa fuerte"],
+  [4, 178, "Cualquiera habría seguido corriendo.", "Deja de correr; el Golem viene detrás"],
+  [5, 235, "Pero a tres bloques del suelo, un Golem ya no llega.", "Lanza la tierra como moneda; Golem al fondo"],
+  [6, 292, "Puso el primero sin apurarse.", "Primer bloque bajo los pies"],
+  [7, 335, "El segundo, mirando al Golem.", "Segundo bloque sin mirar abajo"],
+  [8, 390, "En el tercero ya estaba aburrido.", "Manos a la espalda, aburrido; Golem debajo"],
+  [9, 446, "El Golem pegó donde pudo: en la tierra.", "El puño choca con el tercer bloque"],
+  [10, 505, "Probó de nuevo, por compromiso.", "Levanta la pierna sobre el puño"],
+  [11, 545, "Conmovido por el esfuerzo, el jugador…", "Sostiene la amapola sobre el vacío"],
+  [12, 580, "…le tiró una flor.", "El Golem atrapa la amapola"],
+  [13, 602, "El Golem la aceptó.", "Baja la cabeza hacia la flor"],
+  [14, 654, "Después contó los bloques.", "Recorre la torre bloque por bloque"],
+  [15, 681, "(silencio)", "Saca un bloque con la mano izquierda"],
+  [16, 699, "(silencio)", "Salta sobre su bloque; sube a la altura de Steve"],
+  [17, 739, "El jugador también contó.", "Cuenta los bloques y se queda helado"],
+  [18, 763, "Le quedaban dos.", "El puño llega y el jugador sale volando"]
+]

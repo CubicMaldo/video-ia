@@ -37,6 +37,7 @@ Módulo del [flujo común](../WORKFLOW.md). Léelo en los bloques **4 Sonido** y
 - Las sesiones viejas se avisan; no se cierran sin permiso.
 
 ## Entrega
+- **IMPORTANTE — Marca de agua del canal obligatoria antes de exportar** *(decisión del usuario, 2026-12-26)*: confirmar que el `@` o marca del canal (p. ej. `@cubic.tron` en Minecraft) está montado en el timeline con opacidad discreta (`~25–35 %`) y en **zona segura interior** (fuera de los bordes recortables y de la interfaz de Shorts/Reels/TikTok). No exportar sin ella salvo instrucción explícita del usuario.
 - El trabajo termina en el timeline, guardado. No se exporta hasta que el usuario lo pida.
 - FilmCraft y EffectCraft se abren con `tools/open-suite.ps1`: abiertas desde el Explorador no aceptan control. No cerrar las ventanas del usuario.
 - Claude Code no oye audio ni ve movimiento: mide y lo dice. En Antigravity, Gemini revisa el movimiento del MP4 y cita el segundo exacto; el audio se mide igual con `qa-export.ps1`. El usuario juzga el balance y el ritmo.

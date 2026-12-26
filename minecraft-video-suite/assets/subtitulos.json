@@ -1,0 +1,10 @@
+{
+  "fuentes": [["Minecraft ES", "Bold", "MinecraftES-Bold.otf"], ["Silkscreen", "Bold", "Silkscreen-Bold.ttf"]],
+  "color": "#FFFFFF",
+  "remate": "#FFFF55",
+  "contorno": "#141414",
+  "tamano": 84,
+  "tamano_remate": 104,
+  "altura": 430,
+  "golpe": true
+}

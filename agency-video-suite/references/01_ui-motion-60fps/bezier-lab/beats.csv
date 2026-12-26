@@ -1,0 +1,34 @@
+url,reel_name,beat_order,time_range,beat_type,on_screen_text,visual_note,b2b_fit
+https://www.instagram.com/bezier_lab/reel/DhJQ7SluHDH/,ElevenLabs,1,0.0-1.5s,hook,"Wait. -> Slower.",Blanco puro + sans negra; escalado horizontal elastico,Alto
+https://www.instagram.com/bezier_lab/reel/DhJQ7SluHDH/,ElevenLabs,2,1.5-2.8s,polarity_flip,"Closer.",Inversion seca a negro puro con sans blanca acercandose,Alto
+https://www.instagram.com/bezier_lab/reel/DhJQ7SluHDH/,ElevenLabs,3,2.8-4.5s,portal_selector,"English / Francais / 日本語",Blanco + onda fina + portal circular 3D + pill selector y cursor,Alto (multidioma / SaaS)
+https://www.instagram.com/bezier_lab/reel/DhJQ7SluHDH/,ElevenLabs,4,4.5-6.5s,voice_tags,"Go [whispers] -> Go? [curious]",Negro + esfera naranja como punto + waveform envolviendo tag,Alto (agentes de voz IA)
+https://www.instagram.com/bezier_lab/reel/DhJQ7SluHDH/,ElevenLabs,5,6.5-8.5s,climax,"GO! [shouts]",Explosión radial naranja + anillos sonar (quitar glow en B2B),Medio (moderar)
+https://www.instagram.com/bezier_lab/reel/DhJQ7SluHDH/,ElevenLabs,6,8.5-10.5s,emblem_3d,,Toroide 3D wireframe contorno naranja/azul/blanco sobre negro,Medio
+https://www.instagram.com/bezier_lab/reel/DhJQ7SluHDH/,ElevenLabs,7,10.5-12.0s,ui_morph,"Type it|",Blanco + caret rojo-naranja que muta directo a waveform negra,Alto (momento firma)
+https://www.instagram.com/bezier_lab/reel/DhJQ7SluHDH/,ElevenLabs,8,12.0-13.5s,brand_loop,"IIElevenLabs / Bezier",Lockup limpio -> loop hacia Wait.,Alto
+https://www.instagram.com/bezier_lab/reel/DhLA2TzuNQP/,SUNO,1,0.0-2.0s,hook,"Mute . -> Flute .",Blanco hueso + sans oscura + orbe 3D como punto final,Alto (sin glow)
+https://www.instagram.com/bezier_lab/reel/DhLA2TzuNQP/,SUNO,2,2.0-4.0s,prompt_ui,"Simple / Custom / Song Description / Flute. Heavy bass. Dry drums | / Create",Card glass oscura sobre cintas naranja/violeta (filtrar violeta),Alto (con paleta plana)
+https://www.instagram.com/bezier_lab/reel/DhLA2TzuNQP/,SUNO,3,4.0-5.5s,player_card,"SUNO / Second Wind",Album cuadrado + waveform interactiva + cursor haciendo scrub,Alto
+https://www.instagram.com/bezier_lab/reel/DhLA2TzuNQP/,SUNO,4,5.5-7.5s,modal,"Split Stems / Auto Split / Extract",Modal glass oscura centrada sobre fondo fluido,Medio
+https://www.instagram.com/bezier_lab/reel/DhLA2TzuNQP/,SUNO,5,7.5-9.5s,daw_timeline,"SUNO Studio / Flute / Drums / Bass / Vocals (1-8)",Timeline oscuro 4 pistas color-coded + playhead blanco,Alto
+https://www.instagram.com/bezier_lab/reel/DhLA2TzuNQP/,SUNO,6,9.5-11.5s,stem_focus,"Drums / Bass (active) / Vocals",Fondo blanco aislando onda protagonista mientras otras se atenuan,Alto (enfocar 1 punto)
+https://www.instagram.com/bezier_lab/reel/DhLA2TzuNQP/,SUNO,7,11.5-13.0s,serif_finale,"Vocals",Editorial serif blanca sobre ondas fluidas -> loop (evitar violeta),Medio
+https://www.instagram.com/bezier_lab/reel/DhL4fiQuxwG/,Shazam,1,0.0-2.0s,hook,"?. -> What's that song ?",3D azul metalico morph a sans negra limpia,Alto
+https://www.instagram.com/bezier_lab/reel/DhL4fiQuxwG/,Shazam,2,2.0-4.0s,os_trigger,"Shazam tile",Control Center oscuro con cursor pulsando tile,Alto (interaccion realista)
+https://www.instagram.com/bezier_lab/reel/DhL4fiQuxwG/,Shazam,3,4.0-6.5s,state_morph,"Listening -> Matching",Ondas sonar -> pill/orbe dual azul-naranja,Alto
+https://www.instagram.com/bezier_lab/reel/DhL4fiQuxwG/,Shazam,4,6.5-9.5s,result_card,"Let It Happen / Tame Impala",Op-art purpura/magenta/naranja + album card (filtrar purpura en B2B),Medio
+https://www.instagram.com/bezier_lab/reel/DhL4fiQuxwG/,Shazam,5,9.5-12.0s,brand_loop,"Shazam / Bezier",Lockup limpio -> loop a ?.,Alto
+https://www.instagram.com/bezier_lab/reel/DhNnA2aucs2/,Higgsfield,1,0.0-1.8s,hook,"Still",Fondo lima acido + sans negra + framing UI tenue,Alto (contraste seco)
+https://www.instagram.com/bezier_lab/reel/DhNnA2aucs2/,Higgsfield,2,1.8-3.5s,ai_viewport,"@Higgsfield / Seedream",Viewport oscuro con pelota tenis dispersandose en particulas,Medio
+https://www.instagram.com/bezier_lab/reel/DhNnA2aucs2/,Higgsfield,3,3.5-5.5s,morph_3d,,Morph a esfera cromo sobre ola de particulas dorada,Bajo en B2B (muy 3D)
+https://www.instagram.com/bezier_lab/reel/DhNnA2aucs2/,Higgsfield,4,5.5-7.5s,text_pivot,"Change the subject.",Corte seco a blanco + tipeo secuencial limpio,Alto
+https://www.instagram.com/bezier_lab/reel/DhNnA2aucs2/,Higgsfield,5,7.5-9.5s,halftone_scene,,Montanas punteadas/halftone monocromas armandose,Alto (textura sobria)
+https://www.instagram.com/bezier_lab/reel/DhNnA2aucs2/,Higgsfield,6,9.5-12.0s,lunar_loop,"the + Luna",Luna gris -> enlace a portada luna lima,Medio
+https://www.instagram.com/bezier_lab/reel/DhEaugluVPk/,Vercel,1,0.0-1.8s,triangle_mask,"Vercel",Blanco puro + triangulo equilatero enmascarando Matterhorn real,Alto (gold standard web)
+https://www.instagram.com/bezier_lab/reel/DhEaugluVPk/,Vercel,2,1.8-3.5s,sizing_pill,"96 | px / Matterhorn",Foto cielo + pill editable blanca doble borde + cursor,Alto (venta diseno web)
+https://www.instagram.com/bezier_lab/reel/DhEaugluVPk/,Vercel,3,3.5-5.0s,letter_mask,"O (Matterhorn)",Zoom extremo al hueco de la O como ventana fotografica,Alto (editorial web)
+https://www.instagram.com/bezier_lab/reel/DhEaugluVPk/,Vercel,4,5.0-6.5s,deploy_card,"Vercel / alpine-index / Instant Rollback / Ready",Grid blanco arquitectonico + card despliegue + cursor a rollback,Alto (encaja con kit.css)
+https://www.instagram.com/bezier_lab/reel/DhEaugluVPk/,Vercel,5,6.5-8.5s,rollback_ruler,"Production -> Restored / 04:05:26",Negro + carrusel de snapshots sobre regla de ticks,Alto (encaja con .k-ruler-top)
+https://www.instagram.com/bezier_lab/reel/DhEaugluVPk/,Vercel,6,8.5-10.5s,restored_site,"Alpine Index / Collection / Map / Matterhorn",Vista limpia a pantalla completa del sitio restaurado,Alto (antes->despues)
+https://www.instagram.com/bezier_lab/reel/DhEaugluVPk/,Vercel,7,10.5-13.5s,brand_loop,"Vercel / Instant Rollback",Wipe diagonal -> triangulo monocromo -> lockup negro -> loop,Alto

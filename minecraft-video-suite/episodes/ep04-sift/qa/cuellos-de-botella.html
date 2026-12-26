@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cuellos de botella de ep04-sift</title>
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#191919;--soft:#666;--line:#e2e2e2;--fase:#efefef;--nuevo:#257de0;--cambio:#f47230;--espera:#00b894;--fuera:#cfcfcf;--rayaA:#4a4a4a;--rayaB:#6a6a6a}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#191919;--ink:#efefef;--soft:#9c9c9c;--line:#383838;--fase:#2b2b2b;--nuevo:#338ced;--cambio:#e76624;--espera:#00a888;--fuera:#555;--rayaA:#8a8a8a;--rayaB:#6e6e6e}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,sans-serif}
+main{max-width:1080px;margin:auto;padding:28px 20px 48px}h1{font-size:26px;line-height:1.25;margin:0 0 6px}h2{font-size:19px;margin:36px 0 8px}p{margin:0 0 12px;max-width:70ch}.s{color:var(--soft)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 10px}button{font:inherit;color:var(--ink);background:none;border:1px solid var(--line);border-radius:6px;padding:7px 12px;cursor:pointer}button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.ley{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--soft);margin:8px 0 12px}.ley i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+#g{position:relative;height:172px;overflow:hidden}.c{position:absolute;height:54px;border:0;border-radius:3px;padding:4px 7px;text-align:left;font-size:13px;line-height:1.3;overflow:hidden;background-clip:padding-box;border-right:2px solid var(--bg)}
+.c span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.c:hover,.c:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}
+.fase{background-color:var(--fase);color:var(--ink)}.nuevo{background-color:var(--nuevo);color:#fff}.cambio{background-color:var(--cambio);color:#191919}.espera{background-color:var(--espera);color:#191919}.fuera{background-color:var(--fuera);color:var(--ink)}.pc{background-image:repeating-linear-gradient(45deg,var(--rayaA) 0 6px,var(--rayaB) 6px 12px);color:#fff}
+#d{min-height:52px;font-size:15px;border-top:1px solid var(--line);padding-top:10px;margin-top:10px}
+.t{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:7px 12px 7px 0;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--soft);font-weight:600}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+</style></head><body><main>
+<h1>Dos tercios del trabajo de ep04 fueron cambios sobre algo ya hecho</h1>
+<p class="s">Del 22 de diciembre a las 23:06 hasta el export del 25 a las 10:24. Quedan fuera la mejora visual, la optimización de scripts y el render.</p>
+<div class="tabs" role="group" aria-label="Medida"></div>
+<div class="ley"><span><i style="background:var(--nuevo)"></i>Hecho por primera vez</span><span><i style="background:var(--cambio)"></i>Cambios sobre lo ya hecho</span><span class="r"><i style="background:var(--espera)"></i>A la espera de tu respuesta</span><span class="r"><i class="pc"></i>PC suspendido</span><span class="r"><i style="background:var(--fuera)"></i>Fuera del análisis</span></div>
+<div id="g"></div><div id="d" aria-live="polite"></div>
+<h2>Los mismos datos en tabla</h2><div class="t"><table><thead><tr><th>Fase</th><th>Tramo</th><th>Tipo</th><th class="n" id="u"></th><th class="n">%</th></tr></thead><tbody></tbody></table></div>
+<h2>Cómo se midió</h2>
+<p class="s">Los tiempos salen de los registros de cada sesión y del registro de Windows. Una espera se cuenta aparte si dura 9 minutos o más; las cortas quedan dentro del trabajo. El gasto equivale a tarifas de API e incluye los subagentes; la suscripción no cobra así.</p>
+</main><script>
+const N='nuevo',C='cambio',E='espera',P='pc',F='fuera',T={nuevo:'Primera vez',cambio:'Cambios',espera:'Espera',pc:'PC suspendido',fuera:'Fuera del análisis'};
+const D={
+trabajo:{b:'Trabajo',r:'Trabajo real',k:'Tiempo',f:m=>m>=60?`${Math.floor(m/60)} h ${m%60?m%60+' min':''}`.trim():m+' min',c:[
+['Historia',[['Historia y guion',48,N,'Idea, comprobación de datos y guion.']]],
+['Lámina',[['Primera lámina',53,N,'Lista para revisar a las 23:20.'],['Correcciones',39,C,'Poses, manzana, líquido, Singer y encuadres.']]],
+['Animación',[['v1',24,N,'Primer video completo, 73 s.'],['v2 y v3: coherencia',100,C,'Planos 5 a 16 rehechos y tres nuevos; de 73 a 94 s. Incluye la revisión de v1.'],['v4 a v6: pulido',49,C,'Movimiento de Steve y el Singer.'],['v7: ritmo y refugio',88,C,'Deep Dark más largo, cama, susto y cruces con bloques; de 94 a 103 s.'],['v8: remates',53,C,'Rescate sin flotar, pausas y tomas unidas; 104,5 s.']]],
+['Sonido',[['Voz, primera versión',18,N,''],['Voz rehecha',21,C,'Texto, velocidad, tono y huecos; de 43 a 71 frases.'],['Sonidos',17,N,'Minecraft y externos.']]],
+['Montaje',[['Montaje y export',36,N,'Subtítulos, cambio del video y export.']]]]},
+gasto:{b:'Gasto',r:'Gasto',k:'USD',f:v=>v.toFixed(1).replace('.',',')+' USD',c:[
+['Historia',[['Historia y guion',4.9,N,'']]],
+['Lámina',[['Primera lámina',17.58,N,'Incluye 1,5 de coordinación.'],['Correcciones',6.94,C,'']]],
+['Animación',[['v1',7.77,N,'Primer video completo.'],['v2 y v3: coherencia',28.32,C,'20,1 son de cuatro subagentes.'],['v4 a v6: pulido',15.33,C,''],['v7: ritmo y refugio',42.14,C,'33,7 son de tres subagentes. Es el tramo más caro.'],['v8: remates',17.62,C,'5,0 son de un subagente.']]],
+['Sonido',[['Voz, primera versión',4.98,N,''],['Voz rehecha',3.9,C,''],['Sonidos',6.57,N,'']]],
+['Montaje',[['Montaje y export',6.63,N,'']]]]},
+reloj:{b:'Reloj',r:'De principio a fin',k:'Tiempo',c:[
+['Historia',[['Trabajo',9,N,'22 dic, 23:06 a 23:33, sin la espera.'],['Espera',18,E,'22 dic, 23:09.'],['Espera hasta la noche siguiente',1317,E,'Del 22 dic a las 23:33 al 23 a las 21:30.'],['Trabajo',39,N,'23 dic, 21:30 a 22:27, sin la espera.'],['Espera',18,E,'23 dic, 21:33.']]],
+['Lámina',[['Primera lámina',53,N,'23 dic, 22:27.'],['Espera',17,E,'23 dic, 23:20.'],['Correcciones',39,C,'23 dic, 23:37.'],['Mejora visual',126,F,'24 dic, 0:16. No cuenta.']]],
+['Animación',[['v1',24,N,'24 dic, 2:22.'],['Revisión de v1 y arranque de v2',40,C,'24 dic, 2:46.'],['PC suspendido',444,P,'24 dic, 3:26 a 10:50. Windows lo suspendió por inactividad.'],['v2 y v3',60,C,'24 dic, 10:50.'],['v4 a v6',49,C,'24 dic, 11:50.'],['Espera por v6',85,E,'24 dic, 12:39.'],['v7',88,C,'24 dic, 14:04.'],['Espera por v7',131,E,'24 dic, 15:32.'],['v8',53,C,'24 dic, 17:43.'],['Espera por v8',39,E,'24 dic, 18:36.']]],
+['Sonido',[['Voz y sonidos de Minecraft',48,N,'24 dic, 19:15. 21 minutos son voz rehecha.'],['Espera por los sonidos',798,E,'Del 24 dic a las 20:03 al 25 a las 9:21. El render ocupó casi toda esa espera, hasta las 8:28.'],['Sonidos externos',8,N,'25 dic, 9:21.']]],
+['Montaje',[['Montaje',29,N,'25 dic, 9:29.'],['Espera',19,E,'25 dic, 9:58.'],['Export',7,N,'25 dic, 10:17.']]]]}};
+D.reloj.f=D.trabajo.f;
+const $=s=>document.querySelector(s),g=$('#g'),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+let K='trabajo',Z=null;
+function pinta(){const d=D[K],L=[];let x=0;const Fs=d.c.map(([n,h],i)=>{const a=x;h.forEach(o=>{L.push({n:o[0],v:o[1],t:o[2],q:o[3],a:x,f:n});x+=o[1]});return{n,v:x-a,a,i}}),tot=x;
+const z=Z==null?{a:0,v:tot}:Fs[Z];g.textContent='';
+const caja=(o,y,c,fn)=>{const l=(o.a-z.a)/z.v*100,w=o.v/z.v*100;if(l>=99.99||l+w<=.01)return;const b=el('button','c '+c),L0=Math.max(0,l),W=Math.min(100,l+w)-L0;b.style.cssText=`left:${L0}%;width:${W}%;top:${y}px`;const px=W/100*g.clientWidth;if(px>34){b.append(el('span','',o.n));if(px>52)b.append(el('span','',d.f(o.v)))}
+const tx=`${o.n}: ${d.f(o.v)}, el ${Math.round(o.v/tot*100)} % del total. ${o.q||''}`;b.setAttribute('aria-label',tx);b.title=tx;b.onmouseenter=b.onfocus=()=>$('#d').textContent=tx;b.onclick=fn;g.append(b)};
+L.forEach(o=>caja(o,0,o.t,()=>{$('#d').textContent=`${o.n}: ${d.f(o.v)}, el ${Math.round(o.v/tot*100)} % del total. ${o.q||''}`}));
+Fs.forEach(o=>caja(o,57,'fase',()=>{Z=Z===o.i?null:o.i;pinta()}));caja({n:d.r,a:0,v:tot},114,'fase',()=>{Z=null;pinta()});
+$('#d').textContent=Z==null?'Pasa por un bloque para ver el detalle. Toca una fase para ampliarla.':'Toca la fase otra vez para volver.';
+$('#u').textContent=d.k;const tb=$('tbody');tb.textContent='';L.forEach(o=>{const r=el('tr');r.append(el('td','',o.f),el('td','',o.n),el('td','',T[o.t]),el('td','n',d.f(o.v)),el('td','n',Math.round(o.v/tot*100)+' %'));tb.append(r)});
+document.querySelectorAll('.r').forEach(e=>e.style.display=K==='reloj'?'':'none');document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===K))}
+for(const k in D){const b=el('button','',D[k].b);b.dataset.k=k;b.onclick=()=>{K=k;Z=null;pinta()};$('.tabs').append(b)}
+addEventListener('resize',pinta);pinta();window.D=D;
+</script></body></html>

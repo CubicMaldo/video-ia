@@ -12,20 +12,16 @@
       "command": "C:\\Program Files\\ArtCraft\\FigCraft\\figcraft-cli.exe",
       "args": [
         "mcp",
-        "--when-closed",
-        "launch",
-        "--automation-read-root",
-        "C:\\Users\\Maldonado\\Documents\\Projects\\video-ia\\agency-video-suite",
-        "--automation-write-root",
-        "C:\\Users\\Maldonado\\Documents\\Projects\\video-ia\\agency-video-suite"
+        "--attach",
+        "9879"
       ]
     },
     "filmcraft": {
-      "command": "C:\\Program Files\\ArtCraft\\FilmCraft\\filmcraft-cli.exe",
+      "command": "powershell.exe",
       "args": [
-        "--bridge",
-        "127.0.0.1:9878",
-        "mcp"
+        "-NoProfile",
+        "-Command",
+        "$env:FILMCRAFT_CONTROL_TOKEN=[Environment]::GetEnvironmentVariable('FILMCRAFT_CONTROL_TOKEN','User'); & 'C:\\Program Files\\ArtCraft\\FilmCraft\\filmcraft-cli.exe' --bridge 127.0.0.1:9878 mcp"
       ]
     }
   }

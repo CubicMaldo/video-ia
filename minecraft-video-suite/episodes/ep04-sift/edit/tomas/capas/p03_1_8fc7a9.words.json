@@ -1,0 +1,167 @@
+{
+ "version": 1,
+ "duration": 8.23,
+ "source": {
+  "asr": "parakeet-ultra",
+  "device": "NVIDIA GeForce RTX 2050",
+  "language": "es",
+  "mode": "libre",
+  "times": "parakeet-ultra"
+ },
+ "words": [
+  {
+   "id": "w_0001",
+   "text": "Aquí",
+   "start": 0.64,
+   "end": 1.04,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0002",
+   "text": "el",
+   "start": 1.04,
+   "end": 1.28,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0003",
+   "text": "pasto",
+   "start": 1.28,
+   "end": 1.6,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0004",
+   "text": "es",
+   "start": 1.6,
+   "end": 1.84,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0005",
+   "text": "rosa,",
+   "start": 1.84,
+   "end": 2.48,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0006",
+   "text": "el",
+   "start": 2.48,
+   "end": 2.72,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0007",
+   "text": "cielo",
+   "start": 2.72,
+   "end": 3.04,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0008",
+   "text": "es",
+   "start": 3.04,
+   "end": 3.2,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0009",
+   "text": "turquesa",
+   "start": 3.2,
+   "end": 3.92,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0010",
+   "text": "y",
+   "start": 4.08,
+   "end": 4.24,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0011",
+   "text": "el",
+   "start": 4.24,
+   "end": 4.48,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0012",
+   "text": "agua",
+   "start": 4.48,
+   "end": 4.88,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0013",
+   "text": "tiene",
+   "start": 4.88,
+   "end": 5.2,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0014",
+   "text": "todos",
+   "start": 5.2,
+   "end": 5.44,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0015",
+   "text": "los",
+   "start": 5.44,
+   "end": 5.68,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0016",
+   "text": "colores.",
+   "start": 5.68,
+   "end": 6.88,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0017",
+   "text": "O",
+   "start": 6.88,
+   "end": 7.04,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0018",
+   "text": "sea",
+   "start": 7.04,
+   "end": 7.2,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0019",
+   "text": "que",
+   "start": 7.28,
+   "end": 7.44,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0020",
+   "text": "no",
+   "start": 7.44,
+   "end": 7.6,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0021",
+   "text": "toco",
+   "start": 7.6,
+   "end": 7.84,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0022",
+   "text": "nada.",
+   "start": 7.92,
+   "end": 8.16,
+   "paragraph": "p_001"
+  }
+ ]
+}

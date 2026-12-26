@@ -5,7 +5,12 @@ Módulo del [flujo común](../WORKFLOW.md). Referencia de disciplina de costos p
 Medido el 2026-12-22 con `token-report.py` (en equivalente a tarifas de API): `ep02-golem-3-bloques` costó unos 52 USD, parecido a `test-1.0-mc` (~50), y `ep04-sift` ~181 USD por rehacer animación tras ver fallos tarde. La mitad fue **contexto nuevo** (lecturas y conversaciones guardadas otra vez), el 30 % relectura y el 20 % texto escrito. Un token nuevo cuesta ~40 veces más que uno releído. Render, revisiones y aprobaciones no se recortan; se recorta la repetición.
 
 - **El modelo se elige al abrir la subsesión y no se cambia dentro.** Cada cambio vuelve a guardar la conversación entera: cuatro cambios costaron 5,2 USD en `ep02` (10 %). Para usar otro modelo, cierra el bloque y ábrelo en la subsesión siguiente.
-- **Una corrección, una sola sesión.** Se escribe en la subsesión abierta del bloque. No se bifurca ni se abre un chat lateral para corregir.
+- **Una corrección, una sola sesión.** Se escribe en la subsesión abierta del bloque. No se bifurca ni se abre un chat lateral para corregir. En animación, la lista de cambios de un borrador va entera a una sesión nueva, `3 Cambios vN`.
+- **Animación por secuencias, con lectura corta** (reglas en «Sesiones» de `_shared/WORKFLOW.md`). Medido el 2026-12-26 en las tres sesiones de animación de `ep04-sift`, 155 de sus 177 USD:
+  - Cada sesión arranca con ~102k tokens. Abrir otra cuesta ~0,5 USD; compactar, de 0,5 a 1 USD, y casi siempre deja 110–170k. Por eso se abre otra en vez de compactar, y por eso no se parte plano por plano.
+  - Cerca del 60 % de lo que devolvió la terminal era código y documentos. Se lee la función que se va a usar, no el archivo.
+  - Ocho subagentes costaron 59 USD, con picos de 233–367k: repartir sin recortar la lectura no ahorra. Para animar no se usan.
+  - **Meta:** picos por debajo de 200k y menos de 1,7 USD por segundo de video, que es lo que costaron `ep02` y `ep04`. Se comprueba al cerrar el episodio con `token-report.py`.
 - **Una subsesión por bloque, leyendo solo el módulo de su bloque** (ver «Qué lee cada bloque» en `_shared/WORKFLOW.md`). En `ep04-sift`, la sesión de animación llevaba 22,9 USD y 368k tokens antes de pasar de la lámina; por eso storyboard y animación van separados.
 - **La principal no repasa el trabajo de las subsesiones.** Comprueba `brief.md` y que existan los archivos entregados; no vuelve a leer guion, escena ni montaje.
 - **Tras una pausa de más de una hora**, la conversación se guarda otra vez entera. Si el bloque estaba cerrado, abre la subsesión siguiente en vez de reanudar la vieja.

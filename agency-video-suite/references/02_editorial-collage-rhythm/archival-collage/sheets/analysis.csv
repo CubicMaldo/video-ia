@@ -1,0 +1,2 @@
+file,source_id,duration_s,width,height,fps,has_audio,cuts_gt_018,cuts_per_min,lufs_i,true_peak_db,lra_lu,silences_ge_1s,full_sheet,intro_sheet
+01_archival-collage-84bpm-ai_24fps.mp4,DhRL-YhIGaS,26.33,1080,1920,24.0,True,60,136.7,-14.0,-3.3,1.6,0,01_archival-collage-84bpm-ai_24fps_full-sheet.jpg,01_archival-collage-84bpm-ai_24fps_intro-1fps.jpg

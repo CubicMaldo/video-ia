@@ -1,0 +1,14 @@
+[
+  [1, 1, "Primer cuadro: ya va corriendo", "Se ven Steve y el hacha"],
+  [2, 29, "Sale por el arco", "Abre de golpe la puerta del cerco"],
+  [3, 57, "Se clava. Falta una línea", "Está detrás de él, al revés"],
+  [4, 71, "¿A qué iba?", "Mira a un lado"],
+  [5, 95, "Busca en el horizonte", "Mano sobre los ojos, mira a un lado"],
+  [6, 119, "Mira el hacha", "Los ojos van a la hoja"],
+  [7, 137, "Manos a la cabeza", "«madera:» se sigue leyendo"],
+  [8, 167, "Se rinde y vuelve", "Va a la respuesta sin mirarla"],
+  [9, 193, "Adentro: se acuerda", "La frase cortada queda afuera"],
+  [10, 207, "¡Madera!", "Levanta el hacha y sale corriendo"],
+  [11, 251, "Afuera: va a talar", "Hacha arriba, feliz"],
+  [12, 272, "Otra vez en blanco", "«madera:» a la vista. Corte en seco"]
+]

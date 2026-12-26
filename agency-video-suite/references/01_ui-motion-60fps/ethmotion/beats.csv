@@ -1,0 +1,25 @@
+url,reel_name,beat_order,time_range,beat_type,on_screen_text,visual_note,b2b_fit
+https://www.instagram.com/eth.motion/reel/DhJQaaKAOeo/,Clyro,1,0:00-0:03,hook,"the store that [builds/sells/automates]",Crema + sans oscura + pill azul (quitar glow) que intercambia verbos,Alto
+https://www.instagram.com/eth.motion/reel/DhJQaaKAOeo/,Clyro,2,0:03-0:05,transition,,Wipe con nube 3D blanca mullida,Medio
+https://www.instagram.com/eth.motion/reel/DhJQaaKAOeo/,Clyro,3,0:05-0:07,problem,"hire a [INVOICE papel] developer",Recorte fisico de factura arrugada en medio de la frase,Alto (tactil real vs plano)
+https://www.instagram.com/eth.motion/reel/DhJQaaKAOeo/,Clyro,4,0:07-0:10,interaction,"Shopify / Clyro",Grilla de app tiles difuminada + cursor outline clicando Shopify,Alto
+https://www.instagram.com/eth.motion/reel/DhJQaaKAOeo/,Clyro,5,0:10-0:13,proof_flow,"bring my stuff from shopify / Transfering... 69%",Prompt bar -> barra de progreso (cuidar ortografia Transferring),Alto
+https://www.instagram.com/eth.motion/reel/DhJQaaKAOeo/,Clyro,6,0:13-0:16,brand_loop,"@eth.motion",Mascota nube negra -> endcard limpia -> loop,Alto
+https://www.instagram.com/eth.motion/reel/Dg0l-1JgLJ-/,ethkit,1,0:00-0:03,hook,"One panel. Everything you repeat.",Fondo blanco frio + icono ethkit redondeado + titular apretado,Alto
+https://www.instagram.com/eth.motion/reel/Dg0l-1JgLJ-/,ethkit,2,0:03-0:06,feature_1,"Fast in / Shape it. Save it. Apply it.",UI interactiva de curva Bezier con presets,Alto
+https://www.instagram.com/eth.motion/reel/Dg0l-1JgLJ-/,ethkit,3,0:06-0:09,feature_2,"Titles that move nicely / a lot of them...",Grid inclinado de cards de presets de texto pasando,Alto
+https://www.instagram.com/eth.motion/reel/Dg0l-1JgLJ-/,ethkit,4,0:09-0:13,feature_3_dark,"Captions / Launch.srt / built by an editor for editors",Corte a UI oscura #0F1115 con timeline de captions y playhead blanco,Alto (contraste light/dark)
+https://www.instagram.com/eth.motion/reel/Dg0l-1JgLJ-/,ethkit,5,0:13-0:16,overview_grid,"Everything, in one place.",Regreso a blanco + grilla 4x4 de tiles de herramientas,Medio (no saturar)
+https://www.instagram.com/eth.motion/reel/Dg0l-1JgLJ-/,ethkit,6,0:16-0:19,cta_loop,"ethkit / Animate faster. Click less. / ethkit.co",Pill CTA negra -> colapso a Dynamic Island oscura -> loop,Alto
+https://www.instagram.com/eth.motion/reel/Db0CvCoglkn/,Airbnb,1,0:00-0:03,hook,"...somewhere to / stay?",Gradiente cielo suave + sans blanca con zoom/slide,Medio (usar paleta propia)
+https://www.instagram.com/eth.motion/reel/Db0CvCoglkn/,Airbnb,2,0:03-0:06,search_ui,"...hotels",Barra search macro blanca + cursor outline pulsa lupa,Alto (alojamientos Caribe)
+https://www.instagram.com/eth.motion/reel/Db0CvCoglkn/,Airbnb,3,0:06-0:09,listing_card,"London / nights / 5 estrellas / book?",Mapa claro desenfocado + foto real de hotel + CTA oscuro,Alto (reservas directas)
+https://www.instagram.com/eth.motion/reel/Db0CvCoglkn/,Airbnb,4,0:09-0:12,brand_loop,"Airbnb logo",Wipe blur a blanco con logo coral -> loop,Alto
+https://www.instagram.com/eth.motion/reel/Dg5sSJKACSE/,Granola,1,0:00-0:03,hook,"The AI notepad for / ...back-to-back meetings",Crema + sans oscura limpia,Alto
+https://www.instagram.com/eth.motion/reel/Dg5sSJKACSE/,Granola,2,0:03-0:06,ui_live,"Q3 GTM sync",Card notepad macOS + waveform + transcripcion viva,Alto (CRM / agentes voz)
+https://www.instagram.com/eth.motion/reel/Dg5sSJKACSE/,Granola,3,0:06-0:10,action_flow,"Generate notes -> Next steps -> Write follow up email -> Send ->",Cursor completa flujo completo nota->correo,Alto
+https://www.instagram.com/eth.motion/reel/Dg5sSJKACSE/,Granola,4,0:10-0:14,ai_query,"What did I promise to do this week? / From 6 meetings this week",Prompt IA + dropdown con 3 acciones concretas,Alto
+https://www.instagram.com/eth.motion/reel/Dg5sSJKACSE/,Granola,5,0:14-0:16,brand_loop,"Granola logo",Icono verde lima + lockup -> loop,Alto
+https://www.instagram.com/eth.motion/reel/DbJNmCOgD0j/,Shop,1,0:00-0:03,feed,"Orders / Current orders",Pantalla blanca con 2 cards de producto (reemplazar morado),Alto (e-commerce)
+https://www.instagram.com/eth.motion/reel/DbJNmCOgD0j/,Shop,2,0:03-0:06,tracking,"In transit / Arriving Jul 27",Stepper 4 pasos + mapa con ruta curva,Alto
+https://www.instagram.com/eth.motion/reel/DbJNmCOgD0j/,Shop,3,0:08-0:15,checkout_confirm,"Subtotal/Total -> Checkout -> Order Confirmed! >",Resumen precios -> clic cursor -> morph a check verde -> loop,Alto

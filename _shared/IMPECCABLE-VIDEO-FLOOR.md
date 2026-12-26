@@ -31,6 +31,7 @@ Rechaza por defecto; solo se permiten si el brief o `references/` los exigen exp
 - **Fuentes de sistema genéricas (`Impact`, `Arial Black`, `Inter`, `Geist`)** como voz *display* sin justificación de `references/`: auto-aloja/carga una tipografía con carácter y verifica licencias y glifos.
 - **Emojis o glifos Unicode** como íconos: usa librería real o SVG propio con trazo y grosor consistentes.
 - **Máscaras geométricas** (`circle`, `polygon`, recorte radial) imitando el contorno orgánico de una foto: usa *alpha matte* o recorte real.
+- **Imágenes IA genéricas de relleno** en videos narrados, educativos o de comunidades sensibles (p. ej. Minecraft o marcas reales): restan confianza y delatan *slop*; usa renders propios (Blender/EffectCraft), capturas reales o assets licenciados. *(Solo se admite imagen generada si el usuario la pide explícitamente, p. ej. para explorar una lámina antes de producir.)*
 - **Claroscuro por "categoría"** (p. ej. oscuro solo por ser "tech"): elígelo según la escena real y la intención del video.
 
 ## 4. Tipografía (`typeset`)
@@ -57,7 +58,8 @@ Rechaza por defecto; solo se permiten si el brief o `references/` los exigen exp
 - **Destilar sin empobrecer:** elimina bordes, sombras, etiquetas repetidas y decoración que no ayuden a entender. Una idea protagonista por escena; *copy* corto en voz activa y sin jerga innecesaria.
 
 ## 7. Motion y física (`animate`)
-- **Una tesis de movimiento por pieza:** un **único momento focal** bien coreografiado > decenas de *fades* iguales dispersos.
+- **Una tesis de movimiento y 1 protagonista por golpe:** un **único momento focal** bien coreografiado > decenas de *fades* iguales dispersos. Evita mover cámara, tarjetas, toasts y texto compitiendo en el mismo segundo.
+- **Reglas antes que efectos:** si un render se ve plano o genérico, corrígelo quitando ruido y ajustando jerarquía, encuadre y timing — nunca apilando glows, recortes ni grano excesivo encima para «rescatarlo» (una textura sutil anclada en `references/`, como `.am-grain`, sí es válida).
 - **Propósito obligatorio:** cada animación explica estado, relación, continuidad o foco. Decorar por decorar es deuda de animación.
 - **Material según significado:** no abuses solo de `transform`/`opacity`; usa `clip-path`, `mask`, `blur` acotado, luz o sombra cuando aporten claridad.
 - **Duraciones de referencia:** `100–150 ms` micro-feedback · `150–300 ms` cambio rápido · `300–500 ms` transición/overlay · `500–800 ms` entrada focal.
@@ -88,3 +90,13 @@ Reglas seleccionadas de `awwwards` y `jury` — sin ruido exclusivo de web (SEO,
 - **Evaluar a ciegas:** quien editó puntúa la *intención*, no el resultado. En QA (`video-jury`), juzga **solo** el `.mp4`, `contact-sheet.jpg` y `report.json` (sin notas ni guion como excusa; idealmente en una pasada fresca).
 - **Sin evidencia no hay puntos:** cada fallo o logro cita un timestamp/cuadro exacto y propone el ajuste concreto (p. ej. `"00:14: el título salta a 4 líneas; bajar escala"`, nunca `"mejorar tipografía"`).
 - **Reconocible desde un recorte:** un acabado sobresaliente conserva su lenguaje visual incluso aislando un solo cuadro.
+
+---
+
+## 10. Estándar de acabado v3 — Extrapolado de producción real (todos los nichos)
+Lecciones transversales validadas en `minecraft-video-suite` y `agency-video-suite` (2026-12-19 a 2026-12-23):
+- **Referencias medidas, nunca solo prosa:** antes de fijar estilo en un nicho nuevo, mide ≥ 3 referentes cuadro a cuadro (FPS, cortes/min, LUFS, curvas, tiempos) y elimina cualquier adorno inventado que no aporte al referente ni al brief.
+- **Benchmarks sobre escena real:** cada suite mantiene 1–3 vistas aprobadas (`preview`) compuestas sobre fondo/escena real. Prohibido entregar escenas de solo rectángulos planos sobre fondo liso; usa luz direccional, grano/textura sutil, sombra de contacto real o eleva la capa *hero* a un motor 3D/compositing real (Blender/EffectCraft) cuando el volumen lo exija.
+- **Cadencia expresiva y *overlap*:** cámara, mundo y transiciones corren fluidos al FPS completo (**`60 fps`** en UI motion puro; `24`/`30` en 3D cinematográfico o *live-action*). En overlays y transiciones, permite solape cruzando el corte para dar energía *snappy*.
+- **Interacción táctil y capas claras:** punteros o toques usan trayectoria curva, presión y respuesta visible (nunca un disco plano estático). Separa texto integrado en la escena (obedece perspectiva/luz/desenfoque) de rótulos planos para leer (siempre nítidos encima).
+- **Cero congelados y cero estancamiento > 3 s:** todo *hold* > 0,8 s mantiene deriva de cámara, progreso vivo o micro-respiración (salvo pausa dramática explícita), y ningún plano sostiene > 3 s el mismo sujeto/fondo cambiando solo una etiqueta diminuta ilegible en móvil.

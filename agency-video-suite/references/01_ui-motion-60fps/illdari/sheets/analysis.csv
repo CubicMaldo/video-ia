@@ -1,0 +1,4 @@
+file,source_id,duration_s,width,height,fps,has_audio,cuts_gt_018,cuts_per_min,lufs_i,true_peak_db,lra_lu,silences_ge_1s,full_sheet,intro_sheet
+01_strava-map-3d-phone-ai_60fps.mp4,x_2135124193016434688,20.21,1080,1080,60.0,True,2,5.9,-14.6,0.6,4.7,0,01_strava-map-3d-phone-ai_60fps_full-sheet.jpg,01_strava-map-3d-phone-ai_60fps_intro-1fps.jpg
+02_spotify-3d-globe-lyrics_30fps.mp4,DeZVKpSM6D-,25.64,1080,1080,30.0,True,8,18.7,-14.3,2.7,7.5,0,02_spotify-3d-globe-lyrics_30fps_full-sheet.jpg,02_spotify-3d-globe-lyrics_30fps_intro-1fps.jpg
+03_motion-tips-day25-gooey_60fps.mp4,Ddb3luis5ac,29.57,1080,1080,60.0,True,2,4.1,-14.3,0.8,1.5,0,03_motion-tips-day25-gooey_60fps_full-sheet.jpg,03_motion-tips-day25-gooey_60fps_intro-1fps.jpg

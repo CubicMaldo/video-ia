@@ -1,0 +1,20 @@
+tab,rank,url,title,duration,views_est,likes,publish_date,packaging_type,notes
+videos,1,https://www.youtube.com/watch?v=v5rTMzcu-bg,How to Edit Talking Head Videos in This Trending Style | After Effects +project file,19:20,38391,992,2026-11-30,designed_tutorial,Packaging antes/despues + bezier + card 9:16 + badge Ae
+videos,2,https://www.youtube.com/watch?v=raUJgTCueTg,From Raw Clip to Polished Talking Head Edit | After Effects,24:11,12000,,~2026-12-08,designed_tutorial,Card 9:16 protagonista con palabra 'price.' + glow amarillo (evitar glow en B2B)
+videos,3,https://www.youtube.com/watch?v=OAMVCyAEj78,SaaS Animation in After Effects | Pixel Reveal + 2 More Effects,19:47,7665,336,2026-12-14,designed_tutorial,Referente principal SaaS: stepped box + stacked cards + globo + trim paths + pixel wipe (4.38% likes)
+videos,4,https://www.youtube.com/watch?v=7qcZ06UPIsE,This Editing Style Is All Over Reels | After Effects Tutorial,24:49,5100,,~2026-12-21,designed_tutorial,Contraejemplo de paleta saturada/ruidosa para B2B
+videos,5,https://www.youtube.com/watch?v=dj4aCy7EJGI,saas animation +sfx +project file,0:13,505,7,2026-10-31,raw_frame,Micro-reel 12s con laptop 3D + mask reveal tipografico (sin packaging)
+videos,6,https://www.youtube.com/watch?v=QEgu4twzU58,How I Edit SaaS Promo Videos | Meshy.ai Showcase,0:28,388,11,2026-11-27,raw_frame,Wipe vertical lime -> dark UI + viewport 3D tecnico (sin packaging)
+videos,7,https://www.youtube.com/watch?v=4h8okCtylf8,I Recreated a Beautiful SaaS Animation in After Effects,0:41,293,11,2026-11-10,raw_frame,Mejor craft SaaS: card frosted sobre foto real + log de agente + rueda de modelos (errata refrencel)
+videos,8,https://www.youtube.com/watch?v=pxLhQm0jlPE,This is how InVideo hired me! saas animation,0:39,276,10,2026-11-05,raw_frame,Split caos timeline -> dark mode -> abanico de agentes -> bento multiplayer
+videos,9,https://www.youtube.com/watch?v=CPGdM4UM6-E,Great motion design and saas explaine +Sfx +project file,0:18,260,,~2026-11,raw_frame,Contraejemplo: bajo contraste naranja + erratas explaine/Storyeller
+videos,10,https://www.youtube.com/watch?v=U8Q5U_TOm5U,I Spent 4 Hours Making This Mac vs Windows Animation,0:21,114,,~2026-11,raw_frame,Contraejemplo: split VS generico sin gancho
+shorts,1,https://www.youtube.com/shorts/-d2sb3OubEA,Let's make it pay ! #motiongraphics #saas,,359,,,clean_9x16_card,Mejor Short: fondo limpio + 'Get quality edits' + 3 cards + cursor
+shorts,2,https://www.youtube.com/shorts/o27thlp9RG4,Why nobody is watching your videos. #contentcreator #marketing,,326,,,clean_9x16_card,Card 9:16 oscura con palabra protagonista 'price.'
+shorts,3,https://www.youtube.com/shorts/ocOQ8JLr9A8,SaaS animation for meshy.ai +project +sfx,,264,,,portfolio_collage,Collage 2x2 de portfolio
+shorts,4,https://www.youtube.com/shorts/d-HUKTbTS9k,Windows or Mac: Which is better for editing?,,126,,,monitor_rgb,Monitor AE en cuarto oscuro con LED azul
+shorts,5,https://www.youtube.com/shorts/7G9OvSyY3OA,Saas motion graphic #aftereffects #saas #motion,,120,,,monitor_rgb,Monitor AE en cuarto oscuro con LED verde
+shorts,6,https://www.youtube.com/shorts/1zg264zCaAM,If u need project file check the channel,,89,,,monitor_rgb,Monitor AE en cuarto oscuro con LED rojo
+shorts,7,https://www.youtube.com/shorts/ou28xlVY_dQ,if you need free project file just check the channel,,87,,,monitor_rgb,Monitor AE en cuarto oscuro (4h8okCtylf8)
+shorts,8,https://www.youtube.com/shorts/wfitnoNhFtg,if u need a +project file just comment below,,83,,,monitor_rgb,Monitor AE en cuarto oscuro (dj4aCy7EJGI)
+shorts,9,https://www.youtube.com/shorts/OhGSTHrNl4A,your vison our edits,,63,,,split_timeline,Split personaje + timeline AE (errata 'I can fixed...')

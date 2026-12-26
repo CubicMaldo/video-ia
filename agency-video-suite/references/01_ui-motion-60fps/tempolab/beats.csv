@@ -1,0 +1,23 @@
+url,timestamp,mechanic,description,easing_or_tool,b2b_fit
+https://www.youtube.com/watch?v=OAMVCyAEj78,0:02-0:05,hook_contrast,Frame ambar con cubos AE -> corte a lima con logo shuttle,AE,Filtrar glow ambar; mantener corte seco
+https://www.youtube.com/watch?v=OAMVCyAEj78,0:12,stepped_box,Caja salvia con 4 esquinas lima se abre en pasos revelando titular,"cubic-bezier(0.00,0.80,0.18,1.00)",Alto (mapear a .k-crop + var(--k-signal))
+https://www.youtube.com/watch?v=OAMVCyAEj78,0:15,stacked_cards_hl,3 cards apiladas en cascada + texto palabra a palabra con bloque tras palabra clave,Flow / Motion 4,Alto (auditorias y .k-hl)
+https://www.youtube.com/watch?v=OAMVCyAEj78,0:21,rotating_globe,Globo 3D punteado con nodos y arcos,AE Draft 3D,Medio (solo si SaaS global)
+https://www.youtube.com/watch?v=OAMVCyAEj78,14:55-16:54,trim_path_connectors,3 pills (Fund/Investors/KYC) convergen por trazos curvos hacia resultado,Deep Glow 2,Alto si se quita el glow
+https://www.youtube.com/watch?v=OAMVCyAEj78,0:26 / 16:54-19:46,pixel_mosaic_wipe,Wipe por bloques cuadrados + matriz ASCII monocroma entre claro y oscuro,"cubic-bezier(0.79,0.00,0.19,0.99)",Alto sin halo ambar
+https://www.youtube.com/watch?v=4h8okCtylf8,0:00-0:04,prompt_card_entry,Card blanca Flows Agent con dot verde y barra pill entra sobre cielo,,Alto (fondo limpio en B2B)
+https://www.youtube.com/watch?v=4h8okCtylf8,0:08,agent_log,Lienzo #E6E6E6 con lineas de estado subiendo + pills de etiqueta + spinner,,Alto para flujos IA/CRM
+https://www.youtube.com/watch?v=4h8okCtylf8,0:15-0:21,frosted_photo_overlap,Card agente con blur optico direccional solapada sobre foto real redondeada + chip @imagen,Gaussian/directional blur,Alto (blur con funcion optica real)
+https://www.youtube.com/watch?v=4h8okCtylf8,0:29-0:32,audio_card_model_wheel,Card de audio (play 0:06 + Run dropdown) + rueda vertical de modelos,,Alto para demos de automatizacion
+https://www.youtube.com/watch?v=4h8okCtylf8,0:37-0:40,wireframe_endcard,Cielo azul con cuadricula fina de esquinas redondeadas y marca centrada,,Alto (cambiar cielo por grafito/tiza)
+https://www.youtube.com/watch?v=pxLhQm0jlPE,0:00-0:02,pain_timeline_chaos,Blanco puro + 'Not enough time' rodeado de timeline y clips,,Alto (apertura directa de friccion)
+https://www.youtube.com/watch?v=pxLhQm0jlPE,0:10,dark_pivot_blur_text,Corte a negro puro + logo + frase entrando palabra por palabra de blur a foco,,Alto para pivotes de demo
+https://www.youtube.com/watch?v=pxLhQm0jlPE,0:20,chat_inspector_split,Dark workspace con prompt conversacional izquierda + inspector media derecha,,Alto para demos SaaS
+https://www.youtube.com/watch?v=pxLhQm0jlPE,0:30,fanned_role_pills,Abanico vertical curvado de pills (nombre + rol + avatar 2 puntos),,Alto para mostrar modulos sin grilla generica
+https://www.youtube.com/watch?v=pxLhQm0jlPE,0:35,multiplayer_bento,Foto real a todo ancho con cursores vivos + 2 tiles inferiores,,Alto para cierre de equipo/colaboracion
+https://www.youtube.com/watch?v=QEgu4twzU58,0:00-0:02,bliss_grab_card,Fondo Bliss + mano pixel agarrando card central,,Bajo en B2B (solo consumer/AI)
+https://www.youtube.com/watch?v=QEgu4twzU58,0:08,lime_bar_wipe,Barra vertical de acento barre hacia UI oscura con bullet,,Alto con acento de marca
+https://www.youtube.com/watch?v=QEgu4twzU58,0:24,viewport_hud,Viewport 3D oscuro con panel tecnico flotante de metricas reales,,Alto si datos estan en facts.md
+https://www.youtube.com/watch?v=dj4aCy7EJGI,0:06,cursor_laptop_click,Laptop 3D con mano pixel haciendo clic sobre '0',,Medio (micro-interaccion)
+https://www.youtube.com/watch?v=dj4aCy7EJGI,0:09,type_track_matte,Titular grueso blanco relleno con la escena anterior via track matte,,Alto para cierre 2-3s
+https://www.youtube.com/watch?v=v5rTMzcu-bg,0:02,before_after_bezier,Dos frames 9:16 (crudo vs final) conectados por lineas y tracking en cara,,Alto para auditorias antes/despues

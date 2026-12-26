@@ -1,0 +1,167 @@
+{
+ "version": 1,
+ "duration": 29.74,
+ "source": {
+  "asr": "parakeet-ultra",
+  "device": "NVIDIA GeForce RTX 2050",
+  "language": "es",
+  "mode": "libre",
+  "times": "parakeet-ultra"
+ },
+ "words": [
+  {
+   "id": "w_0001",
+   "text": "Al",
+   "start": 1.2,
+   "end": 1.52,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0002",
+   "text": "salir",
+   "start": 1.52,
+   "end": 1.84,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0003",
+   "text": "me",
+   "start": 1.84,
+   "end": 2.08,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0004",
+   "text": "salvó",
+   "start": 2.08,
+   "end": 2.4,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0005",
+   "text": "de",
+   "start": 2.4,
+   "end": 2.56,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0006",
+   "text": "pisar",
+   "start": 2.56,
+   "end": 2.96,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0007",
+   "text": "un",
+   "start": 2.96,
+   "end": 3.12,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0008",
+   "text": "charco.",
+   "start": 3.12,
+   "end": 4.4,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0009",
+   "text": "Le",
+   "start": 11.76,
+   "end": 12.0,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0010",
+   "text": "di",
+   "start": 12.0,
+   "end": 12.32,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0011",
+   "text": "una",
+   "start": 12.32,
+   "end": 12.56,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0012",
+   "text": "valla.",
+   "start": 12.56,
+   "end": 13.84,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0013",
+   "text": "Le",
+   "start": 17.2,
+   "end": 17.52,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0014",
+   "text": "puse",
+   "start": 17.52,
+   "end": 17.92,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0015",
+   "text": "frijol.",
+   "start": 17.92,
+   "end": 19.36,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0016",
+   "text": "A",
+   "start": 26.08,
+   "end": 26.32,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0017",
+   "text": "lo",
+   "start": 26.32,
+   "end": 26.48,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0018",
+   "text": "mejor",
+   "start": 26.48,
+   "end": 26.8,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0019",
+   "text": "la",
+   "start": 26.8,
+   "end": 26.96,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0020",
+   "text": "regla",
+   "start": 26.96,
+   "end": 27.28,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0021",
+   "text": "tenía",
+   "start": 27.28,
+   "end": 27.6,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0022",
+   "text": "excepciones.",
+   "start": 27.6,
+   "end": 28.4,
+   "paragraph": "p_001"
+  }
+ ]
+}

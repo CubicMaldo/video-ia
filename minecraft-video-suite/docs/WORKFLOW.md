@@ -162,6 +162,7 @@ El terreno y los mobs salen del juego, no se arman a mano. Modelo: `episodes/ep0
 - Partículas con texturas del juego o del mod y un solo tamaño de píxel. `K.burst` reemplaza al de `mc_particulas`.
 
 **Encuadre y rótulo**
+- **IMPORTANTE — Marca de agua `@cubic.tron` obligatoria antes de exportar** *(2026-12-26)*: incluirla en el timeline (opacidad discreta `~25–35 %`, zona segura interior donde no la tape la interfaz de Shorts/Reels/TikTok ni se recorte fácil en reposts). Si falta al llegar a etapa 8/10, avisar y añadirla antes de exportar.
 - En cada cuadro se ve completo lo que cuenta la frase: la pose, el objeto y el texto, cada uno en su zona. Con rótulo en la zona media-baja, la acción va arriba y debajo queda una superficie lisa (agua, suelo, cielo).
 - Lo que tape al sujeto se quita del decorado solo en ese plano (trampillas al pie de una cama, plantas, vigas). El `.blend` de origen no se toca: se borra en la copia cargada en memoria.
 - Un cenital cerrado aísla; si el chiste depende del lugar, va un plano abierto que lo enseñe.

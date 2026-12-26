@@ -11,6 +11,7 @@ Pulir hace que suene bien; no lo hace verdadero. Hazlo en este orden.
 
 - Ajusta el tono pedido en el brief y recorta al conteo objetivo sin perder la historia.
 - Lee cada línea mentalmente en voz alta; arregla trabalenguas y frases más largas que un respiro.
+- Revisa el ritmo (`script-structure`): si varias frases seguidas son largas, intercala una frase corta de ≤ 5 palabras para sostener el patrón largo → corto.
 - Conserva el hook palabra por palabra salvo que haya uno más fuerte.
 - Aplica `humanizer` para eliminar giros robóticos o de IA (contrastes "no es X, es Y", cierres dramáticos vacíos, triadas forzadas, lenguaje vendedor inflado).
 
@@ -40,6 +41,7 @@ Guarda el resultado en `episodes/<ep>/facts.md` (tabla + enlaces/evidencia) para
 - [ ] Hook funciona como texto sin sonido
 - [ ] Palabras de Voz a ±10 % del objetivo
 - [ ] Ninguna frase pasa de un respiro
+- [ ] Ritmo largo → corto (intercala frases de ≤ 5 palabras entre tramos largos)
 - [ ] Cada número, fecha y promesa verificado en `facts.md`
 - [ ] Afirmaciones en presente siguen siendo ciertas hoy
 - [ ] CTA es una sola línea clara

@@ -1,1 +1,1 @@
-date,channel,episode,format,style,length_sec,ctr_pct,ret_30s_pct,avd_pct,main_drop_timestamp,conversion_or_cta,next_experiment
+date,channel,episode,format,style,length_sec,views,viewed_vs_swiped_pct,median_20_views,hit_ratio,ctr_pct,ret_30s_pct,avd_sec,avd_pct,main_drop_timestamp,conversion_or_cta,craft_check,next_experiment

@@ -48,8 +48,10 @@ Decisión del usuario *(2026-12-21 / 2026-12-24 / 2026-12-25)*. El episodio se p
 | :-- | :-- | :-- | :-- |
 | **Principal**: `<ep>` | 1, 11 y 12, y abrir cada bloque | Opus · Neon | Publicado y documentado |
 | `<ep> · 1 Historia` | 2 | Opus · Neon | Historia aprobada |
-| `<ep> · 2 Storyboard` | 2b y 3 | Opus · Neon | Boceto y lámina aprobados, y traspaso escrito |
-| `<ep> · 3 Animación` | 4 | Opus · Neon (también en subagentes) | Borrador aprobado |
+| `<ep> · 2 Storyboard` | 2b y 3 | Opus · Neon | Boceto y lámina aprobados, y una ficha y un archivo por secuencia |
+| `<ep> · 3A Animación <secuencia>`, `3B`… | 4, solo sus planos | Opus · Neon, sin subagentes | Sus planos animados y sin avisos por mirar |
+| `<ep> · 3 Unión` | 4, video completo | Opus · Neon, sin subagentes | Borrador entregado y lista de cambios recibida, o borrador aprobado |
+| `<ep> · 3 Cambios vN` | 4, una lista de cambios | Opus · Neon, sin subagentes | Versión entregada; la aprobada sigue con lámina final y Colab |
 | `<ep> · 4 Sonido` | 5, 6, 7 y 7b, en ese orden, sobre borrador | Opus · Neon | Sonidos y voz aprobados |
 | `<ep> · 5 Montaje y render` | 8, 9 y 10 | **Sonnet · Helium**, sin subagentes | Exportado |
 
@@ -57,10 +59,14 @@ Decisión del usuario *(2026-12-21 / 2026-12-24 / 2026-12-25)*. El episodio se p
   - **Claude Code:** `start_session` (`initiation: "user_asked"`, `context: "fresh"`, `use_worktree: false`). Una subsesión no abre otras.
   - **Antigravity:** `invoke_subagent` con `TypeName: "self"` y `Workspace: "inherit"`, o conversación nueva «Continúa `<ep>`, bloque N» cuando haya varios turnos interactivos de aprobación.
   - **Regla de workspace:** abrir la carpeta de la suite (`agency-video-suite/`, `minecraft-video-suite/`) como workspace para cargar sus `.agents/`, `.mcp.json`, `AGENTS.md` y `CLAUDE.md`.
-- **Misma carpeta, sin worktree:** trabaja **una subsesión a la vez** (única excepción: Colab en segundo plano vigilado por `3 Animación` mientras `4 Sonido` edita).
+- **Misma carpeta, sin worktree:** trabaja **una subsesión a la vez** (única excepción: Colab en segundo plano vigilado por la última sesión de animación mientras `4 Sonido` edita).
 - **Modelo fijo dentro del bloque:** se elige al abrir y no se cambia a mitad (evita reescribir caché). Si en Montaje surge un cambio creativo, se devuelve a su bloque.
-- **Traspaso Storyboard → Animación:** al aprobar la lámina, Storyboard deja la escena construida y en `brief.md` una sección «Para animar» de ≤ 10 líneas.
-- **Pasar al bloque siguiente:** el usuario dice «sigue» en la principal; ella comprueba `brief.md` y archivos entregados (sin releer todo) y abre el siguiente. Si un bloque se compacta con cambios abiertos, pedir `<ep> · Nb Ajustes`. Al publicar, ofrecer archivar subsesiones (no archivar sin permiso).
+- **Animación por secuencias** *(decisión del usuario, 2026-12-26)*: una secuencia son 3 a 5 planos seguidos que comparten lugar; un Short de 30 s suele tener 2 y uno de 100 s, 3 o 4. Un video de una sola secuencia se anima en una sesión, `<ep> · 3 Animación`, que también entrega el borrador.
+  - **Traspaso de Storyboard:** al aprobar la lámina deja la escena construida, un archivo por secuencia, lo compartido en `comun.py` y las piezas nuevas en la librería. En `brief.md`, sección «Para animar», una ficha de ≤ 10 líneas por secuencia: planos y cuadros, qué pasa, cómo empieza y cómo termina cada personaje, y piezas que usa.
+  - **Una tras otra:** comparten carpeta. De `3A` a `3 Unión` no hay aprobación del usuario: la principal abre la siguiente cuando la anterior termina.
+  - **Unión:** revisa los cortes entre secuencias, entrega el borrador entero y pide una sola lista de cambios. No aplica la lista: la deja en `brief.md` ordenada por secuencia y termina. Si el borrador se aprueba sin cambios, sigue ella con lámina final y Colab.
+  - **Cambios vN:** una sesión nueva por lista. Lee solo las secuencias que la lista toca.
+- **Pasar al bloque siguiente:** el usuario dice «sigue» en la principal; ella comprueba `brief.md` y archivos entregados (sin releer todo) y abre el siguiente. Si un bloque se compacta con cambios abiertos, pedir `<ep> · Nb Ajustes`; en animación, terminar el plano en curso, anotar en su ficha lo que falta y seguir en una sesión nueva de la misma secuencia. Al publicar, ofrecer archivar subsesiones (no archivar sin permiso).
 
 ## Disciplina común de ejecución (Claude Code y Antigravity)
 
@@ -89,13 +95,18 @@ Lo creativo se lee entero; el código se consulta por partes (lista de funciones
 | **Principal** (1, 11–12) | `prompt.md`, este `WORKFLOW.md`, [publicacion.md](workflow/publicacion.md), [ahorro-contexto.md](workflow/ahorro-contexto.md), `docs/WORKFLOW.md` | `brief.md` (verificar entregas); `retention-tracker.csv` |
 | **1 Historia** | `prompt.md`, este `WORKFLOW.md`, [historia-y-storyboard.md](workflow/historia-y-storyboard.md), `docs/WORKFLOW.md`, skills SCRIPT + `storyboard`, referencias de estilo | `docs/PIEZAS.md`; guion del episodio modelo |
 | **2 Storyboard** | `brief.md`, `boards/storyboard.md`, [historia-y-storyboard.md](workflow/historia-y-storyboard.md), `docs/WORKFLOW.md`, `IMPECCABLE-VIDEO-FLOOR.md`, skills `storyboard` + motor, referencias de look, `docs/PIEZAS.md` | Librería de la suite; escena del episodio modelo |
-| **3 Animación** | `brief.md` (con «Para animar»), `boards/`, [historia-y-storyboard.md](workflow/historia-y-storyboard.md), `docs/WORKFLOW.md`, referencia de cadencia | Escena del episodio plano por plano; piezas usadas de la librería |
+| **3 Animación** (cada secuencia y cada Cambios) | Su ficha de «Para animar» o la lista de cambios, el archivo de su secuencia, `comun.py`, sus franjas de `boards/`, [historia-y-storyboard.md](workflow/historia-y-storyboard.md), `docs/WORKFLOW.md`, referencia de cadencia | De la librería, la lista de funciones y después solo la función que vaya a usar; de otra secuencia, solo el plano que toca con la suya. Nunca `mc_shots.py` ni `check_scene.py` enteros |
 | **4 Sonido** | `brief.md`, `boards/`, [sonido-y-montaje.md](workflow/sonido-y-montaje.md), `docs/WORKFLOW.md`, `docs/PIEZAS.md`, capas de sonido del modelo | Escena (cuadros de golpe); motor de sonido |
 | **5 Montaje y render** | `brief.md`, `edit/montaje.json`, `edit/guion.txt`, [sonido-y-montaje.md](workflow/sonido-y-montaje.md), estilo de subtítulos, `IMPECCABLE-VIDEO-FLOOR.md` | `boards/`; `montaje.py` solo si falla |
 
 Lista compacta de funciones de Minecraft (~5k caracteres vs. ~81k de código):
 ```powershell
 Select-String -Path tools\blender\*.py, tools\mc_sfx.py -Pattern '^(def|class) '
+```
+
+Una secuencia de Blender se prueba sola con `SOLO`, únicamente con `construir`: los demás planos quedan vacíos. Para verla, `borrador` normal, que solo dibuja lo que cambió y lo deja en `qa/tira.jpg`.
+```powershell
+$env:SOLO='3,4'; python tools\mc_shots.py episodes\ep01-slug construir; $env:SOLO=$null
 ```
 
 ## Valores por defecto (`suite.json`)

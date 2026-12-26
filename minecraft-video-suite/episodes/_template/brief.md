@@ -1,13 +1,58 @@
 # Brief del Episodio
 
+Flujo: `_shared/WORKFLOW.md` y `docs/WORKFLOW.md`. Modelo: `episodes/test-1.0-mc`.
+
+## Estado
+
+Marcar solo cuando el usuario apruebe, con la fecha.
+
+- [ ] Historia (guion y storyboard escrito)
+- [ ] Boceto animado (historia y ritmo)
+- [ ] Lámina
+- [ ] Animación en borrador (visuales sencillos)
+- [ ] Lámina final (look y calidad máxima); con el sí se lanza Colab
+- [ ] Borrador limpio en el timeline
+- [ ] Sonidos de Minecraft y externos
+- [ ] Voz
+- [ ] Montaje en FilmCraft
+- [ ] Render final limpio, en lugar del borrador
+- [ ] Exportar (cuando lo pida)
+- [ ] Publicado (fecha, título y enlace)
+
+## Datos
+
 - **Título provisional:**
-- **Formato:** `Short (45-60 s)` / `Ensayo técnico (6-12 min)` / `Mini-doc historia (8-15 min)`
-- **Idioma:**
-- **Promesa / pregunta central (por qué alguien sin conocerte haría clic):**
-- **Hook (0–30 s):**
+- **Audiencia:**
+- **Formato:** Short 1080x1920 a 30 fps, 28–34 s / largo
+- **Idioma y narrador:**
+- **Tono:**
+- **Tema (una idea):**
+- **Promesa / pregunta central:**
+- **Hook elegido:**
 - **Cierre / Payoff:**
-- **Escenas 3D necesarias (Blender):**
+- **Escenas 3D (Blender):**
   1.
-- **Motion graphics necesarios (EffectCraft / FigCraft):**
-  1.
+- **Motion graphics (solo si el usuario los aprueba):** ninguno
 - **Referencias específicas:**
+
+## Validación de idea y packaging *(antes del guion)*
+
+Si no pasa el test de 1 oración, vuelve al tablero antes de abrir Blender.
+
+- **Deseo que satisface:** entretenimiento / información / curiosidad / solución
+- **Test de 1 oración (sin contexto extra):**
+- **Stakes y progresión (qué está en juego y qué escala):**
+- **Packaging aprobado:** título candidato (`+` 2 alt. si es largo) · formato probado + giro · tono/vibe · concepto visual de miniatura (largo) o frame `0–1 s` sin sonido (Short)
+- **Único experimento (1 debilidad de `retention-tracker.csv`):**
+
+## Voz guía
+
+- Toma en uso, duración y texto:
+- Qué cambiar cuando entre la voz definitiva:
+
+## Peticiones y cambios
+
+Una fila por corrección del usuario. Si puede repetirse, también va al flujo o a una herramienta.
+
+| Etapa | Qué pidió | Qué se hizo | Dónde quedó |
+| :-- | :-- | :-- | :-- |

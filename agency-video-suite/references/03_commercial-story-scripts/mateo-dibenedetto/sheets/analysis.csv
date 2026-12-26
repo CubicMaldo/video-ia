@@ -1,0 +1,2 @@
+file,source_id,duration_s,width,height,fps,has_audio,cuts_gt_018,cuts_per_min,lufs_i,true_peak_db,lra_lu,silences_ge_1s,full_sheet,intro_sheet
+01_script-5step-hollywood-es_24fps.mp4,DhRIAJcBieB,96.25,1080,1920,24.0,True,30,18.7,-14.1,-0.7,2.3,0,01_script-5step-hollywood-es_24fps_full-sheet.jpg,01_script-5step-hollywood-es_24fps_intro-1fps.jpg

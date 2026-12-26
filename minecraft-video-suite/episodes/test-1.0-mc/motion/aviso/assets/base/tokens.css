@@ -1,0 +1,319 @@
+/* ==========================================================================
+   Minecraft Video Suite — HyperFrames Shared Base (v3 Anti-Slop)
+   Soporte nativo: Long-form 16:9 (1920x1080) + Shorts 9:16 (1080x1920)
+   Escalabilidad: showcases, objetivos, versus, polaroids, títulos, callouts,
+   barras, contadores, crafting 3x3, mapas, calendarios, carruseles, libros.
+   ========================================================================== */
+
+@font-face {
+  font-family: "Minecrafter";
+  src: url("fonts/Minecrafter-MA3Dw.ttf") format("truetype");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "Minecraft";
+  src: url("fonts/MinecraftRegular-Bmg3.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "Minecraft";
+  src: url("fonts/MinecraftBold-nMK1.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "Minecraft";
+  src: url("fonts/MinecraftItalic-R8Mo.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "Minecraft";
+  src: url("fonts/MinecraftBoldItalic-1y1e.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "JetBrains Mono Local";
+  src: url("fonts/JetBrainsMono-VF.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "Barlow Condensed Local";
+  src: url("fonts/BarlowCondensed-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: block;
+}
+
+:root {
+  /* Tipografía oficial (v3 — sin Silkscreen/VT323 ni Inter/Geist) */
+  --hf-font-display: "Minecrafter", "Minecraft", "JetBrains Mono Local", monospace;
+  --hf-font-ui: "Minecraft", "JetBrains Mono Local", monospace;
+  --hf-font-mono: "JetBrains Mono Local", "JetBrains Mono", monospace;
+  --hf-font-editorial: "Barlow Condensed Local", "Oswald", sans-serif;
+
+  /* Paleta semántica Minecraft (cero violetas genéricos ni neón offset-0) */
+  --hf-accent-deepdark: #45f3ff;
+  --hf-accent-deepdark-shadow: #073138;
+  --hf-accent-gold: #ffd84d;
+  --hf-accent-gold-shadow: #3b2800;
+  --hf-accent-emerald: #3ce67a;
+  --hf-accent-emerald-shadow: #0c381d;
+  --hf-accent-crimson: #ff3b3b;
+  --hf-accent-crimson-shadow: #4a0909;
+  --hf-accent-amber: #ff9f2e;
+  --hf-accent-amber-shadow: #3d2100;
+  --hf-accent-ice: #60c8ff;
+  --hf-accent-ice-shadow: #0b2840;
+  --hf-accent-xp: #80ff20;
+  --hf-accent-xp-shadow: #1b4205;
+
+  /* Neutrales y superficies de juego */
+  --hf-ink-light: #ffffff;
+  --hf-ink-muted: #d6dde3;
+  --hf-ink-dark: #141517;
+  --hf-surface-dark: #0e1318;
+  --hf-surface-charcoal: #14171c;
+  --hf-nametag-bg: rgba(0, 0, 0, 0.58);
+  --hf-polaroid-paper: #f4f4f5;
+  --hf-polaroid-border: #d8dbe0;
+
+  /* GUI Vanilla Minecraft (crafting 3x3, inventarios, calendarios, libros) */
+  --hf-gui-panel: #c6c6c6;
+  --hf-gui-slot: #8b8b8b;
+  --hf-gui-light: #ffffff;
+  --hf-gui-dark: #373737;
+  --hf-gui-outline: #1d1d1d;
+
+  /* Sombras multicapa (dura estilo Minecraft + ambiental suave) */
+  --hf-shadow-hard-sm: 3px 3px 0 rgba(0, 0, 0, 0.85), 0 6px 14px rgba(0, 0, 0, 0.45);
+  --hf-shadow-hard-md: 5px 5px 0 rgba(0, 0, 0, 0.88), 0 12px 24px rgba(0, 0, 0, 0.52);
+  --hf-shadow-hard-lg: 7px 7px 0 rgba(0, 0, 0, 0.9), 0 18px 34px rgba(0, 0, 0, 0.58);
+  --hf-shadow-sprite: drop-shadow(6px 8px 0 rgba(0, 0, 0, 0.55)) drop-shadow(0 18px 26px rgba(0, 0, 0, 0.58));
+
+  /* Zonas seguras por defecto (16:9 — 1920x1080) */
+  --hf-w: 1920px;
+  --hf-h: 1080px;
+  --hf-safe-top: 54px;
+  --hf-safe-right: 96px;
+  --hf-safe-bottom: 54px;
+  --hf-safe-left: 96px;
+  --hf-title-top: 108px;
+  --hf-title-right: 192px;
+  --hf-title-bottom: 108px;
+  --hf-title-left: 192px;
+
+  /* Acento activo (sobrescribible por plantilla vía variable --accent) */
+  --hf-accent: var(--accent, var(--hf-accent-deepdark));
+  --hf-accent-shadow: var(--accent-shadow, #082329);
+}
+
+/* Modo Long-form 16:9 (1920x1080) */
+[data-aspect="16:9"] {
+  --hf-w: 1920px;
+  --hf-h: 1080px;
+  --hf-safe-top: 54px;
+  --hf-safe-right: 96px;
+  --hf-safe-bottom: 54px;
+  --hf-safe-left: 96px;
+  --hf-title-top: 108px;
+  --hf-title-right: 192px;
+  --hf-title-bottom: 108px;
+  --hf-title-left: 192px;
+}
+
+/* Modo Shorts / Reels / TikTok 9:16 (1080x1920)
+   Banda solicitada: 90px laterales, 220px arriba, 380px abajo.
+   Banda title-safe estricta para plataformas verticales: 120px izq, 192px der, 288px arriba, 672px abajo. */
+[data-aspect="9:16"] {
+  --hf-w: 1080px;
+  --hf-h: 1920px;
+  --hf-safe-top: 220px;
+  --hf-safe-right: 90px;
+  --hf-safe-bottom: 380px;
+  --hf-safe-left: 90px;
+  --hf-title-top: 288px;
+  --hf-title-right: 192px;
+  --hf-title-bottom: 672px;
+  --hf-title-left: 120px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: transparent;
+  color: var(--hf-ink-light);
+  font-family: var(--hf-font-ui);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: geometricPrecision;
+}
+
+/* Escenario base transparente (listo para ProRes 4444 / WebM alpha en FilmCraft) */
+.hf-stage {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: transparent;
+}
+
+/* Zona segura reutilizable */
+.hf-safe {
+  position: absolute;
+  top: var(--hf-safe-top);
+  right: var(--hf-safe-right);
+  bottom: var(--hf-safe-bottom);
+  left: var(--hf-safe-left);
+}
+
+.hf-title-safe {
+  position: absolute;
+  top: var(--hf-title-top);
+  right: var(--hf-title-right);
+  bottom: var(--hf-title-bottom);
+  left: var(--hf-title-left);
+}
+
+/* Sprites pixel-art nítidos (obligatorio en todo sprite Minecraft) */
+.hf-pixel {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  -ms-interpolation-mode: nearest-neighbor;
+}
+
+/* Cifras tabulares para contadores, marcadores, timers y barras */
+.hf-tabular {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+/* Tipografía semántica */
+.hf-display {
+  font-family: var(--hf-font-display);
+  letter-spacing: 0.04em;
+  line-height: 1.08;
+  text-shadow: var(--hf-shadow-hard-lg);
+  text-wrap: balance;
+}
+
+.hf-ui-label {
+  font-family: var(--hf-font-ui);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  line-height: 1.25;
+  text-shadow: var(--hf-shadow-hard-sm);
+}
+
+.hf-mono-meta {
+  font-family: var(--hf-font-mono);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.3;
+  text-shadow: var(--hf-shadow-hard-sm);
+}
+
+/* Niebla / viñeta limpia (conserva luminosidad del centro; sin apagar blancos) */
+.hf-vignette {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse 78% 72% at 50% 50%,
+    rgba(6, 12, 16, 0) 42%,
+    rgba(6, 12, 16, 0.34) 78%,
+    rgba(4, 8, 12, 0.68) 100%
+  );
+}
+
+/* Capa de escena opcional para QA visual (preview_16x9.png / preview_9x16.png) */
+.hf-preview-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  display: none;
+  pointer-events: none;
+}
+
+.hf-preview-backdrop.is-active {
+  display: block;
+}
+
+.hf-preview-backdrop img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.76) saturate(0.95);
+}
+
+/* Brillo diagonal determinista (light sweep sin glow genérico) */
+.hf-light-sweep-mask {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.hf-light-sweep-bar {
+  position: absolute;
+  top: -35%;
+  bottom: -35%;
+  width: 28%;
+  left: -40%;
+  background: linear-gradient(
+    105deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.08) 32%,
+    rgba(255, 255, 255, 0.52) 50%,
+    rgba(255, 255, 255, 0.08) 68%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  mix-blend-mode: screen;
+  opacity: 0;
+}
+
+/* Paneles GUI Vanilla Minecraft (reutilizable para crafting 3x3, inventarios, calendarios) */
+.hf-gui-panel {
+  background: var(--hf-gui-panel);
+  border: 4px solid var(--hf-gui-outline);
+  box-shadow:
+    inset 4px 4px 0 var(--hf-gui-light),
+    inset -4px -4px 0 #555555,
+    0 18px 40px rgba(0, 0, 0, 0.55);
+}
+
+.hf-gui-slot {
+  background: var(--hf-gui-slot);
+  box-shadow:
+    inset 3px 3px 0 var(--hf-gui-dark),
+    inset -3px -3px 0 var(--hf-gui-light);
+}
+
+/* Helper de ocultación controlada por toggles */
+.hf-is-off {
+  display: none !important;
+}

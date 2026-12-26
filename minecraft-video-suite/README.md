@@ -1,6 +1,6 @@
 # Minecraft Video Suite
 
-Suite modular (sin harness ni motor propio) para producir videos *faceless* de Minecraft con edición, *motion graphics*, *pacing* y planos 3D inspirados en el lenguaje visual de SpeedSilver — operando herramientas reales mediante **MCPs + Skills + Hooks**.
+Suite modular (sin harness ni motor propio) para producir videos *faceless* de Minecraft con historias cortas animadas en Blender, edición y *motion graphics* — operando herramientas reales mediante **MCPs + Skills + Hooks**.
 
 ## Qué reemplaza
 
@@ -12,35 +12,21 @@ Esta carpeta descarta los prototipos anteriores basados en orquestadores rígido
 
 ```text
 minecraft-video-suite/
-├── README.md                              # Este mapa
-├── AGENTS.md                              # Reglas operativas para cualquier agente
-├── .mcp.json                              # MCPs por proyecto para Claude Code (sin tocar config global)
-├── .agents/
-│   ├── hooks.json                         # Hooks de ciclo de vida para Antigravity
-│   ├── plugins/
-│   │   └── minecraft-video-mcp/           # Plugin local de Antigravity (MCPs solo en este workspace)
-│   │       ├── plugin.json
-│   │       └── mcp_config.json
-│   └── skills/                            # 2 skills propios + junctions a ..\_shared\skills\
-│       ├── mc-style-speedsilver/          # (propio)
-│       ├── mc-blender-cinematic/          # (propio)
-│       └── humanizer, script-*, video-*   # (junctions compartidos)
-├── docs/
-│   ├── BRIEF.md                           # Objetivo, formatos sin audiencia previa y decisiones abiertas
-│   ├── TOOLS.md                           # Inventario verificado de apps, MCPs, addons y faltantes
-│   └── WORKFLOW.md                        # Flujo idea -> guion -> audio -> 3D/MG -> edición -> QA
+├── AGENTS.md          # Reglas para cualquier agente
+├── docs/              # WORKFLOW (flujo), PIEZAS (catálogo), TOOLS (inventario), COLAB (render), BRIEF (objetivo)
+├── .agents/skills/    # Skills propios (mc-*) y junctions a ..\_shared\skills\ ; .claude/skills apunta aquí
+├── .mcp.json          # MCPs de este proyecto para Claude Code
 ├── tools/
-│   ├── check-env.ps1                      # Diagnóstico real de herramientas, MCPs y addons
-│   ├── qa-export.ps1                      # QA post-export: ffprobe, LUFS/TP, silencios, negros, contact sheet
-│   ├── backup-scene.ps1                   # Copia de seguridad con timestamp antes de editar escenas
-│   └── session-start-hook.ps1             # Hook SessionStart (JSON camelCase)
-├── references/                            # Capturas y timestamps reales de SpeedSilver (por poblar)
-│   └── thumbnails/                        # Referencias de miniaturas (+ refs.csv)
-├── assets/                                # Librería compartida: worlds, rigs, hud-templates, sfx, music, fonts
-│   └── thumbnail-templates/               # Sistema de plantillas de miniaturas
+│   ├── mc_shots.py    # Construye, revisa y renderiza boceto, lámina, borrador, lámina final, Colab y video limpio
+│   ├── mc_sfx.py      # Capas de sonido
+│   ├── colab-render.ps1, qa-export.ps1, export-timeline.ps1, check-env.ps1, open-suite.ps1…
+│   └── blender/       # Librería mc_*.py: personajes, lugares, terreno real, mobs de mods, partículas
+├── references/        # Estilos y capturas de referencia, con índice en su README
+├── assets/            # Rigs, packs de texturas, mods, sonidos, fuentes, plantillas
 └── episodes/
-    └── _template/                         # Plantilla por episodio (brief, guion, blender, motion, edit, exports, qa)
-        └── (incluye thumbnails/ y variants.csv para Trial Reels y A/B)
+    ├── _template/     # Se copia para cada episodio
+    ├── test-1.0-mc/   # Modelo aprobado de principio a fin
+    └── ep04-sift/     # Modelo de mundo real y mod (en producción)
 ```
 
 ## Inicio rápido
@@ -52,15 +38,15 @@ minecraft-video-suite/
 2. **MCPs aislados solo a este proyecto (cero gasto de tokens en otros repos):**
    - **Antigravity:** ya están empaquetados en el plugin de workspace `.agents/plugins/minecraft-video-mcp/` (`isGlobal: false`). Basta abrir esta carpeta como **workspace activo**; **no** agregues estos servidores a `~/.gemini/config/mcp_config.json`.
    - **Claude Code:** ya están en `.mcp.json` en la raíz de este proyecto (alcance de proyecto; **no** en `mcpServers` global de `~/.claude.json`). Al abrir Claude Code aquí, aprueba solo los servidores que necesites.
-3. **Activar el addon en Blender:** abre Blender 4.5 → `View3D > Sidebar > MCP for Blender` e inicia el servidor socket antes de usar el MCP `blender`.
-4. **Siguiente paso obligatorio (anti-slop):** añade 2–3 capturas y timestamps reales de SpeedSilver en `references/` antes de fijar paleta, tipografía y curvas en `.agents/skills/mc-style-speedsilver/SKILL.md`.
-5. **Validar cualquier export:**
+3. **Empezar un episodio:** copia `episodes/_template` y sigue [docs/WORKFLOW.md](docs/WORKFLOW.md). `tools/mc_shots.py` usa Blender sin ventana; el addon `MCP for Blender` solo hace falta para trabajar en una escena abierta.
+4. **Validar cualquier export:**
    ```powershell
-   powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\qa-export.ps1 -VideoPath .\episodes\ep01\exports\final.mp4
+   powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\qa-export.ps1 -VideoPath .\episodes\<ep>\exports\<archivo>.mp4
    ```
 
 ## Documentación clave
 
 - [docs/BRIEF.md](docs/BRIEF.md) — Qué se busca, formatos y límites.
 - [docs/TOOLS.md](docs/TOOLS.md) — Estado verificado de cada herramienta y qué falta instalar.
-- [docs/WORKFLOW.md](docs/WORKFLOW.md) — Pipeline mínimo sin harness.
+- [docs/WORKFLOW.md](docs/WORKFLOW.md) — Etapas, comandos, reglas y errores que ya pasaron.
+- [docs/PIEZAS.md](docs/PIEZAS.md) — Gestos, cámaras, lugares y sonidos para reutilizar.

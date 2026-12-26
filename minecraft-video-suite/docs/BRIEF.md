@@ -19,7 +19,8 @@ Construir una **suite modular de producción** (MCPs + Skills + Hooks, sin harne
 
 1. **Mini-documentales / historia / lore (8–15 min):** historias de servidores, mitos, origen de mods o exploits, icebergs. Alta automatización (~80%).
 2. **Ensayos técnicos / "Por qué X funciona así" (6–12 min):** mecánicas ocultas, optimización, generación de mundo, redstone, IA de mobs. Alta automatización (~85%) y fuerte uso de motion graphics paramétricos.
-3. **Shorts de prueba / validación (45–60 s):** ideal para validar estilo, voz, HUDs y pacing antes de escalar a episodios largos (~85–90%).
+3. **Shorts de prueba / validación (lo que pida la historia, sin relleno):** ideal para validar formato repetible, voz propia, HUDs y pacing antes de escalar a episodios largos (~85–90%).
+   - **Criterio de monetización (YPP vigente desde 2027-02-01, fuente oficial `blog.youtube` consultada 2026-12-21):** para nuevos canales, el acceso a anuncios exige 1 000 subs + 8 000 h de video largo (365 d) o 20 M de vistas en Shorts (90 d); además, cobrar anuncios en Shorts exige mantener un piso recurrente de 10 M de vistas cada 90 días (si baja, se pausa el pago de Shorts, no el de largos). Por eso los Shorts validan idea y atraen audiencia, pero **el puente a videos largos (8–15 min) es la vía estable de monetización**.
 
 ## Filosofía técnica
 
@@ -31,10 +32,10 @@ Construir una **suite modular de producción** (MCPs + Skills + Hooks, sin harne
   - **FFmpeg / FFprobe** + scripts PowerShell ligeros (QA, backups, chequeo de entorno).
   - **Opcional local:** transcripción/TTS con las herramientas ya presentes en la PC (`FunAudioLLM` o `studio-audio`), solo como CLI externa cuando haga falta.
 
-## Qué queda por decidir (Cero suposiciones)
+## Decisiones y pendientes
 
-- [x] **Primer formato piloto:** Short de **40 s** sobre una curiosidad de Minecraft (`episodes/ep01-short/`).
-- [ ] **Referencias reales en `references/`:** 2–3 capturas/timestamps de SpeedSilver (un hook, un HUD/mapa, una toma 3D) para aterrizar `mc-style-speedsilver`.
-- **Idioma / voz del canal:** flexible (**español o inglés**, sin bloquear uno todavía). Transcripción local reutilizando `studio-audio` vía `tools/transcribe.ps1` (cero gasto extra de tokens en ASR).
+- [x] **Formato actual:** Shorts de comedia animados en Blender, con Steve de protagonista (`episodes/test-1.0-mc`, `ep02`, `ep03`, `ep04-sift`).
+- [x] **Referencias reales:** en `references/`, con índice en su README.
+- [x] **Idioma y voz:** español latino, humor seco, la misma voz en todos los episodios.
 - **Estrategia SFX:** priorizar impacto y reconocimiento en edición — además de UI/whooshes/risers/impacts, usar `assets/sfx/game-cues/` para sonidos icónicos de otros videojuegos (p. ej. baja/kill de Apex Legends). *(Nota: revisar licencias si el canal escala a monetización/reclamos en YouTube.)*
 - [ ] **Plan B de NLE:** evaluar **DaVinci Resolve (gratis)** solo si en la prueba piloto `FilmCraft` se queda corto en *speed-ramping*, color o mezcla de audio.

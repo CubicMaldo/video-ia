@@ -1,0 +1,9 @@
+{
+  "fps": 24,
+  "cuadros": 876,
+  "video": "../exports/ep02-golem-3-bloques-limpio.mp4",
+  "voz": "voice.wav",
+  "palabras": "voice.words.json",
+  "sonidos": {"SFX Minecraft": "sfx-minecraft.wav", "SFX externos": "sfx-externos.wav"},
+  "frases": [[0, 0.3], [3.85, 3.85], [6.2, 5.95], [11.7, 11.2], [18.75, 18.0], [24.65, 23.7], [28.65, 27.75], [32.1, 33.65], [34.08, 35.5]]
+}

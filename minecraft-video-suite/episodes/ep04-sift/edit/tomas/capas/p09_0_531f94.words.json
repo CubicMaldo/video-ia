@@ -1,0 +1,111 @@
+{
+ "version": 1,
+ "duration": 7.49,
+ "source": {
+  "asr": "parakeet-ultra",
+  "device": "NVIDIA GeForce RTX 2050",
+  "language": "es",
+  "mode": "libre",
+  "times": "parakeet-ultra"
+ },
+ "words": [
+  {
+   "id": "w_0001",
+   "text": "Cuando",
+   "start": 0.0,
+   "end": 0.24,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0002",
+   "text": "abrí",
+   "start": 0.24,
+   "end": 0.64,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0003",
+   "text": "los",
+   "start": 0.64,
+   "end": 0.8,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0004",
+   "text": "ojos,",
+   "start": 0.8,
+   "end": 1.68,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0005",
+   "text": "ya",
+   "start": 1.68,
+   "end": 1.92,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0006",
+   "text": "no",
+   "start": 1.92,
+   "end": 2.16,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0007",
+   "text": "había",
+   "start": 2.16,
+   "end": 2.48,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0008",
+   "text": "nada.",
+   "start": 2.48,
+   "end": 3.12,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0009",
+   "text": "Frijol",
+   "start": 3.12,
+   "end": 3.84,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0010",
+   "text": "eructó.",
+   "start": 4.0,
+   "end": 5.28,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0011",
+   "text": "La",
+   "start": 5.28,
+   "end": 5.52,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0012",
+   "text": "regla",
+   "start": 5.52,
+   "end": 6.16,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0013",
+   "text": "estaba",
+   "start": 6.16,
+   "end": 6.48,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0014",
+   "text": "perfecta.",
+   "start": 6.48,
+   "end": 7.36,
+   "paragraph": "p_001"
+  }
+ ]
+}

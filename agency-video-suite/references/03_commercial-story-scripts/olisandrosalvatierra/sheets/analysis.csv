@@ -1,0 +1,4 @@
+file,duration_s,width,height,fps,has_audio,cuts_gt_018,cuts_per_min,lufs_i,true_peak_db,lra_lu,silences_ge_1s,full_sheet,intro_sheet
+01_quitar-cara-ia-edicion-claude_30fps.mp4,110.02,1080,1920,30.0,True,3,1.6,-14.1,-1.9,1.9,0,01_quitar-cara-ia-edicion-claude_30fps_full-sheet.jpg,01_quitar-cara-ia-edicion-claude_30fps_intro-1fps.jpg
+02_video-y-musica-se-hablen_30fps.mp4,55.63,1080,1920,30.0,True,23,24.8,-14.1,-0.7,1.9,1,02_video-y-musica-se-hablen_30fps_full-sheet.jpg,02_video-y-musica-se-hablen_30fps_intro-1fps.jpg
+03_miniserie-editar-con-ia_30fps.mp4,62.4,1080,1920,30.0,True,1,1.0,-14.1,-2.4,2.2,0,03_miniserie-editar-con-ia_30fps_full-sheet.jpg,03_miniserie-editar-con-ia_30fps_intro-1fps.jpg

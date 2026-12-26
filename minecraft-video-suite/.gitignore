@@ -96,3 +96,7 @@ episodes/*/references/
 # Lo que guarda mc_shots.py para no repetir trabajo; se puede borrar
 .cache/
 .agents/skills/ig-growth-mckeaveney/
+
+# Capturas de terceros y fuentes sin licencia comprobada: solo local
+references/the-sift/
+episodes/*/motion/**/fonts/Minecraft*

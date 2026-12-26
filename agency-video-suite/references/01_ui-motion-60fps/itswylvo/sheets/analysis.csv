@@ -1,0 +1,10 @@
+file,source_id,duration_s,width,height,fps,has_audio,cuts_gt_018,cuts_per_min,lufs_i,true_peak_db,lra_lu,silences_ge_1s,full_sheet,intro_sheet
+01_shazam-meta-breakdown_60fps.mp4,DhNAEwFBMjN,14.31,1920,1080,60.0,True,0,0.0,-14.1,0.2,0.4,0,01_shazam-meta-breakdown_60fps_full-sheet.jpg,01_shazam-meta-breakdown_60fps_intro-1fps.jpg
+02_general-translation-i18n_30fps.mp4,DhQeWEshOAv,29.03,1920,1080,30.0,True,19,39.3,-14.1,-0.1,3.9,0,02_general-translation-i18n_30fps_full-sheet.jpg,02_general-translation-i18n_30fps_intro-1fps.jpg
+03_tapstitch-macro-embroidery_60fps.mp4,DhLfa1uBRmJ,28.01,1920,1080,60.0,True,7,15.0,-14.1,-0.2,4.3,0,03_tapstitch-macro-embroidery_60fps_full-sheet.jpg,03_tapstitch-macro-embroidery_60fps_intro-1fps.jpg
+04_twelvelabs-loupe-countdown_24fps.mp4,DhN_kUyhU9I,25.43,1920,1080,24.0,True,25,59.0,-14.1,-1.8,3.0,0,04_twelvelabs-loupe-countdown_24fps_full-sheet.jpg,04_twelvelabs-loupe-countdown_24fps_intro-1fps.jpg
+05_chatgpt-meta-breakdown_60fps.mp4,DhPbzqhhFd4,27.9,1920,1080,60.0,True,1,2.2,-14.1,-0.5,1.7,0,05_chatgpt-meta-breakdown_60fps_full-sheet.jpg,05_chatgpt-meta-breakdown_60fps_intro-1fps.jpg
+06_shazam-spec-ad_30fps.mp4,DhGk-VGhAR2,14.31,1920,1080,30.0,True,3,12.6,-14.1,0.2,0.4,0,06_shazam-spec-ad_30fps_full-sheet.jpg,06_shazam-spec-ad_30fps_intro-1fps.jpg
+07_dublinks-meta-breakdown_30fps.mp4,DhKmjcThaGS,26.01,1920,1080,30.0,True,1,2.3,-14.0,-2.3,9.8,0,07_dublinks-meta-breakdown_30fps_full-sheet.jpg,07_dublinks-meta-breakdown_30fps_intro-1fps.jpg
+08_chatgpt-spec-ad_30fps.mp4,DhDfTFCBiuI,27.9,1920,1080,30.0,True,2,4.3,-14.1,-0.5,1.7,0,08_chatgpt-spec-ad_30fps_full-sheet.jpg,08_chatgpt-spec-ad_30fps_intro-1fps.jpg
+09_dublinks-spec-ad_30fps.mp4,DhFO8VWhcWL,26.01,1280,720,30.0,True,13,30.0,-14.0,-2.3,9.8,0,09_dublinks-spec-ad_30fps_full-sheet.jpg,09_dublinks-spec-ad_30fps_intro-1fps.jpg

@@ -1,0 +1,76 @@
+{
+ "version": 1,
+ "duration": 5.95,
+ "source": {
+  "asr": "parakeet-ultra",
+  "device": "NVIDIA GeForce RTX 2050",
+  "language": "es",
+  "mode": "libre",
+  "times": "parakeet-ultra"
+ },
+ "words": [
+  {
+   "id": "w_0001",
+   "text": "Primera",
+   "start": 0.24,
+   "end": 0.8,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0002",
+   "text": "regla",
+   "start": 0.8,
+   "end": 1.2,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0003",
+   "text": "de",
+   "start": 1.2,
+   "end": 1.36,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0004",
+   "text": "The",
+   "start": 1.36,
+   "end": 1.6,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0005",
+   "text": "Sift.",
+   "start": 1.6,
+   "end": 3.68,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0006",
+   "text": "Lo",
+   "start": 3.68,
+   "end": 4.0,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0007",
+   "text": "bonito",
+   "start": 4.0,
+   "end": 4.64,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0008",
+   "text": "te",
+   "start": 4.96,
+   "end": 5.28,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0009",
+   "text": "mata.",
+   "start": 5.28,
+   "end": 5.84,
+   "paragraph": "p_001"
+  }
+ ]
+}

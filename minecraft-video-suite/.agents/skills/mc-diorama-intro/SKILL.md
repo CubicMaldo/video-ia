@@ -62,7 +62,7 @@ Elige el backend de captura 3D según lo que pida el guion (pueden mezclarse en 
 | **Velocidad de iteración** | Alta (escenas por JSON y `/setblock`). | Media/baja (requiere iluminar y renderizar). |
 | **Construcción de bloques** | `/setblock` secuencial con partículas y sonido real del juego. | Geometry Nodes o *Build Modifier* con escala elástica (`0 → 1.12 → 1`). |
 | **Guías punteadas previas (`0:16`)** | Difícil de lograr limpio en vanilla. | Trivial: cubo *wireframe* blanco punteado 2–4 frames antes de cada bloque. |
-| **Personajes / Skins** | Jugadores estáticos o acciones vanilla. | Obligatorio si necesitas poses expresivas o brazos curvados (rig *FancyFeet*). |
+| **Personajes / Skins** | Jugadores estáticos o acciones vanilla. | Obligatorio si necesitas actuación/siluetas expresivas usando **`Simple Rig`** plano estilo tráiler (cara solo 2D en textura con `face()`; nunca `FancyFeet` ni `player_3d.png`). |
 | **Iluminación** | Shaders (Complementary Reimagined) o cielo vanilla. | Control total de *ambient occlusion*, cielo degradado limpio y render con alpha. |
 
 ## 3. Especificación técnica por capa
@@ -76,7 +76,7 @@ Elige el backend de captura 3D según lo que pida el guion (pueden mezclarse en 
 ### Capa 2 — Motion Graphics 2D (`HyperFrames` — HTML+GSAP)
 Usa obligatoriamente los tokens del sistema **v2 — Minecraft Native Motion** (salvo que el brief indique explícitamente `style_pack: tactical-clean`):
 - **Sprites y texturas:** Siempre reescalados con `image-rendering: pixelated;` (nearest-neighbor). Prohibido el difuminado bilineal, gradientes violetas, glow neón y fuentes Inter/Geist.
-- **Tipografía:** `Silkscreen` o `VT323` para títulos/números grandes con sombra dura (`2px 2px 0 #000` o superior según escala), `JetBrains Mono` para etiquetas o métricas pequeñas.
+- **Tipografía:** `Minecrafter` (`Minecrafter-MA3Dw.ttf`) para títulos/números grandes (≥ 64 px) con sombra dura (`4px 4px 0 #000` o superior según escala), `Minecraft` (`MinecraftBold` / `MinecraftRegular`) para etiquetas, subtítulos y métricas del juego, y `JetBrains Mono` para cifras tabulares o datos técnicos (evita `Silkscreen`/`VT323`, ya retiradas).
 - **4 componentes reutilizables a mantener en HyperFrames:**
   1. `item-fountain`: Emite 10–18 sprites PNG de Minecraft desde un punto central con física determinista (`y = y0 + vy*t + 0.5*g*t²`) y rebote amortiguado en la línea del suelo (`y = groundY`).
   2. `item-pop`: Aparición individual de ítems sobre una estructura con curva `back.out(1.7)` (`scale: 0 → 1`) y leve rotación (`-8° → 0°`).

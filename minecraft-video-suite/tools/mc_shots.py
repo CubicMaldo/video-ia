@@ -570,6 +570,8 @@ if __name__ == "__main__":
     sys.stderr.reconfigure(encoding="utf-8")
     if len(sys.argv) < 3 or sys.argv[2] not in ("construir", "boceto", "lamina", "borrador", "lamina-final", "colab", "edicion", "limpio"):
         sys.exit(__doc__)
+    if os.environ.get("SOLO") and sys.argv[2] != "construir":
+        sys.exit(f"SOLO={os.environ['SOLO']} deja vacíos los demás planos y solo vale con `construir`: quitarlo (Remove-Item Env:SOLO) y repetir `{sys.argv[2]}`.")
     # Windows suspende el PC a los 10 minutos sin teclado ni ratón, también a mitad de un render.
     ctypes.windll.kernel32.SetThreadExecutionState(0x80000001)
     ep, what = Path(sys.argv[1]).resolve(), sys.argv[2]

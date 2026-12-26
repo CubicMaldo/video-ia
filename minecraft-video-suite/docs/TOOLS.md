@@ -1,6 +1,6 @@
 # Inventario de Herramientas y Estado Real
 
-Verificado en esta máquina el **2026-12-18**.
+Secciones 1 y 2 verificadas en esta máquina el **2026-12-18**; secciones 3 y 4, el **2026-12-24**.
 
 ## 1. Instaladas y verificadas
 
@@ -43,30 +43,30 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\open-suite.ps1
 
 ## 3. Estado de herramientas y assets para Minecraft
 
-| Herramienta / Asset | Para qué sirve | Estado real (`2026-12-18`) |
+| Herramienta / Asset | Para qué sirve | Estado real (`2026-12-24`) |
 | :--- | :--- | :--- |
+| **`tools/blender/mc_world.py`** | Terreno real desde un save de Java (1.18 a 26.x), con bloques de mods | **En uso** desde `ep04-sift`. Sustituye a Mineways en los episodios |
+| **The Sift** (mod + pack Bare Sift) | Modelos, texturas y animaciones en `assets/mods/the_sift/` y `assets/texturepacks/BareSift/` | **Listo:** mod 2.0.6 para Minecraft 26.3, el que usa `mc_mobs.py` |
+| **JDK 24** (`C:\Program Files\Java\jdk-24\bin\javap.exe`) | Leer las clases de un mod | **Instalado.** No está pensado para clases de Java 25: se cambia el byte 7 a 68 en una copia |
 | **MCPrep 3.6.3** (addon Blender) | Arreglar materiales, texturas pixel-art PBR, spawners de mobs/items y skies | **Instalado y activado** en Blender 4.5 (`%APPDATA%\Blender Foundation\Blender\4.5\scripts\addons\MCprep_addon`) |
-| **Rigs de personaje Minecraft** | Cinemáticas estilo tráiler (sin expresiones faciales) en `assets/rigs/` | **Listo:** `Simple Rig - Boxscape-TheDuckCow.blend` (colección `Simple Player`, **principal**), `Simple Slim Rig - Boxscape-TheDuckCow.blend` (copiados de `MCprep_resources\rigs\player\`). *(No usar `Player FancyFeet` para estilo tráiler.)* |
+| **Rigs de personaje Minecraft** | Cinemáticas estilo tráiler (cara solo 2D en textura, `tools/blender/mc_faces.py`) en `assets/rigs/` | **Listo:** `Simple Rig - Boxscape-TheDuckCow.blend` (colección `Simple Player`, **principal**), `Simple Slim Rig - Boxscape-TheDuckCow.blend` (copiados de `MCprep_resources\rigs\player\`). *(No usar `Player FancyFeet` para estilo tráiler.)* |
 | **Bare Bones (texturas tráiler)** | Pack 16× limpio estilo tráiler en `assets/texturepacks/BareBones/` | **Listo:** `Bare Bones 1.4.12` (`1.21–1.21.11`, Modrinth oficial, zip + carpeta descomprimida) |
 | **Dynamic Sky (Blender 4.5)** | Cielo dinámico azul tráiler con horizonte claro | **Listo:** `bl_ext.user_default.dynamic_sky` v1.0.6 instalado y activado (`bpy.ops.sky.dyn`) |
 | **Fuentes OFL con carácter** | Display + tabular para HUDs en `assets/fonts/` | **Listo:** `BarlowCondensed-Bold.ttf`, `BarlowCondensed-ExtraBold.ttf`, `JetBrainsMono-VF.ttf` |
 | **SFX UI (`assets/sfx/ui/`)** | Clicks, snaps, confirms, open/close, glitch | **Listo:** 14 `.wav` CC0 (`Calinou/kenney-interface-sounds`) + `LICENSE_kenney_CC0.txt` |
-| **SFX cinemáticos y game cues** | `impacts/`, `whooshes/`, `risers/`, `game-cues/` (ej. kill sound de Apex Legends) | **Carpetas listas;** pendiente agregar tu librería |
+| **SFX cinemáticos y del juego** | `_shared/assets/sfx/` (`impacts`, `whooshes`, `risers`, `ui`, `minecraft`, con `catalog.json`) y `assets/sfx/game-cues/` | **En uso** con `tools/mc_sfx.py` |
 | **Transcripción / audio local** | `tools/transcribe.ps1` reutilizando `studio-audio` (`cli.py`: `transcribe`, `cuts`, `bpm`, `audio` con `faster-whisper`/`parakeet`/`kokoro-onnx`/`piper-tts`) | **Listo** (sin duplicar `.venv`) |
 | **Handy** | Dictado rápido por voz para guiones/notas (`%LOCALAPPDATA%\Handy\handy.exe`) | **Instalado** (`%APPDATA%\com.pais.handy\models` vacío actualmente) |
 | **Junction Claude Code** | Compartir skills sin duplicarlos | **Listo:** `.claude\skills` → `.agents\skills` |
 | **Git** | Control de versiones de skills, docs y guiones | **Iniciado** en rama `main` |
-| **Mineways** | Exportar chunks/mundos reales de Minecraft Java a `.obj` para Blender | **Instalado:** `C:\Tools\mineways\Mineways.exe` (descomprimido desde `Downloads\mineways.zip`) |
-| **Referencias SpeedSilver (`references/`)** | Gate anti-slop para fijar tokens en `mc-style-speedsilver` | **Pendiente** (se agregarán después) |
+| **Mineways** | Exportar mundos a `.obj` | **Instalado** (`C:\Tools\mineways\Mineways.exe`). Alternativa: no hace falta si el terreno sale con `mc_world.py` |
+| **Referencias de estilo (`references/`)** | SpeedSilver y Sword4000, dimaxxing, voxlo, skitlessq, Cri2Green, The Sift | **Listas**; índice en [references/README.md](../references/README.md) |
 | **Replay Mod / Fabric** *(solo si grabas gameplay)* | Tomas de cámara cinemática dentro de Minecraft real | Opcional |
 
-## 4. Opciones locales existentes para audio / transcripción (sin copiar venvs)
+## 4. Voz y transcripción
 
-No duplicamos entornos pesados aquí; si necesitas transcripción con timestamps por palabra o TTS local, ya existen dos referencias previas en tu máquina:
-1. **FunAudioLLM** (`SenseVoiceSmall` + `fsmn-vad` + `ct-punc` + `cam++`) — documentado en `MaldoVault` (`05_Knowledge/Transcripcion_Local_FunAudioLLM.md`) y usado en `C:\Users\Maldonado\Videos\Artcraft\engine\transcriber.py`.
-2. **Entorno `studio-audio`** (`faster-whisper`, `kokoro-onnx`, `piper-tts`, `transcribe-cpp==0.4.2`) — existe en `C:\Users\Maldonado\Documents\Projects\video-ia\studio-motor-video\workers\audio\.venv`.
-
-> Recomendación: si vas a grabar o generar voz para el episodio piloto, decide primero **una sola** opción de transcripción y úsala por CLI hacia `episodes/<ep>/edit/transcript.json` + `.srt`.
+- Tiempos por palabra: `tools/transcribe.ps1`, que reutiliza el entorno `studio-audio` archivado en `Documents\Projects\_archivo\studio-motor-video\workers\audio`. Comando en el [flujo común](../../_shared/WORKFLOW.md).
+- Limpieza de respiraciones: `../_shared/tools/voice-clean.py`.
 
 ## 5. Plan B opcional
 

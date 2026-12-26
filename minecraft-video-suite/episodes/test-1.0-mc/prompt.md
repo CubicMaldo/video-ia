@@ -18,7 +18,27 @@ Todo lo demás lo inventas tú: la historia completa, los cuadros, las cámaras,
 - Jugador con `assets/rigs/Simple Rig - Boxscape-TheDuckCow.blend`, rigs planos sin cara. Emoción solo con pose y movimiento. Prohibido `Player FancyFeet` y texto a 3D.
 - Mobs: rigs de MCprep en `%APPDATA%\Blender Foundation\Blender\4.5\scripts\addons\MCprep_addon\MCprep_resources\rigs\` (`passive\Chicken - Trainguy.blend`, `friendly\villager - Boxscape.blend`, y los que necesites).
 - Texturas: `assets/texturepacks/BareBones` (hay `egg.png` y `emerald.png` en `textures/item/`), interpolación `Closest`. `assets/worlds` está vacío: arma la aldea con bloques Bare Bones; si hace falta un mundo real de Mineways, pídemelo.
-- Estética: Impeccable (`../_shared/IMPECCABLE-VIDEO-FLOOR.md`), tráiler de Minecraft, con `Dynamic Sky`, sol suave y `Glare` en `Bloom`.
+
+## Dirección artística: lecturas obligatorias (antes del storyboard)
+Las decisiones de estética ya están documentadas. No las inventes ni las resumas de memoria: léelas completas y cítalas en el storyboard con el cuadro o la regla en que te apoyas. Rutas desde `minecraft-video-suite/`.
+
+| Qué decide | Lee |
+| :-- | :-- |
+| Lenguaje visual, hook, pacing y sonido como columna | skill `mc-style-speedsilver` |
+| Estética 3D tráiler: texturas, cielo, luz, cámara, compositor | skill `mc-blender-cinematic` y `references/speedsilver-sword4000-style.md` §2 (Montaje 3D: look, rig y animación, receta) |
+| Poses, encuadre y luz con ejemplos reales | los frames de `references/speedsilver-sword4000/3d/`; míralos |
+| **Comedia** (es un video de humor) | `references/speedsilver-sword4000-style.md` §8 (verbal y visual: cómo se edita un chiste), `references/dimaxxing-style.md` §4 (12 mecánicas verbales y 10 técnicas visuales) y los frames de `references/speedsilver-sword4000/humor/` y `references/dimaxxing/frames/dx-humor_*` |
+| **Voz en off de narrador**, en pasado y el corte siguiendo a la palabra | `references/speedsilver-sword4000-style.md` §7 (hook y narración) |
+| Hook y primeros segundos | `references/speedsilver-sword4000-style.md` §4.1 (plantilla de arranque) y `references/dimaxxing-style.md` §3 |
+| Movimiento de los personajes | `references/cadencia-variable.md` (cadencia por emoción, estilo *Spider-Verse*) |
+| Ritmo de cortes y palabras por minuto | `references/dimaxxing-style.md` §5 y `references/speedsilver-sword4000-style.md` §9.1 |
+| Sonido y música | `references/speedsilver-sword4000-style.md` §10 y `references/dimaxxing-style.md` §7 |
+| Texto en pantalla, si lo hay | `references/mc-animation-patterns.md` y `assets/hud-templates/` (usa plantillas ya hechas solo si el chiste lo pide; texto mínimo) |
+| Piso anti-slop, obligatorio | `../_shared/IMPECCABLE-VIDEO-FLOOR.md` |
+
+Qué fija ya el proyecto: Bare Bones, `Dynamic Sky` azul de tráiler, sol suave, `Color Balance` limpio, `Glare` en `Bloom` controlado, rigs planos, interpolación `Closest`. Lo que no esté en esos documentos (paleta, tipografía, curvas) no lo inventes: si hace falta y no hay referencia, me lo preguntas, como manda el gate de `mc-style-speedsilver`.
+
+En el informe final lista qué documentos leíste y de cuál sacaste cada decisión de estética.
 
 ## Voz (audio primero)
 - La voz de este test es una **guía temporal**. Yo grabaré la mía después y reemplazará a la guía, así que estructura la animación en beats ligados a frases, para poder retemporizar. No sincronices al milisegundo con la guía.
@@ -41,4 +61,4 @@ Todo lo demás lo inventas tú: la historia completa, los cuadros, las cámaras,
 7. Montaje con la voz guía, `tools/master-audio.ps1`, `tools/qa-export.ps1` y revisión con `video-jury` sobre el `.mp4`.
 
 ## Entrega
-Responde en 3 líneas: estado, ruta del `.mp4` y el resultado de `qa-export`. Anota en `brief.md` qué cambiar cuando entre mi voz.
+Responde en 3 líneas: estado, ruta del `.mp4` y el resultado de `qa-export`; después, la lista breve de documentos de arte que leíste y la confirmación de que aplicaste `humanizer`. Anota en `brief.md` qué cambiar cuando entre mi voz.

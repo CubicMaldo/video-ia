@@ -23,4 +23,5 @@ Pipeline obligatorio, en orden. Cada paso tiene su skill; no saltes pasos ni mez
 - Audio primero: el conteo de palabras fija la duración real.
 - Si algo del brief es ambiguo, haz **máximo 3 preguntas cortas** antes de escribir.
 - Para prosa que suene artificial o IA, aplica siempre `humanizer`.
+- El guion es una parte de la primera entrega: junto con la voz guía y el storyboard escrito, y ahí se espera la aprobación (`_shared/WORKFLOW.md`).
 - Termina siempre con `video-jury` sobre el `.mp4` exportado, no sobre el guion.

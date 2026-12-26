@@ -1,0 +1,2 @@
+file,source_id,duration_s,width,height,fps,has_audio,cuts_gt_018,cuts_per_min,lufs_i,true_peak_db,lra_lu,silences_ge_1s,full_sheet,intro_sheet
+01_cosmos-editorial-matchcut_30fps.mp4,DgPpX0Cggzo,26.19,1916,1078,29.97,True,74,169.5,-14.1,-3.0,12.2,1,01_cosmos-editorial-matchcut_30fps_full-sheet.jpg,01_cosmos-editorial-matchcut_30fps_intro-1fps.jpg

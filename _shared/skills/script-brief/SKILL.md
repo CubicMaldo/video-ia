@@ -19,11 +19,19 @@ Nicho / canal · Audiencia (qué sabe y qué le importa) · Trabajo del video ·
 
 Si falta alguno y no se deduce del proyecto, pregunta (máx. 3 preguntas cortas). No inventes datos del canal ni del cliente.
 
-## Reglas de consistencia (marca)
+## Reglas de ideación, packaging y consistencia (antes del guion)
 
-- **1 estilo × 10 videos** antes de cambiar estética.
+- **Test del espectador (1 oración) y deseo:** nadie abre el feed esperando tu último video; buscan *entretenimiento*, *información*, *curiosidad* o *solución*. Escribe la idea en **una sola oración** y compruébala sin explicación extra: ¿se entiende al instante y genera una pregunta en la cabeza? *(Ej.: «Jugando Minecraft con mods nuevos» falla; «Hice a cada mob 100× más fuerte» abre curiosidad inmediata.)* Si no pasa el test, vuelve al tablero **antes** de escribir o animar — la edición nunca salva una idea floja.
+- **Stakes y progresión:** declara qué está en juego, qué cambia o escala del inicio al final y qué razón concreta tiene el espectador para no salirse a mitad.
+- **Packaging antes del guion (curiosidad + *vibe match*):** aprueba **título candidato** y **concepto visual de miniatura** (video largo: 3 conceptos distintos en texto/boceto) o **frame `0–1 s` sin sonido** (Short) junto al brief, no al final en la etapa 11. El *packaging* debe **coincidir en tono y energía** con el video real (*chill/cozy*, caos, humor seco, horror): un título/miniatura de hype para un video tranquilo genera abandono inmediato.
+- **Formato probado con giro (*Caballo de Troya*), no título de bitácora:** en canales en crecimiento, los títulos descriptivos (*«Construyendo mi granja parte 4»*, *«Mi mundo nuevo»*) solo funcionan si la audiencia ya te conoce. Apoya la idea en un **formato reconocible + 1 giro propio** (ej. *«100 días»*, *«X, pero…»*, *«Si pasa A, ocurre B»*, *«N mitos»*, *«Cada tipo explicado»*) y valida contra **breakouts recientes de canales pequeños/nuevos**, no solo gigantes del nicho.
+- **1 único experimento por episodio:** copia la única debilidad elegida en `next_experiment` del episodio anterior (`retention-tracker.csv`). No cambies 5 palancas a la vez o no sabrás qué movió la aguja.
+- **Anti-ideas obvias de IA:** partir de outliers reales (propios o de nichos adyacentes con `_shared/tools/trend-scout.py`) y descartar las primeras 10 ideas genéricas que proponga el modelo. Si el creador aporta 45 s de nota de voz o 4–5 líneas crudas con su humor/giros, usarlas como base literal antes de redactar.
+- **Prueba de ampliación (anti-10K):** validar que alguien fuera del núcleo *hardcore* entienda por qué le importa (misterio, problema humano, nostalgia o contraste universal) antes de dominar el lore técnico del nicho.
+- **Formato entendible en ≤ 1 s** y repetible (nueva idea/giro dentro de la misma premisa reconocible).
+- **No juzgar antes de 10 Shorts** (los primeros 10 suelen rendir debajo de la mediana del canal); mantener **1 estilo × 10 videos** antes de cambiar estética, y si en **20–30 Shorts** no hay un hit real (≥ 3× mediana), cambiar la idea/formato.
 - **Máx. 2 fuentes fijas** y **máx. 3 colores fijos** (fondo, texto, 1 acento).
-- **Misma lógica de primer frame** reconocible en < 2 s.
+- **Misma lógica de primer frame** reconocible en ≤ 1 s sin sonido.
 
 ## Palabras por duración (≈2.3–2.5 palabras/s)
 
@@ -35,8 +43,8 @@ Si falta alguno y no se deduce del proyecto, pregunta (máx. 3 preguntas cortas)
 | 5 min | 700–750 | explicador / caso de estudio |
 | 10 min | 1 400–1 500 | deep dive |
 
-Un Short de 40 s ≈ 90–100 palabras.
+Un Short de 40 s ≈ 90–100 palabras. *En Shorts, la tabla sirve solo para estimar: el video dura lo que pida la historia y ni un segundo más.*
 
 ## Salida
 
-`brief.md` completo + línea `Palabras objetivo: N (±10 %)`. Siguiente: `script-hooks`.
+`brief.md` completo (con Test de 1 oración, *stakes*/progresión, packaging pre-guion y único experimento) + línea `Palabras objetivo: N (±10 %)`. Siguiente: `script-hooks`.

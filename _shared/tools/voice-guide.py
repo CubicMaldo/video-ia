@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parents[2]
 API = "https://generativelanguage.googleapis.com/v1beta/interactions"
 GUIDE_VOICE = "es-419-commercial-4"
 GUIDE_STYLE = "narrador joven de YouTube, natural y cercano, con intriga y ritmo ágil, sin sonar a locutor de radio"
+NO_BREATH = "sin inhalaciones audibles: la frase corta limpio, queda silencio y sigue la próxima"
 
 
 def api_key():
@@ -27,7 +28,7 @@ def api_key():
 def synth(key, model, text, voice, style):
     content = {"type": "text", "text": text}
     if style:
-        content["annotations"] = [{"type": "speech_metadata", "style": style}]
+        content["annotations"] = [{"type": "speech_metadata", "style": f"{style}, {NO_BREATH}"}]
     body = {"model": model, "input": [{"type": "user_input", "content": [content]}],
             "response_format": {"type": "audio"}, "generation_config": {"speech_config": [{"voice": voice}]}}
     req = urllib.request.Request(API, json.dumps(body).encode(), {"x-goog-api-key": key, "Content-Type": "application/json"})

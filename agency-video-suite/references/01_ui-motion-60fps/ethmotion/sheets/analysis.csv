@@ -1,0 +1,8 @@
+file,source_id,duration_s,width,height,fps,has_audio,cuts_gt_018,cuts_per_min,lufs_i,true_peak_db,lra_lu,silences_ge_1s,full_sheet,intro_sheet
+01_clyro-apple-light-ui_60fps.mp4,DhJQaaKAOeo,17.37,1916,1078,60.0,True,0,0.0,-14.1,-2.5,2.1,0,01_clyro-apple-light-ui_60fps_full-sheet.jpg,01_clyro-apple-light-ui_60fps_intro-1fps.jpg
+02_ethkit-ae-toolkit-ui_60fps.mp4,Dg0l-1JgLJ-,16.6,1916,1078,60.0,True,0,0.0,-14.2,-0.1,16.8,1,02_ethkit-ae-toolkit-ui_60fps_full-sheet.jpg,02_ethkit-ae-toolkit-ui_60fps_intro-1fps.jpg
+03_airbnb-clean-ui-concept_30fps.mp4,Db0CvCoglkn,18.8,720,720,30.0,True,0,0.0,-14.9,1.5,5.3,0,03_airbnb-clean-ui-concept_30fps_full-sheet.jpg,03_airbnb-clean-ui-concept_30fps_intro-1fps.jpg
+04_granola-ai-notes-flow_60fps.mp4,Dg5sSJKACSE,18.97,1916,1078,60.0,True,4,12.7,-14.1,-3.2,1.5,0,04_granola-ai-notes-flow_60fps_full-sheet.jpg,04_granola-ai-notes-flow_60fps_intro-1fps.jpg
+05_shop-app-checkout-morph_30fps.mp4,DbJNmCOgD0j,8.13,1080,1080,30.0,True,0,0.0,-14.2,0.2,2.4,0,05_shop-app-checkout-morph_30fps_full-sheet.jpg,05_shop-app-checkout-morph_30fps_intro-1fps.jpg
+06_pinterest-ui-concept_30fps.mp4,DbsdDkfgp_V,12.5,1276,718,30.0,True,0,0.0,-15.1,0.8,3.1,0,06_pinterest-ui-concept_30fps_full-sheet.jpg,06_pinterest-ui-concept_30fps_intro-1fps.jpg
+07_memories-app-concept_30fps.mp4,DcOKLEXt6DY,15.87,720,720,30.0,True,7,26.5,-14.7,-0.1,2.5,0,07_memories-app-concept_30fps_full-sheet.jpg,07_memories-app-concept_30fps_intro-1fps.jpg

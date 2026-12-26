@@ -1,0 +1,6 @@
+rank,url,id,duration_s,width,height,fps,cuts_gt_018,cuts_per_min,lufs_i,tempo_median_pct,tempo_quiet_pct,tempo_active_pct,subject,format,notes
+1,https://www.instagram.com/kewin.wav/reel/Db8OKcPqxB4/,Db8OKcPqxB4,11.07,1080,1080,25.0,19,103.0,-14.1,34.2,1.0,90.9,birdbrain (countdragons),music_edit,Collage geometrico + fotografia + vector; actividad visual 34.2%
+2,https://www.instagram.com/kewin.wav/reel/DZQcbTxKqqF/,DZQcbTxKqqF,11.09,1080,1080,30.0,30,162.3,-14.1,36.6,9.1,84.8,can't get enuff (ephraim),music_edit,Grilla elastica LOVE TO ME + circulos por palabra + footage real; 36.6%
+3,https://www.instagram.com/kewin.wav/reel/DbigtPDKHr5/,DbigtPDKHr5,58.03,1080,1920,25.0,37,38.3,-14.2,2.1,41.7,32.7,grid_animations (44K likes),ae_tutorial,Tutorial Flex grid; curva medida en Graph Editor: cubic-bezier(0.00 0.74 0.00 0.99)
+4,https://www.instagram.com/kewin.wav/reel/DcJKxB_Kii1/,DcJKxB_Kii1,30.46,1080,1920,25.0,31,61.1,-14.8,2.1,34.1,35.2,pixel_ascii (61K likes),ae_tutorial,Tutorial Pixglyph pixel/ASCII tactil en AE
+5,https://www.instagram.com/kewin.wav/reel/Db3FYkSqjD9/,Db3FYkSqjD9,43.63,1080,1920,25.0,22,30.3,-14.4,0.9,52.2,31.5,3d_book (15K likes),ae_tutorial,Tutorial libro 3D en AE (rotacion/paginas)

@@ -6,7 +6,7 @@ param(
     [string]$Out = '',
 
     [ValidateSet('parakeet', 'whisper')]
-    [string]$Asr = 'whisper',
+    [string]$Asr = 'parakeet',
 
     [ValidateSet('gpu', 'cpu')]
     [string]$Device = 'gpu',
@@ -26,7 +26,7 @@ param(
 
 $ErrorActionPreference = 'Stop'
 
-$saDir = 'C:\Users\Maldonado\Documents\Projects\video-ia\studio-motor-video\workers\audio'
+$saDir = Join-Path $PSScriptRoot '..\..\..\_archivo\studio-motor-video\workers\audio'
 $saPy  = Join-Path $saDir '.venv\Scripts\python.exe'
 $saCli = Join-Path $saDir 'cli.py'
 

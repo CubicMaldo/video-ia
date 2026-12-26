@@ -25,13 +25,15 @@ function Copy-Kit {
     New-Item -ItemType Directory -Force -Path (Join-Path $dst 'fonts') | Out-Null
     Copy-Item -LiteralPath (Join-Path $KitAssets 'kit.css') -Destination $dst -Force
     Copy-Item -LiteralPath (Join-Path $KitAssets 'kit.js') -Destination $dst -Force
+    Copy-Item -LiteralPath (Join-Path $KitAssets 'motion-kit.css') -Destination $dst -Force
+    Copy-Item -LiteralPath (Join-Path $KitAssets 'motion-kit.js') -Destination $dst -Force
     Copy-Item -Path (Join-Path $KitAssets 'fonts\*') -Destination (Join-Path $dst 'fonts') -Force
 }
 
 if ($SyncKit) {
     if (-not (Test-Path -LiteralPath $Motion)) { throw "No existe $Motion" }
     Copy-Kit
-    Write-Output "Kit sincronizado en $Motion\assets (kit.css, kit.js, fonts)."
+    Write-Output "Kit sincronizado en $Motion\assets (kit.css, kit.js, motion-kit.css, motion-kit.js, fonts)."
     exit 0
 }
 

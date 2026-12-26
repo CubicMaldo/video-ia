@@ -1,0 +1,33 @@
+url,reel_name,beat_order,time_range,beat_type,on_screen_text,visual_note,b2b_fit
+https://www.instagram.com/itswylvo/reel/DhNAEwFBMjN/,Shazam_breakdown,1,0.0-1.6s,hook,"WHAT'S THIS SONG?",Disco 3D azul entre letras con cajas y handles bezier + barra inferior Hook,Alto (formato autoridad)
+https://www.instagram.com/itswylvo/reel/DhNAEwFBMjN/,Shazam_breakdown,2,1.6-3.2s,action,"Tap to Shazam",Zoom al boton Shazam con anillos y etiqueta Action,Alto
+https://www.instagram.com/itswylvo/reel/DhNAEwFBMjN/,Shazam_breakdown,3,3.2-5.2s,product_demo,"Listening..",Ondas verticales cian/azul con contorno de path visible (quitar glow en B2B),Alto
+https://www.instagram.com/itswylvo/reel/DhNAEwFBMjN/,Shazam_breakdown,4,5.2-7.6s,search_match,"Album carousel",Perspectiva 3D de portadas pasando hasta aislar disco Bandit,Alto
+https://www.instagram.com/itswylvo/reel/DhNAEwFBMjN/,Shazam_breakdown,5,7.6-10.3s,payoff,"Bandit / EsDeeKid",Fondo claro + portada/CD + mini waveform reproducida,Alto
+https://www.instagram.com/itswylvo/reel/DhNAEwFBMjN/,Shazam_breakdown,6,10.3-14.3s,brand_recall,"SHAZAM",Morph circular a logo + lockup limpio + playhead completado,Alto
+https://www.instagram.com/itswylvo/reel/DhQeWEshOAv/,General_Translation,1,0.0-3.2s,code_hook,"hello, world",Oscuro + bloques de codigo en multiples lenguajes desplazandose,Alto (dev/SaaS)
+https://www.instagram.com/itswylvo/reel/DhQeWEshOAv/,General_Translation,2,3.2-7.3s,stat_problem,"// Fewer than 1 in 5 people speak English",Frase en comentario de codigo + glifos rotos (cajas vacias),Alto (problema visual)
+https://www.instagram.com/itswylvo/reel/DhQeWEshOAv/,General_Translation,3,7.3-12.9s,multilang_burst,"Hola, mundo! / Hindi / JP vertical / AR RTL / FR / PT",Cortes rapidos con tipografia nativa y guias de caja de seleccion,Alto
+https://www.instagram.com/itswylvo/reel/DhQeWEshOAv/,General_Translation,4,12.9-19.4s,ui_rtl_demo,"Save changes / Billing / Pro-Tarif / RTL",UI de facturacion cambiando idioma y alineacion RTL en vivo,Alto (SaaS demo real)
+https://www.instagram.com/itswylvo/reel/DhQeWEshOAv/,General_Translation,5,19.4-22.5s,price_tags,"Save $20 / Ahorra $20 / 立省 $20",Tags paralelos con etiqueta <T context=price_tag> abajo,Alto
+https://www.instagram.com/itswylvo/reel/DhQeWEshOAv/,General_Translation,6,22.5-29.0s,brand_end,"General Translation / Scale to every language.",Codigo -> wireframe globo -> lockup negro limpio,Alto
+https://www.instagram.com/itswylvo/reel/DhLfa1uBRmJ/,Tapstitch,1,0.0-4.0s,hook_question,"Would you [100 hoodies] before you've even sold 1?",Blanco + 100 gigante + 3 hoodies entrando y saliendo,Alto (ecommerce B2B)
+https://www.instagram.com/itswylvo/reel/DhLfa1uBRmJ/,Tapstitch,2,4.0-7.0s,brand_bridge,"TAPSTITCH",Etiqueta fisica sobre fondo rojo-naranja -> catalogo web,Alto
+https://www.instagram.com/itswylvo/reel/DhLfa1uBRmJ/,Tapstitch,3,7.0-11.7s,customizer_ui,"Day One / Thread color / Apply / Order a sample",UI real de bordado cambiando color de hilo con cursor,Alto
+https://www.instagram.com/itswylvo/reel/DhLfa1uBRmJ/,Tapstitch,4,11.7-15.6s,macro_craft,,Toma macro real de aguja bordando Day One en naranja,Alto (prueba fisica real)
+https://www.instagram.com/itswylvo/reel/DhLfa1uBRmJ/,Tapstitch,5,15.6-20.3s,publish_flow,"Day One / Heavyweight hoodie / Publish to Shopify",Fotos editoriales modelo -> panel talla/color -> clic Publish,Alto
+https://www.instagram.com/itswylvo/reel/DhLfa1uBRmJ/,Tapstitch,6,20.3-24.9s,order_fulfillment,"New order / Day One / Black",Toast Shopify -> caja real etiquetada -> banda transportadora 3D,Alto
+https://www.instagram.com/itswylvo/reel/DhLfa1uBRmJ/,Tapstitch,7,24.9-28.0s,brand_end,"TAPSTITCH / Start with one.",Wordmark negro + subtitulo script naranja,Alto
+https://www.instagram.com/itswylvo/reel/DhN_kUyhU9I/,TwelveLabs,1,0.0-3.5s,hook,"Watch closely. / Did you catch the rocket?",Macro ojo -> cohete -> pregunta con highlight (cambiar morado),Alto
+https://www.instagram.com/itswylvo/reel/DhN_kUyhU9I/,TwelveLabs,2,3.5-9.8s,scale_search,"99,796 frames",Nube de frames con contador + lupa rastreando hasta hallar el cohete,Alto
+https://www.instagram.com/itswylvo/reel/DhN_kUyhU9I/,TwelveLabs,3,9.8-14.8s,prompt_ui,"Just describe / Apollo 11 lifting off ->",Fondo oscuro + input minimalista (filtrar glow morado),Alto
+https://www.instagram.com/itswylvo/reel/DhN_kUyhU9I/,TwelveLabs,4,14.8-21.8s,countdown_proof,"3 / 2 / 1",Cuenta regresiva gigante detras de Saturn V + archivo NASA real,Alto
+https://www.instagram.com/itswylvo/reel/DhN_kUyhU9I/,TwelveLabs,5,21.8-25.4s,brand_end,"TwelveLabs / Find what you missed.",Lockup limpio sobre blanco hueso,Alto
+https://www.instagram.com/itswylvo/reel/DhKmjcThaGS/,Dub_Links,1,0.0-2.2s,hook,"events/live/tickets?utm_source=poster",Cinta 3D monocroma con URL/UTM impresa (barra Hook),Alto (SaaS B2B)
+https://www.instagram.com/itswylvo/reel/DhKmjcThaGS/,Dub_Links,2,2.2-5.8s,product_demo,"Short link / mono.link/live / Conversion Tracking / Create link",UI real creando enlace corto + toggle + clic cursor,Alto
+https://www.instagram.com/itswylvo/reel/DhKmjcThaGS/,Dub_Links,3,5.8-13.0s,qr_use_cases,"A QR code for every link.",QR generado -> poster MONO -> vinilo -> escaneo en vivo,Alto
+https://www.instagram.com/itswylvo/reel/DhKmjcThaGS/,Dub_Links,4,13.0-16.6s,benefit,"Track every click. -> Track every sale.",Patron geometrico oscuro + palabra cambiante en pill blanca,Alto
+https://www.instagram.com/itswylvo/reel/DhKmjcThaGS/,Dub_Links,5,16.6-23.1s,proof_dashboard,"13,300 / 320 / $5,406.00 / SOLD OUT",Dashboard metricas -> foto real multitud concierto (solo cifras facts.md),Alto
+https://www.instagram.com/itswylvo/reel/DhKmjcThaGS/,Dub_Links,6,23.1-26.0s,brand_end,"dub Links / dub.co/links",Lockup limpio sobre blanco + barra Call to action,Alto
+https://www.instagram.com/itswylvo/reel/DhPbzqhhFd4/,ChatGPT_breakdown,1,0.0-8.5s,setup_prompt,"GPT-6.3 Astra / Persistent / Build a 3D vinyl player",Barra 9 etapas + selector modelo + toggle + prompt card (filtrar morado),Alto
+https://www.instagram.com/itswylvo/reel/DhPbzqhhFd4/,ChatGPT_breakdown,2,8.5-27.9s,demo_followup,"Building the player / 86 BPM / RED RUM",Player 3D -> follow-up motion poster mariposa -> lockup Astra,Medio (demo IA)

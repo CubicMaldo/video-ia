@@ -1,0 +1,7 @@
+{
+  "personajes": {"player": "Steve"},
+  "tomas": [
+    {"plano": 1, "lugar": "Dónde", "enlace": "", "quiere": "Steve: qué busca aquí", "voz": "Texto de la voz",
+     "cuadros": [[12, "Qué se ve"], [60, "Qué se ve"]]}
+  ]
+}

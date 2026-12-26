@@ -23,3 +23,10 @@ Lee y cumple `video-ia\_shared\IMPECCABLE-VIDEO-FLOOR.md` (`..\_shared\IMPECCABL
    - Ajustar energía a la audiencia: *ágil/punchy* para entretenimiento; *sobrio/preciso* para vender webs/SaaS.
 5. **Reutilización:** guardar plantillas aprobadas en `assets/hud-templates/` (en EffectCraft usar `.ectemplate` con `--values V.json` cuando aplique) en lugar de rehacerlas desde cero.
 6. **Backup previo:** antes de mutaciones grandes, ejecutar `tools/backup-scene.ps1 -Path <archivo>`.
+
+## Recursos de marca y formato
+
+- **Fuentes con carácter (revisar licencia y glifos `ñ`, tildes, `¿¡`):** **Fontshare** (comercial gratuita), **Google Fonts** (base abierta) y **Collletttivo** (editoriales menos vistas).
+- **Logos de marcas/herramientas:** **Iconify** (200k+ SVG; mantener un mismo grosor de trazo).
+- **Set de íconos propios (`assets/icons/`):** en `agency-video-suite` y canales nuevos (Minecraft ya usa `assets/hud-templates/_sprites/`), adjunta 1 referencia visual a un modelo de imagen (`image-generator`) y pide variaciones coherentes: *"mismo estilo, colores, iluminación y detalle; 1 objeto por imagen; sin texto ni logos; fondo transparente; cuadrado 1024×1024"*.
+- **Layout editorial 3 bandas *(opcional para piezas explicativas)*:** fondo liso claro/oscuro + 1 color de acento; arriba recuadro de A-roll, al centro caption de 2–3 palabras (1 en acento) y abajo diagrama minimalista que progresa con la idea (ej. arcos que abren y cierran). A-roll a pantalla completa solo en quiebres (hook, transición media y cierre). *(Ref.: `@seo.bros`, https://www.instagram.com/reel/Dgv6I7KR4gw/.)*

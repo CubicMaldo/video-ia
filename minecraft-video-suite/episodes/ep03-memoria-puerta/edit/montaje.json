@@ -1,0 +1,10 @@
+{
+  "fps": 24,
+  "cuadros": 276,
+  "video": "../exports/ep03-memoria-puerta-limpio.mp4",
+  "sonidos": {
+    "SFX Minecraft": "sfx-minecraft.json",
+    "SFX externos": "sfx-externos.json",
+    "Música": "musica.json"
+  }
+}

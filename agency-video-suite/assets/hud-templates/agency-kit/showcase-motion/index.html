@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <link rel="stylesheet" href="assets/kit.css" />
+    <link rel="stylesheet" href="assets/motion-kit.css" />
+    <script src="assets/kit.js"></script>
+    <script src="assets/motion-kit.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: #f4f3f0; }
+      .k {
+        --k-ground: #18191b;
+        --k-surface: #222427;
+        --k-chalk: #f2efea;
+        --k-paper: #f4f3f0;
+        --k-paper-2: #eae8e4;
+        --k-ink: #161513;
+        --k-ink-dim: #5e5a55;
+        --k-signal: #e0401f;
+        --k-ok: #7fae90;
+        --k-dim: #a8a39c;
+        position: absolute;
+        inset: 0;
+        font-family: var(--k-font-display);
+      }
+      .full { position: absolute; inset: 0; }
+      .h {
+        font-weight: 800;
+        font-stretch: 82%;
+        line-height: 0.98;
+        letter-spacing: -0.03em;
+      }
+      .mono { font-family: var(--k-font-mono); font-variant-numeric: tabular-nums; }
+
+      #a-line {
+        position: absolute;
+        left: 112px;
+        top: 412px;
+        display: flex;
+        align-items: center;
+        gap: 34px;
+        font-size: 156px;
+        color: var(--k-ink);
+        white-space: nowrap;
+      }
+      #a-pill { visibility: hidden; }
+
+      #world { visibility: hidden; }
+      #b-copy { position: absolute; left: 112px; top: 330px; width: 760px; font-size: 118px; color: var(--k-chalk); }
+      #b-sub { position: absolute; left: 112px; top: 606px; width: 620px; font-size: 36px; text-wrap: balance; font-weight: 500; line-height: 1.3; color: var(--k-dim); }
+      .b-back { position: absolute; border-radius: 40px; background: var(--k-surface); border: 1.5px solid var(--k-line); }
+      #b-back-1 { left: 900px; top: 96px; width: 420px; height: 560px; }
+      #b-back-2 { left: 1540px; top: 420px; width: 420px; height: 520px; }
+      #b-persp { left: 1010px; top: 176px; width: 780px; height: 690px; }
+      #b-dev { width: 780px; height: 690px; padding: 52px; display: flex; flex-direction: column; justify-content: space-between; }
+      #b-title { font-size: 68px; color: var(--k-chalk); }
+      #b-desc { margin-top: 16px; font-size: 32px; color: var(--k-dim); }
+      #b-seg { grid-template-columns: 1fr 1fr 1fr; background: var(--k-ground); color: var(--k-dim); }
+      #b-seg .am-seg__opt:nth-of-type(2) { color: var(--k-ink); }
+      #b-thumb { width: 214px; }
+      #b-act { position: relative; display: flex; align-items: center; justify-content: space-between; }
+      #b-btn { background: var(--k-chalk); }
+      #b-go, #b-ok { align-items: center; gap: 14px; }
+      #b-go { display: inline-flex; }
+      #b-ok { display: none; }
+      #b-note { font-size: 28px; color: var(--k-dim); }
+      #b-toast { left: 1262px; top: 84px; }
+      .toast-icon { width: 60px; height: 60px; border-radius: 18px; background: var(--k-ok); display: grid; place-items: center; }
+      .toast-t { font-size: 34px; font-weight: 720; letter-spacing: -0.015em; }
+      .toast-s { margin-top: 2px; font-size: 28px; color: var(--k-ink-dim); }
+
+      #c-stage, #c { visibility: hidden; }
+      #c-head { position: absolute; left: 112px; top: 118px; width: 1500px; font-size: 104px; color: var(--k-ink); }
+      .c-src {
+        position: absolute;
+        left: 112px;
+        width: 400px;
+        height: 124px;
+        border-radius: 34px;
+        display: flex;
+        align-items: center;
+        gap: 24px;
+        padding: 0 36px;
+        font-size: 42px;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        color: var(--k-ink);
+      }
+      #c-target { position: absolute; left: 1060px; top: 388px; width: 748px; height: 436px; border-radius: 44px; color: var(--k-ink); padding: 52px 56px; }
+      #c-odo { font-size: 208px; font-stretch: 78%; }
+      #c-lbl { margin-top: 12px; font-size: 40px; font-weight: 620; color: var(--k-ink-dim); }
+
+      #d-panel { position: absolute; left: 112px; top: 92px; width: 1696px; height: 800px; border-radius: 44px; color: var(--k-ink); visibility: hidden; }
+      .d-body { position: relative; width: 1693px; height: 797px; padding: 48px 56px; background: #ffffff; }
+      .d-top { display: flex; justify-content: space-between; align-items: baseline; }
+      .d-title { font-size: 72px; }
+      .d-tag { font-size: 28px; color: var(--k-ink-dim); }
+      .d-hours, .d-row { display: grid; grid-template-columns: 170px repeat(8, 1fr); }
+      .d-hours { margin-top: 26px; font-size: 24px; color: var(--k-ink-dim); }
+      .d-row { position: relative; height: 142px; border-top: 1.5px solid rgba(22, 21, 19, 0.12); align-items: center; }
+      .d-row > b { font-size: 30px; font-weight: 700; }
+      .d-slot {
+        height: 106px;
+        margin-right: 10px;
+        padding: 16px 20px;
+        border-radius: 18px;
+        background: var(--k-paper-2);
+        font-size: 30px;
+        font-weight: 680;
+        line-height: 1.25;
+      }
+      .d-slot span { display: inline-block; }
+      .d-slot small { display: block; font-size: 24px; font-weight: 500; color: var(--k-ink-dim); }
+      .d-slot--new { padding: 13px 17px; border: 3px solid var(--k-signal); background: color-mix(in srgb, var(--k-signal) 12%, var(--k-paper)); }
+
+      #d-loupe { --am-loupe: 430px; }
+
+      #e-mark { position: absolute; left: 0; right: 0; top: 408px; text-align: center; font-size: 232px; color: var(--k-ink); visibility: hidden; }
+      #hero-dot { opacity: 0; visibility: hidden; }
+
+      #sc-bars { grid-template-columns: 4.4fr 5fr 3.9fr 3.6fr 3.1fr; }
+      .am-scrub__bar { background: rgba(22, 21, 19, 0.16); }
+      .am-scrub__meta { color: var(--k-ink-dim); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="20" data-width="1920" data-height="1080">
+      <div class="k">
+        <div id="a" class="full">
+          <div class="am-stage am-stage--light" data-layout-ignore></div>
+          <div class="am-grain" data-layout-ignore></div>
+          <div id="a-line" class="h">
+            <span id="a-type"></span>
+            <span id="a-pill" data-layout-allow-overflow></span>
+          </div>
+        </div>
+
+        <div id="world" class="am-stage">
+          <div id="b" class="full">
+            <div id="b-back-1" class="b-back am-defocus" data-layout-ignore></div>
+            <div id="b-back-2" class="b-back am-defocus" data-layout-ignore></div>
+            <h1 id="b-copy" class="h">Reservar cuesta dos toques.</h1>
+            <p id="b-sub">Elige el día, confirma y la mesa queda apartada.</p>
+            <div id="b-persp" class="am-persp">
+              <div id="b-dev" class="am-device">
+                <div>
+                  <div id="b-title" class="h">Mesa para dos</div>
+                  <div id="b-desc">21:00, terraza</div>
+                </div>
+                <div id="b-seg" class="am-seg">
+                  <div id="b-thumb" class="am-seg__thumb" data-layout-ignore></div>
+                  <div class="am-seg__opt">Jueves</div>
+                  <div class="am-seg__opt">Viernes</div>
+                  <div class="am-seg__opt">Sábado</div>
+                </div>
+                <div id="b-act">
+                  <div id="b-ripple" class="am-ripple" data-layout-allow-overlap data-layout-ignore></div>
+                  <div id="b-btn" class="am-pill" data-layout-allow-overlap>
+                    <span id="b-go">Reservar mesa</span>
+                    <span id="b-ok">
+                      <svg width="34" height="34" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                        <path d="M8 21L16 29L32 11" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                      Lista
+                    </span>
+                  </div>
+                  <span id="b-note">Demo</span>
+                </div>
+              </div>
+            </div>
+            <div id="b-toast" class="am-toast" data-layout-allow-overlap>
+              <div class="toast-icon">
+                <svg width="34" height="34" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                  <path d="M8 21L16 29L32 11" stroke="#161513" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div>
+                <div class="toast-t">Nueva reserva</div>
+                <div class="toast-s">Viernes, 21:00, mesa 2</div>
+              </div>
+            </div>
+            <svg id="b-cursor" class="am-cursor" viewBox="0 0 48 58" fill="none" data-layout-allow-overlap data-layout-ignore>
+              <path d="M7 5L41 31L24 34L32 51L24 54L17 37L7 47V5Z" fill="#f2efea" stroke="#121110" stroke-width="3.5" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <div class="am-grain" data-layout-ignore></div>
+        </div>
+
+        <div id="c-stage" class="full" data-layout-ignore>
+          <div class="am-stage am-stage--light"></div>
+          <div class="am-grain"></div>
+        </div>
+        <div id="c" class="full">
+          <h2 id="c-head" class="h">Todo entra a una sola agenda.</h2>
+          <div class="c-src am-card am-card--light" style="top: 372px">Web</div>
+          <div class="c-src am-card am-card--light" style="top: 544px">WhatsApp</div>
+          <div class="c-src am-card am-card--light" style="top: 716px">Teléfono</div>
+          <svg id="c-wires" class="am-wires" data-layout-ignore></svg>
+          <div id="c-target" class="am-card am-card--light">
+            <div id="c-odo" class="h" data-layout-allow-overflow></div>
+            <div id="c-lbl">reservas al mes (cifra de ejemplo)</div>
+          </div>
+          <div id="d-panel" class="am-device am-device--light" data-layout-allow-overlap>
+            <div class="d-body">
+              <div class="d-top">
+                <div class="d-title h">Viernes</div>
+                <div class="d-tag">Datos de ejemplo</div>
+              </div>
+              <div class="d-hours mono">
+                <span></span><span>19:00</span><span>19:30</span><span>20:00</span><span>20:30</span><span>21:00</span><span>21:30</span><span>22:00</span><span>22:30</span>
+              </div>
+              <div class="d-row">
+                <b>Mesa 1</b>
+                <div class="d-slot" style="grid-column: 2 / span 3">Familia Ortiz<small>4 personas, silla de bebé</small></div>
+                <div class="d-slot" style="grid-column: 6 / span 3">Marta R.<small>3 personas</small></div>
+              </div>
+              <div class="d-row">
+                <b>Mesa 2</b>
+                <div class="d-slot" style="grid-column: 3 / span 2">Iván P.<small>2 personas</small></div>
+                <div class="d-slot d-slot--new" style="grid-column: 6 / span 3"><span id="d-new">Reserva web<small>2 personas, terraza</small></span></div>
+              </div>
+              <div class="d-row">
+                <b>Mesa 3</b>
+                <div class="d-slot" style="grid-column: 2 / span 2"><span id="d-wa">Lucía G.<small>Por WhatsApp</small></span></div>
+                <div class="d-slot" style="grid-column: 5 / span 3">Grupo Salas<small>5 personas, cumpleaños</small></div>
+              </div>
+              <div class="d-row">
+                <b>Mesa 4</b>
+                <div class="d-slot" style="grid-column: 4 / span 3">Pablo N.<small>4 personas, sin gluten</small></div>
+                <div class="d-slot" style="grid-column: 8 / span 2">Elena V.<small>2 personas</small></div>
+              </div>
+            </div>
+          </div>
+          <div id="d-loupe" class="am-loupe" data-layout-ignore></div>
+        </div>
+
+        <div id="e" class="full">
+          <div id="e-mark" class="h am-defocus">Motion Kit v4</div>
+          <div id="hero-dot" class="am-dot" data-layout-allow-overlap data-layout-ignore></div>
+        </div>
+
+        <div class="am-scrub" data-layout-ignore>
+          <div id="sc-bars" class="am-scrub__bars">
+            <div class="am-scrub__bar"><div class="am-scrub__fill"></div></div>
+            <div class="am-scrub__bar"><div class="am-scrub__fill"></div></div>
+            <div class="am-scrub__bar"><div class="am-scrub__fill"></div></div>
+            <div class="am-scrub__bar"><div class="am-scrub__fill"></div></div>
+            <div class="am-scrub__bar"><div class="am-scrub__fill"></div></div>
+          </div>
+          <div class="am-scrub__meta">
+            <span id="sc-label"></span>
+            <span id="sc-tc">00:00.0</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      AM.ready().then(() => {
+        const tl = gsap.timeline({ paused: true });
+        const scrubTone = (bar, text, at) => {
+          tl.set(".am-scrub__bar", { backgroundColor: bar }, at);
+          tl.set(".am-scrub__meta", { color: text }, at);
+        };
+
+        AM.pillSwap(tl, "#a-pill", ["agenda", "cobra", "responde"], 2.45, { every: 0.9 });
+        AM.typeCaret(tl, "#a-type", "Una web que", 0, {
+          lead: 0.35,
+          cps: 15,
+          hold: 0.3,
+          handoff: "#a-pill",
+          morph: { duration: 0.5, ease: AM.ease.expo },
+        });
+
+        AM.sharedMorph(tl, "#a-pill", "#world", 4.4, { duration: 0.8 });
+        tl.to("#a-type", { opacity: 0, filter: "blur(10px)", duration: 0.28, ease: "power2.in" }, 4.4);
+        tl.set("#a", { autoAlpha: 0 }, 5.2);
+        scrubTone("rgba(242, 239, 234, 0.2)", "#a8a39c", 4.85);
+        AM.cameraMove(
+          tl,
+          "#b-dev",
+          { rotateY: -26, rotateX: 9, scale: 0.92 },
+          { rotateY: -8, rotateX: 3, scale: 1 },
+          4.6,
+          { duration: 1.7, ease: AM.ease.travel, sheen: true },
+        );
+        tl.to("#b-dev", { rotateY: -3, rotateX: 1.5, duration: 4.4, ease: "sine.inOut" }, 6.3);
+        AM.parallaxLayer(tl, "#b-back-1", 0.35, 4.6, { x: -260, duration: 4.8 });
+        AM.parallaxLayer(tl, "#b-back-2", 0.8, 4.6, { x: -260, duration: 4.8 });
+
+        const day = AM.cursorArc(tl, "#b-cursor", [1500, 1010], "#b-seg .am-seg__opt:nth-of-type(3)", 5.9, {
+          duration: 0.6,
+          target: false,
+          aim: [0.62, 0.62],
+          exit: false,
+        });
+        AM.segSwitch(tl, "#b-thumb", null, day + 0.04, { activeOpt: 1, prevOpt: 0, dimColor: "#a8a39c", activeColor: "#161513" });
+        const press = AM.cursorArc(tl, "#b-cursor", null, "#b-btn", 7.0, {
+          duration: 0.55,
+          aim: [0.4, 0.62],
+          ripple: "#b-ripple",
+          arcLift: -40,
+        });
+        AM.morphPill(tl, "#b-btn", { bg: "#7fae90", width: "auto", labelOut: "#b-go", labelIn: "#b-ok" }, press + 0.05, { duration: 0.42 });
+        AM.toast(tl, "#b-toast", press + 0.35, { hold: false });
+
+        const seam = AM.cameraWhip(tl, "#b", "#c", 9.4, { dist: 520, blur: 40, duration: 0.6 }) - 0.08;
+        AM.polarityFlip(tl, "#world", "#c-stage", seam);
+        scrubTone("rgba(22, 21, 19, 0.16)", "#5e5a55", seam);
+        const joined = AM.trimConnect(tl, "#c-wires", ".c-src", "#c-target", 10.1, { duration: 0.8 });
+        AM.odometer(tl, "#c-odo", 1284, joined - 0.25, { from: 1037, duration: 1.9 });
+
+        AM.sharedMorph(tl, "#c-target", "#d-panel", 13.3, { duration: 0.75 });
+        tl.to(["#c-head", ".c-src", "#c-wires"], { opacity: 0, duration: 0.25, ease: "power2.in" }, 13.3);
+        const seen = AM.focusLoupe(tl, "#d-loupe", ".d-body", ["#d-wa", "#d-new"], 14.5, { zoom: 1.6, duration: 0.8, hold: 0.7 });
+
+        tl.set("#e-mark", { visibility: "inherit" }, seen + 0.15);
+        tl.fromTo("#e-mark", { opacity: 0 }, { opacity: 1, duration: 0.35, ease: "power2.out" }, seen + 0.15);
+        AM.rackFocus(tl, "#e-mark", "#c", seen - 0.15, { blur: 16, duration: 0.75 });
+        tl.to("#c", { opacity: 0.16, duration: 0.6, ease: AM.ease.travel }, seen - 0.15);
+        tl.to("#c", { scale: 0.95, duration: 20 - seen + 0.2, ease: "sine.out" }, seen - 0.2);
+        const mark = document.createRange();
+        mark.selectNodeContents(document.querySelector("#e-mark"));
+        const edge = mark.getBoundingClientRect();
+        const dot = [edge.right + 26, edge.bottom - 84];
+        AM.arcTravel(tl, "#hero-dot", [1040, 350], [1180, 120], [1500, 300], seen + 0.15, { duration: 0.55, fromD: 20, toD: 34 });
+        AM.arcTravel(tl, "#hero-dot", [1500, 300], [1790, 360], dot, seen + 0.7, { duration: 0.6, fromD: 34, toD: 40 });
+
+        tl.fromTo("#e", { scale: 1 }, { scale: 1.05, duration: 20 - seen, ease: "none" }, seen);
+
+        AM.scrubber(tl, ".am-scrub__fill", [4.4, 5, 3.9, 3.6, 3.1], {
+          labelEl: "#sc-label",
+          labels: [
+            "typeCaret, sharedMorph, pillSwap",
+            "lightSweep, parallaxLayer, cursorArc, segSwitch, morphPill, toast",
+            "cameraWhip, trimConnect, odometer",
+            "sharedMorph, focusLoupe",
+            "rackFocus, arcTravel",
+          ],
+        });
+        K.clock(tl, "#sc-tc", 20);
+
+        window.__timelines["main"] = tl;
+      });
+    </script>
+  </body>
+</html>

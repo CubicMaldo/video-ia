@@ -1,0 +1,10 @@
+{
+  "fps": 30,
+  "cuadros": 0,
+  "tamano": [1080, 1920],
+  "video": "../exports/EPISODIO-limpio.mp4",
+  "voz": "voice.wav",
+  "palabras": "voice.words.json",
+  "sonidos": {"SFX propios": "sfx-mundo.json", "SFX externos": "sfx-externos.json"},
+  "frases": [[0, 0.6]]
+}

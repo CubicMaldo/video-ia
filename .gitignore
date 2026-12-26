@@ -47,3 +47,8 @@ __pycache__/
 *.pyc
 node_modules/
 .claude/
+
+# Bloqueos de FilmCraft, temporales de HyperFrames e imágenes de revisión
+*.fcproj.lock
+**/.hyperframes/
+**/qa/*.jpg

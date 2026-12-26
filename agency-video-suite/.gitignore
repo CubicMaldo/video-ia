@@ -71,3 +71,8 @@ references/01_ui-motion-60fps/tempolab/*.png
 episodes/*/audio/*.wav
 episodes/*/audio/sfx/*.wav
 .agents/skills/ig-growth-mckeaveney/
+
+# Miniaturas de terceros y app sin publicar: solo local
+references/01_ui-motion-60fps/tempolab/thumbs/
+references/01_ui-motion-60fps/tempolab/shorts-thumbs/
+episodes/candela-promo*/

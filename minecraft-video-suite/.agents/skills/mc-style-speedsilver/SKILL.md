@@ -23,11 +23,11 @@ Revisa `references/` **antes** de definir paleta cromática, fuentes definitivas
    - HUDs de estado, contadores, mapas/zonas, barras de progreso, líneas de tiempo y tipografía cinética breve (máx. ~5 palabras por golpe visual).
    - Espaciado uniforme ($X = X$) y jerarquía clara entre dato principal y etiqueta secundaria.
 4. **3D estilo tráiler de Minecraft (simple y expresivo por movimiento):**
-   - Personajes con **rigs planos sin expresiones faciales** (`Simple Rig`, sin extremidades hiper-articuladas ni caras con cejas/dientes): la emoción se comunica con **poses y movimiento corporal tipo caricatura**.
+   - Personajes con **rigs planos** (`Simple Rig`, sin extremidades hiper-articuladas ni caras en malla): la emoción se comunica con **poses y movimiento corporal tipo caricatura**, reforzada con expresiones 2D planas en textura con `face()`.
    - Entornos limpios (referencia: texturas **Bare Bones**), cielo **Dynamic Sky** azul tipo tráiler con horizonte claro, sombras suaves/aplanadas, `Color Balance` limpio y `Glare` en modo `Bloom` controlado (ver [mc-blender-cinematic](../mc-blender-cinematic/SKILL.md)).
    - *Nota:* el estilo exacto de iluminación varía por escena; esta guía orienta el lenguaje base, no fija un preset rígido.
-5. **Cadencia variable por emoción (estilo *Into the Spider-Verse*):**
-   - El personaje se mueve por poses sostenidas, un poco entrecortado pero con arcos fluidos; su número de poses por segundo cambia con lo que siente. La cámara sigue continua.
+5. **Cadencia variable por emoción y cuerpo rígido (*Into the Spider-Verse*, *The Lego Movie*, *The Lego Batman Movie*):**
+   - El personaje se mueve por poses sostenidas y rígidas (sin *squash & stretch* orgánico), con arcos fluidos; su número de poses por segundo cambia con lo que siente. La cámara sigue continua y la velocidad rápida usa *brick blur* / *replacement*.
    - Leer [cadencia-variable.md](../../../references/cadencia-variable.md) antes de animar personajes, mobs o sprites protagonistas.
 6. **Sound design como columna vertebral:**
    - Cada aparición de UI, transición o cambio de escena lleva cue de SFX (`whoosh`, `riser`, `impact`, click).

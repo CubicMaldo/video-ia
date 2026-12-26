@@ -5,14 +5,14 @@ description: Paso C del método SCRIPT. Genera 10 hooks (<12 palabras, 6 estilos
 
 # C — Craft hooks
 
-Los primeros 2–3 s deciden la retención. **El hook le gana al estilo.** Nunca aceptes el primer hook.
+Los primeros **0–1 s** (y como máximo 2–3 s en video largo) deciden la retención. **El hook le gana al estilo.** Nunca aceptes el primer hook.
 
 ## Procedimiento
 
 1. Lee `episodes/<ep>/brief.md` y el skill de estilo del proyecto.
-2. Escribe **10 hooks**: <12 palabras, fáciles de decir en voz alta, cada uno con estilo distinto, sin clickbait que el video no pueda cumplir.
+2. Escribe **10 hooks**: <12 palabras, fáciles de decir en voz alta, cada uno con estilo distinto, sin clickbait que el video no pueda cumplir. Descarta los clichés genéricos de IA y aplica la **prueba de ampliación**: que alguien fuera del núcleo *hardcore* también entienda por qué quedarse (nostalgia, misterio, contraste o problema humano).
 3. Marca el **top 3** con una línea de por qué frena el scroll (en B2B/venta: por qué genera confianza inmediata).
-4. Elige uno y escríbelo en `brief.md` (campo Hook). Debe funcionar también como texto grande en pantalla (mucha gente ve sin sonido).
+4. Elige uno y escríbelo en `brief.md` (campo Hook). Debe pasar el **test sin sonido en el frame 0–1 s**: antes de la primera palabra ya debe verse algo raro o el conflicto (si el inicio es lento, abre con el momento más llamativo y explícalo después). Si el formato usa texto en pantalla, debe leerse de golpe.
 
 ## Estilos
 

@@ -1,0 +1,181 @@
+{
+ "version": 1,
+ "duration": 13.73,
+ "source": {
+  "asr": "parakeet-ultra",
+  "device": "NVIDIA GeForce RTX 2050",
+  "language": "es",
+  "mode": "libre",
+  "times": "parakeet-ultra"
+ },
+ "words": [
+  {
+   "id": "w_0001",
+   "text": "Una",
+   "start": 0.24,
+   "end": 0.56,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0002",
+   "text": "hora",
+   "start": 0.56,
+   "end": 0.8,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0003",
+   "text": "antes",
+   "start": 0.8,
+   "end": 1.04,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0004",
+   "text": "soplé",
+   "start": 1.04,
+   "end": 1.6,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0005",
+   "text": "un",
+   "start": 1.6,
+   "end": 1.68,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0006",
+   "text": "cuerno",
+   "start": 1.68,
+   "end": 2.0,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0007",
+   "text": "en",
+   "start": 2.0,
+   "end": 2.08,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0008",
+   "text": "la",
+   "start": 2.08,
+   "end": 2.16,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0009",
+   "text": "ciudad",
+   "start": 2.16,
+   "end": 2.48,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0010",
+   "text": "antigua.",
+   "start": 2.48,
+   "end": 4.08,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0011",
+   "text": "Salió",
+   "start": 5.36,
+   "end": 6.0,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0012",
+   "text": "un",
+   "start": 6.0,
+   "end": 6.24,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0013",
+   "text": "señor",
+   "start": 6.24,
+   "end": 6.72,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0014",
+   "text": "altísimo.",
+   "start": 6.72,
+   "end": 8.48,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0015",
+   "text": "Toqué",
+   "start": 8.48,
+   "end": 9.04,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0016",
+   "text": "ocho",
+   "start": 9.04,
+   "end": 9.36,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0017",
+   "text": "notas",
+   "start": 9.36,
+   "end": 9.92,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0018",
+   "text": "y",
+   "start": 9.92,
+   "end": 10.08,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0019",
+   "text": "se",
+   "start": 10.08,
+   "end": 10.24,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0020",
+   "text": "abrió",
+   "start": 10.24,
+   "end": 10.64,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0021",
+   "text": "un",
+   "start": 10.64,
+   "end": 10.88,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0022",
+   "text": "portal.",
+   "start": 10.88,
+   "end": 11.84,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0023",
+   "text": "Entré,",
+   "start": 12.72,
+   "end": 13.36,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0024",
+   "text": "claro.",
+   "start": 13.36,
+   "end": 13.68,
+   "paragraph": "p_001"
+  }
+ ]
+}

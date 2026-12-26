@@ -1,0 +1,2 @@
+file,source_id,duration_s,width,height,fps,has_audio,cuts_gt_018,cuts_per_min,lufs_i,true_peak_db,lra_lu,silences_ge_1s,full_sheet,intro_sheet
+01_sidechime-prompt-odometer_24fps.mp4,DhKX1tpx2rP,18.09,1620,1080,24.0,True,5,16.6,-14.0,-2.2,2.8,0,01_sidechime-prompt-odometer_24fps_full-sheet.jpg,01_sidechime-prompt-odometer_24fps_intro-1fps.jpg

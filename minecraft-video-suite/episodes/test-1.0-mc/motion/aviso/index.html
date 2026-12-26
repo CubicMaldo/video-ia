@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" data-aspect="9:16" data-composition-variables='[{"id": "icon_src", "type": "string", "label": "Icon", "default": "assets/sprites/mc/textures/item/diamond.png"}, {"id": "intro_title", "type": "string", "label": "Intro title", "default": "OBJECTIVE:"}, {"id": "complete_title", "type": "string", "label": "Complete title", "default": "OBJECTIVE COMPLETE:"}, {"id": "subtitle", "type": "string", "label": "Subtitle", "default": "FIND DIAMONDS"}, {"id": "mode", "type": "enum", "label": "State mode", "default": "transition", "options": [{"value": "transition", "label": "Not complete to complete"}, {"value": "incomplete", "label": "Not complete only"}, {"value": "complete", "label": "Complete only"}]}, {"id": "position", "type": "enum", "label": "Position", "default": "top_center", "options": [{"value": "top_center", "label": "Top center"}, {"value": "top_left", "label": "Top left"}, {"value": "bottom_center", "label": "Bottom center"}]}, {"id": "intro_title_color", "type": "color", "label": "Intro title color", "default": "#FF2626"}, {"id": "complete_title_color", "type": "color", "label": "Complete title color", "default": "#44FE05"}, {"id": "subtitle_color", "type": "color", "label": "Subtitle color", "default": "#FFFFFF"}, {"id": "banner_color", "type": "color", "label": "Banner color", "default": "#011C00"}, {"id": "intro_banner_color", "type": "color", "label": "Intro banner color", "default": "#1C0000"}, {"id": "glow_color", "type": "color", "label": "Glow color", "default": "#3CE205"}, {"id": "intro_glow_color", "type": "color", "label": "Intro glow color", "default": "#E22521"}, {"id": "toggle_icon", "type": "boolean", "label": "Icon", "default": true}, {"id": "toggle_glow", "type": "boolean", "label": "Glow", "default": true}, {"id": "toggle_border", "type": "boolean", "label": "Border", "default": true}, {"id": "toggle_sound", "type": "boolean", "label": "Sound", "default": true}, {"id": "toggle_outro", "type": "boolean", "label": "Outro", "default": true}, {"id": "short_form", "type": "boolean", "label": "9:16", "default": true}]'>
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="assets/base/tokens.css" />
+    <link rel="stylesheet" href="template.css" />
+    <script src="assets/base/vendor/gsap.min.js"></script>
+    <script src="assets/base/primitives.js"></script>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="3" data-fps="60" data-width="1080" data-height="1920" data-aspect="9:16">
+      <div id="mo-clip" class="clip" data-start="0" data-duration="3" data-track-index="1" data-track-kind="graphics">
+        <div id="mo-rig" class="mo-rig">
+          <div id="mo-wipe" class="mo-wipe">
+            <div id="mo-banner" class="mo-banner" data-layout-allow-overflow>
+              <div id="mo-icon" class="mo-icon" data-layout-ignore></div>
+              <div id="mo-intro" class="mo-line mo-title"></div>
+              <div id="mo-complete" class="mo-line mo-title"></div>
+              <div id="mo-subtitle" class="mo-line"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>
+      (function () {
+        const root = document.getElementById("root");
+        const H = window.HFBase;
+        const vars = H.initTemplate(root, {}).vars;
+        if (!H.toBool(vars.toggle_sound, true)) return;
+        const base = "assets/sfx/mc/sounds/events/";
+        const done = [["entity_experience_orb_pickup/orb.wav", 0.768, 0.3], ["entity_player_levelup/levelup.wav", 1.75, 0.25]];
+        const cues = [[0.08, "ui_toast_in/in.wav", 1.39, 0.4, 0.15]];
+        const mode = String(vars.mode || "transition");
+        if (mode !== "incomplete") {
+          done.forEach(function (d) { cues.push([mode === "complete" ? 0.08 : 1.05, d[0], d[1], d[2]]); });
+        }
+        if (H.toBool(vars.toggle_outro, true)) cues.push([2.52, "ui_toast_out/out.wav", 0.48, 0.4]);
+        cues.forEach(function (cue, i) {
+          const audio = document.createElement("audio");
+          audio.id = "mo-sfx-" + (i + 1);
+          audio.className = "clip";
+          audio.setAttribute("data-start", String(cue[0]));
+          audio.setAttribute("data-duration", String(cue[2]));
+          audio.setAttribute("data-volume", String(cue[3]));
+          audio.setAttribute("data-media-start", String(cue[4] || 0));
+          audio.setAttribute("data-track-index", String(2 + i));
+          audio.setAttribute("src", base + cue[1]);
+          root.appendChild(audio);
+        });
+      })();
+    </script>
+    <script src="template.js"></script>
+  </body>
+</html>

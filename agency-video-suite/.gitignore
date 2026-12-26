@@ -11,6 +11,7 @@ episodes/*/edit/**/*.mp4
 episodes/*/motion/.hyperframes/
 episodes/*/motion/.impeccable/
 episodes/*/motion/assets/sfx/
+episodes/*/motion/assets/media/
 episodes/*/qa/contact-sheet.jpg
 episodes/*/qa/*.png
 episodes/*/qa/report.json
@@ -54,11 +55,19 @@ assets/brand/*
 .DS_Store
 Thumbs.db
 
-# Miniaturas de terceros: solo referencia local
+# Miniaturas, frames y videos crudos de terceros: solo referencia local
 references/thumbnails/*
 !references/thumbnails/refs.csv
+references/_raw/
+references/**/raw/
+references/**/sheets/*.jpg
+references/**/sheets/*.png
+references/01_ui-motion-60fps/tempolab/*.jpg
+references/01_ui-motion-60fps/tempolab/*.png
 
 .agents/skills/video-variants/
 .agents/skills/video-edit-blueprint/
+.agents/skills/video-ref-review/
 episodes/*/audio/*.wav
 episodes/*/audio/sfx/*.wav
+.agents/skills/ig-growth-mckeaveney/

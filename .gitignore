@@ -14,6 +14,12 @@ Thumbs.db
 *.bak
 _backups/
 **/_backups/
+Auto-Save/
+**/Auto-Save/
+.cache/
+**/.cache/
+qa/pace.json
+qa/tira.jpg
 
 # Binarios pesados de media / caches que no deben subirse
 *.mp4
@@ -29,6 +35,8 @@ _backups/
 *.blend
 *.blend1
 *.blend2
+*.fcproj
+*.ecproj
 *.zip
 *.tar.gz
 *.7z

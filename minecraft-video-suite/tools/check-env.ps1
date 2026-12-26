@@ -3,6 +3,8 @@ param()
 
 $ErrorActionPreference = 'Stop'
 $SuiteRoot = Split-Path -Parent $PSScriptRoot
+$SharedRoot = Join-Path (Split-Path -Parent $SuiteRoot) '_shared'
+. (Join-Path $SharedRoot 'tools\paths.ps1')
 
 $Results = New-Object System.Collections.Generic.List[object]
 
@@ -38,33 +40,18 @@ foreach ($cmd in @('ffmpeg', 'ffprobe', 'uv', 'uvx', 'node', 'git')) {
 
 # 2. ArtCraft native MCP CLIs
 $artcraftBins = @(
-    @{ Name = 'EffectCraft CLI'; Path = 'C:\Program Files\ArtCraft\EffectCraft\effectcraft-cli.exe' },
-    @{ Name = 'FigCraft CLI';    Path = 'C:\Program Files\ArtCraft\FigCraft\figcraft-cli.exe' },
-    @{ Name = 'FilmCraft CLI';   Path = 'C:\Program Files\ArtCraft\FilmCraft\filmcraft-cli.exe' }
+    @{ Name = 'EffectCraft CLI'; Path = (Resolve-ArtCraftExe -App EffectCraft -Cli) },
+    @{ Name = 'FigCraft CLI';    Path = (Resolve-ArtCraftExe -App FigCraft -Cli) },
+    @{ Name = 'FilmCraft CLI';   Path = (Resolve-ArtCraftExe -App FilmCraft -Cli) }
 )
 foreach ($bin in $artcraftBins) {
     $ok = Test-Path -LiteralPath $bin.Path
     Add-Check -Category 'ArtCraft' -Name $bin.Name -Ok $ok -Detail $bin.Path
 }
 
-# 3. Blender & MCP addon
-$blenderRoots = @(
-    "$env:LOCALAPPDATA\Programs\Blender Foundation",
-    'C:\Program Files\Blender Foundation'
-)
-$blenderExe = $null
-foreach ($root in $blenderRoots) {
-    if (Test-Path -LiteralPath $root) {
-        $match = Get-ChildItem -LiteralPath $root -Recurse -Filter 'blender.exe' -ErrorAction SilentlyContinue |
-            Sort-Object FullName -Descending | Select-Object -First 1
-        if ($match) { $blenderExe = $match.FullName; break }
-    }
-}
-if (-not $blenderExe) {
-    $bCmd = Get-Command blender -ErrorAction SilentlyContinue
-    if ($bCmd) { $blenderExe = $bCmd.Source }
-}
-Add-Check -Category '3D' -Name 'Blender' -Ok ($null -ne $blenderExe) -Detail $(if ($blenderExe) { $blenderExe } else { 'No encontrado' })
+# 3. Blender 4.5 & MCP addon
+$blenderExe = Resolve-BlenderExe
+Add-Check -Category '3D' -Name 'Blender 4.5' -Ok ($null -ne $blenderExe) -Detail $(if ($blenderExe) { $blenderExe } else { 'No encontrado' })
 
 $blenderConfig = Join-Path $env:APPDATA 'Blender Foundation\Blender'
 $mcpAddon = $null
@@ -94,6 +81,7 @@ Add-Check -Category 'Minecraft' -Name 'Mineways' -Ok ($null -ne $mineways) -Deta
 # 4. Suite content & configs
 $mcpFile = Join-Path $SuiteRoot '.mcp.json'
 Add-Check -Category 'Suite' -Name '.mcp.json (Claude Code)' -Ok (Test-Path -LiteralPath $mcpFile) -Detail $mcpFile
+Add-Check -Category 'Suite' -Name 'suite.json' -Ok (Test-Path -LiteralPath (Join-Path $SuiteRoot 'suite.json')) -Detail (Join-Path $SuiteRoot 'suite.json')
 
 $agPluginManifest = Join-Path $SuiteRoot '.agents\plugins\minecraft-video-mcp\plugin.json'
 $agPluginMcp = Join-Path $SuiteRoot '.agents\plugins\minecraft-video-mcp\mcp_config.json'
@@ -101,9 +89,9 @@ $agPluginOk = (Test-Path -LiteralPath $agPluginManifest) -and (Test-Path -Litera
 Add-Check -Category 'Suite' -Name 'Plugin Antigravity (local)' -Ok $agPluginOk -Detail (Join-Path $SuiteRoot '.agents\plugins\minecraft-video-mcp')
 
 $refsDir = Join-Path $SuiteRoot 'references'
-$refCount = @(Get-ChildItem -LiteralPath $refsDir -File -ErrorAction SilentlyContinue |
+$refCount = @(Get-ChildItem -LiteralPath $refsDir -Recurse -File -ErrorAction SilentlyContinue |
     Where-Object { $_.Extension -in @('.png', '.jpg', '.jpeg', '.webp', '.mp4') }).Count
-Add-Check -Category 'Suite' -Name 'Referencias SpeedSilver' -Ok ($refCount -ge 2) -Detail "$refCount archivo(s) visual(es) en references/ (min. recomendado: 2)" -Required $false
+Add-Check -Category 'Suite' -Name 'Referencias visuales' -Ok ($refCount -ge 2) -Detail "$refCount archivo(s) visual(es) en references/" -Required $false
 
 foreach ($sub in @('worlds', 'rigs', 'hud-templates', 'sfx', 'music', 'fonts')) {
     $p = Join-Path $SuiteRoot "assets\$sub"
@@ -116,7 +104,7 @@ foreach ($sub in @('worlds', 'rigs', 'hud-templates', 'sfx', 'music', 'fonts')) 
     Add-Check -Category 'Assets' -Name "assets/$sub" -Ok ($count -gt 0) -Detail "$count archivo(s)" -Required $false
 }
 
-$saPy = 'C:\Users\Maldonado\Documents\Projects\video-ia\studio-motor-video\workers\audio\.venv\Scripts\python.exe'
+$saPy = Join-Path $PSScriptRoot '..\..\..\_archivo\studio-motor-video\workers\audio\.venv\Scripts\python.exe'
 Add-Check -Category 'Audio' -Name 'studio-audio (.venv)' -Ok (Test-Path -LiteralPath $saPy) -Detail $saPy -Required $false
 
 # 5. Bridges en vivo

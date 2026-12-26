@@ -1,0 +1,13 @@
+{
+  "name": "minecraft-video-suite",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "targetLufs": -14.0,
+  "maxTruePeak": -1.5,
+  "freezeMinSec": 0.8,
+  "runTempo": false,
+  "tempoTail": 1.2,
+  "tempoMinMedianPct": 6.0,
+  "tempoMaxQuietPct": 25.0
+}

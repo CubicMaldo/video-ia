@@ -15,7 +15,7 @@ param(
 
     [double]$LufsTolerance = 1.0,
 
-    [double]$MaxTruePeak = -1.0,
+    [double]$MaxTruePeak = -1.5,
 
     [int]$ExpectWidth = 0,
 
@@ -27,12 +27,23 @@ param(
 
     [double]$MaxSec = 0,
 
-    [double]$FreezeMinSec = 2.5,
+    [double]$FreezeMinSec = 0.8,
+
+    [switch]$RunTempo,
+
+    [switch]$NoTempo,
+
+    [double]$TempoTail = 1.2,
+
+    [double]$TempoMinMedianPct = 6.0,
+
+    [double]$TempoMaxQuietPct = 25.0,
 
     [switch]$Strict
 )
 
 $ErrorActionPreference = 'Stop'
+. (Join-Path $PSScriptRoot 'paths.ps1')
 
 if (-not (Test-Path -LiteralPath $VideoPath -PathType Leaf)) {
     throw "No se encontro el video: $VideoPath"
@@ -40,6 +51,16 @@ if (-not (Test-Path -LiteralPath $VideoPath -PathType Leaf)) {
 
 $video = (Resolve-Path -LiteralPath $VideoPath).Path
 $videoItem = Get-Item -LiteralPath $video
+$suiteCfg = Get-SuiteConfig -StartPath $video
+if ($suiteCfg) {
+    if (-not $PSBoundParameters.ContainsKey('TargetLufs') -and $null -ne $suiteCfg.targetLufs) { $TargetLufs = [double]$suiteCfg.targetLufs }
+    if (-not $PSBoundParameters.ContainsKey('MaxTruePeak') -and $null -ne $suiteCfg.maxTruePeak) { $MaxTruePeak = [double]$suiteCfg.maxTruePeak }
+    if (-not $PSBoundParameters.ContainsKey('FreezeMinSec') -and $null -ne $suiteCfg.freezeMinSec) { $FreezeMinSec = [double]$suiteCfg.freezeMinSec }
+    if (-not $PSBoundParameters.ContainsKey('RunTempo') -and -not $NoTempo -and $suiteCfg.runTempo) { $RunTempo = $true }
+    if (-not $PSBoundParameters.ContainsKey('TempoTail') -and $null -ne $suiteCfg.tempoTail) { $TempoTail = [double]$suiteCfg.tempoTail }
+    if (-not $PSBoundParameters.ContainsKey('TempoMinMedianPct') -and $null -ne $suiteCfg.tempoMinMedianPct) { $TempoMinMedianPct = [double]$suiteCfg.tempoMinMedianPct }
+    if (-not $PSBoundParameters.ContainsKey('TempoMaxQuietPct') -and $null -ne $suiteCfg.tempoMaxQuietPct) { $TempoMaxQuietPct = [double]$suiteCfg.tempoMaxQuietPct }
+}
 
 if ([string]::IsNullOrWhiteSpace($OutDir)) {
     if ($videoItem.Directory.Name -eq 'exports') {
@@ -176,6 +197,44 @@ foreach ($f in $freezes) {
     $warnings.Add("Imagen congelada $($f.start)-$($f.end) s (>= ${FreezeMinSec} s sin cambio visible).")
 }
 
+$tempoSummary = $null
+if ($RunTempo -and -not $NoTempo) {
+    $tempoScript = Join-Path $PSScriptRoot 'tempo.py'
+    $effectiveTail = if ($duration -gt ($TempoTail + 0.6)) { $TempoTail } else { 0.0 }
+    if ((Test-Path -LiteralPath $tempoScript) -and $duration -ge 1.0 -and (Get-Command python -ErrorAction SilentlyContinue)) {
+        $pacePath = Join-Path $OutDir 'pace.json'
+        $prevTempoEap = $ErrorActionPreference
+        $ErrorActionPreference = 'Continue'
+        & python $tempoScript $video --tail $effectiveTail.ToString($inv) --out $pacePath 2>&1 | Out-Null
+        $tempoCode = $LASTEXITCODE
+        $ErrorActionPreference = $prevTempoEap
+        if ($tempoCode -eq 0 -and (Test-Path -LiteralPath $pacePath)) {
+            $paceData = Get-Content -LiteralPath $pacePath -Raw -Encoding UTF8 | ConvertFrom-Json
+            $item = if ($paceData -is [System.Array]) { $paceData[0] } else { $paceData }
+            if ($item) {
+                $medPct = [math]::Round([double]$item.median_area * 100, 2)
+                $quietPct = [math]::Round([double]$item.localized_fraction * 100, 2)
+                $broadPct = [math]::Round([double]$item.broad_fraction * 100, 2)
+                $tempoSummary = [ordered]@{
+                    paceJson          = $pacePath
+                    medianAreaPct     = $medPct
+                    quietBodyPct      = $quietPct
+                    broadMotionPct    = $broadPct
+                    quietRunsCount    = @($item.quiet_runs).Count
+                }
+                if ($medPct -lt $TempoMinMedianPct) {
+                    $warnings.Add("Actividad visual baja (tempo.py): mediana ${medPct}% < ${TempoMinMedianPct}%.")
+                }
+                if ($quietPct -gt $TempoMaxQuietPct) {
+                    $warnings.Add("Tramos dormidos (tempo.py): ${quietPct}% del cuerpo con <1% cambio (meta <= ${TempoMaxQuietPct}%).")
+                }
+            }
+        } else {
+            $warnings.Add('No se pudo ejecutar tempo.py sobre el video.')
+        }
+    }
+}
+
 $verdict = if ($failures.Count -gt 0) { 'FAIL' } elseif ($warnings.Count -gt 0) { 'REVIEW' } else { 'PASS' }
 
 $report = [ordered]@{
@@ -198,6 +257,7 @@ $report = [ordered]@{
     blackSegments   = $blacks.Count
     blacks          = $blacks.ToArray()
     freezes         = $freezes.ToArray()
+    tempo           = $tempoSummary
     failures        = $failures.ToArray()
     warnings        = $warnings.ToArray()
 }

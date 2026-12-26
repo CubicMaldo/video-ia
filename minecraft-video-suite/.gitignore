@@ -69,6 +69,9 @@ references/diorama-cri2green/
 # Frames de videos de terceros: solo referencia local
 references/speedsilver-sword4000/
 references/dimaxxing/
+references/voxlo/
+references/skitlessq/
+references/minecraft-official-trailers/
 
 # Miniaturas de terceros: solo referencia local
 references/thumbnails/*
@@ -77,6 +80,7 @@ references/ccleaf/minecraft/
 
 .agents/skills/video-variants/
 .agents/skills/video-edit-blueprint/
+.agents/skills/video-ref-review/
 assets/texturepacks/*
 !assets/texturepacks/.gitkeep
 !assets/texturepacks/README.md
@@ -84,3 +88,11 @@ episodes/*/audio/*.wav
 episodes/*/audio/sfx/*.wav
 
 **/_orig.ecproj
+
+# Mundo exportado y referencias de terceros: solo local
+episodes/*/blender/*_world_optimized.blend
+episodes/*/references/
+
+# Lo que guarda mc_shots.py para no repetir trabajo; se puede borrar
+.cache/
+.agents/skills/ig-growth-mckeaveney/

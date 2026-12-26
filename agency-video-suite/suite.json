@@ -1,0 +1,13 @@
+{
+  "name": "agency-video-suite",
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "targetLufs": -14.0,
+  "maxTruePeak": -1.5,
+  "freezeMinSec": 0.8,
+  "runTempo": true,
+  "tempoTail": 1.2,
+  "tempoMinMedianPct": 6.0,
+  "tempoMaxQuietPct": 25.0
+}

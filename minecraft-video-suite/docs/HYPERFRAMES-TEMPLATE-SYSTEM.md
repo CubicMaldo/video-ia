@@ -1,7 +1,7 @@
 # Arquitectura Planificada — Sistema de Plantillas en HyperFrames
 
-> **Estado: PLANIFICADO (NO implementado todavía).**
-> Hoy el catálogo operativo sigue siendo el de EffectCraft (`.ectemplate`) en [assets/hud-templates/](../assets/hud-templates/README.md). Este documento fija la arquitectura objetivo para cuando se arranque el setup inicial, de modo que cualquier agente futuro sepa exactamente qué construir, cómo leer las referencias locales y qué roles cumple cada herramienta.
+> **Estado: BACKLOG / ARCHIVADO TEMPORALMENTE (NO implementado, no bloquea episodios).**
+> Hoy el catálogo operativo sigue siendo EffectCraft (`.ectemplate`) en [assets/hud-templates/](../assets/hud-templates/README.md) y los rótulos de `montaje.py`. Retomar solo cuando haya demanda real de ≥ 3 plantillas repetidas en producción.
 
 ---
 
@@ -37,11 +37,23 @@ Verificado en disco el `2026-12-20`:
    - Usar nuestros tokens, tipografías (`assets/fonts/` o fuentes verificadas) y sprites reales (`RGBA` con `image-rendering: pixelated;`, nunca blur).
    - **No copiar colores de relleno violeta/neón** que vengan por defecto en algunas referencias (ej. `Accent Color: #e300ff` en `790`).
    - Reemplazar efectos pesados de After Effects por equivalentes limpios en CSS/GSAP: gradientes radiales, sombras multicapa, *light sweep* con `clip-path`, y partículas deterministas en `<canvas>` seeded (sin `Math.random()` no determinista ni `Date.now()`).
-   - Respetar las reglas de **personajes estilo tráiler** (`Simple Rig`, sin expresiones faciales; nunca `FancyFeet` ni `player_3d.png`).
-5. **Gate obligatorio de texturas/assets faltantes (NO inventar ni descargar solo):**
-   - Antes de construir la plantilla, revisa si la textura, sprite o fondo de Minecraft que viste en `preview.mp4` ya existe localmente (`assets/hud-templates/_sprites/`, `assets/texturepacks/BareBones/` o `MCprep_resources`).
-   - Si **falta** una textura específica: **detente y pídesela al usuario**, indicando claramente **qué textura/asset falta** y **qué video/carpeta de referencia** la necesita (p. ej. `14-maps-routes/<id>-<slug>/`).
-   - **Prohibido** inventar/dibujar una textura falsa de reemplazo o descargarla de internet por cuenta propia; el usuario la conseguirá/aportará (la automatización de búsqueda y descarga es una tarea aparte, aún no definida).
+   - Respetar las reglas de **personajes estilo tráiler** (`Simple Rig`, cara solo 2D en textura; nunca `FancyFeet` ni `player_3d.png`).
+5. **Gate obligatorio de assets vanilla y texturas faltantes (extraer primero con `tools/mc-assets.ps1`, NUNCA inventar ni dibujar a mano):**
+   - **Detectar assets de Minecraft embebidos en el video:** si `preview.mp4` usa un elemento real de la UI/juego de Minecraft (barra XP, hotbar, corazones, armadura, toasts, slots, ítems, partículas o sonidos vanilla), **no lo imites con CSS/SVG**. Búscalo y extráelo primero desde la instalación local de Prism Launcher con `tools/mc-assets.ps1`:
+     ```powershell
+     .\tools\mc-assets.ps1 -Find 'gui/sprites/hud/experience_bar' -Kind texture
+     .\tools\mc-assets.ps1 -Get 'gui/sprites/hud/experience_bar_(background|progress)$' -Kind texture -Out assets/hud-templates/_sprites/mc -Scale 8
+     ```
+   - Revisa también `assets/hud-templates/_sprites/`, `assets/texturepacks/BareBones/` y `MCprep_resources`.
+   - Si después de buscar en local **sigue faltando** una textura específica (p. ej. un fondo custom o sprite no vanilla): **detente y pídesela al usuario**, indicando **qué textura/asset falta** y **qué carpeta/video de referencia** la necesita. **Prohibido** inventar/dibujar un reemplazo o descargarla de internet por cuenta propia.
+6. **Gate de exclusión — rigs de personajes o mobs animados (fuera de HyperFrames):**
+   - Si `preview.mp4` depende de **rigs 3D animados de personajes o mobs** (poses, ataques, caminatas, intros de equipo animadas en 3D), **no la construyas** en HyperFrames: márcala como `SKIPPED_NEEDS_RIG` y déjala aparte, porque requiere un flujo distinto (Blender `Simple Rig`, no HTML/CSS/GSAP). *(Si la plantilla solo tiene un slot de imagen estática intercambiable, sí puede hacerse en HyperFrames.)*
+7. **Reglas de fidelidad visual aprendidas en auditoría (para no repetir errores):**
+   - **Tipografía fiel al juego (`Minecraft` vs `Minecrafter`):** usa **`Minecraft` (`Bold` / `Regular`, `--hf-font-ui`) por defecto** para contadores (`+64`, `7`, `3`, `78%`), nametags, barras XP, objetivos, tooltips y stats. Reserva **`Minecrafter` (`--hf-font-display`) únicamente** para encabezados estilo logo de portada (`MINECRAFT`), nunca para cifras ni nametags (distorsiona `+`, `4`, `7` y añade cara de Creeper en la `A`).
+   - **No temerle al Anti-Slop:** el anti-slop solo prohíbe los *bans* (violetas genéricos `#e300ff`, glow barato de SaaS, tarjetas anidadas, emojis, Inter/Geist). Mantén saturación viva, luz radial temática intensa, sombras duras potentes y escala real (`%` del frame fiel al original, tanto en `16:9` como en `9:16`).
+   - **Cero elementos inventados:** no agregues rayas divisorias, badges `VS`, cajas `scrim` ni viñetas que no aparezcan en `preview.mp4`.
+   - **Sin cadencia `C2` en UI ni ítems flotando:** `C2` es exclusiva para actuación de personajes/mobs; barras, contadores, texto e ítems flotantes corren a los FPS completos del proyecto.
+   - **Verificación lado a lado obligatoria:** antes de dar una plantilla por lista, compara un frame al `~45%` del `preview.mp4` original contra `preview_16x9.png` y `preview_9x16.png`.
 
 ---
 
@@ -112,12 +124,12 @@ Una única hoja/módulo base (`assets/hud-templates/_hf-base/`) para no duplicar
 
 ## 5. Estado actual real del repo (2026-12-20)
 
-- **Listo y operativo hoy:**
-  - `assets/hud-templates/` tiene 17 plantillas `.ectemplate` de EffectCraft (`A1`, `B1`, `C1` ya en Polish v3; las otras 14 pendientes de polish o migración).
-  - `references/ccleaf/minecraft/` tiene `338` carpetas (`266` con `customizacion.md` + `template.json`, `72` stubs `NNN-item`) + `index.json`.
+- **Listo y operativo hoy (`2026-12-21`):**
+  - `assets/hud-templates/_hf-base/` + `assets/hud-templates/catalog.json` creados con **8 plantillas piloto en HyperFrames** (`16:9` y `9:16`).
+  - `assets/hud-templates/` conserva además las 17 plantillas `.ectemplate` de EffectCraft (`A1`, `B1`, `C1` en Polish v3).
+  - `references/ccleaf/minecraft/` tiene `338` carpetas en `19` grupos por mecánica de display + `index.json`.
+  - `tools/mc-assets.ps1` verificado contra Minecraft local en Prism (`26.3`) para extraer sprites HUD/ítems/sonidos vanilla reales (`gui/sprites/hud/experience_bar_*`, `hotbar*`, `toast/*`, etc.).
   - Assets base de Blender tráiler listos (`Simple Rig`, `Simple Slim Rig`, `Bare Bones 1.4.12`, `Dynamic Sky v1.0.6`, `Mineways`).
-- **Pendiente (no iniciado):**
-  - `assets/hud-templates/catalog.json`
-  - `assets/hud-templates/_hf-base/`
-  - Plantillas piloto en HyperFrames
-  - Migración/selección del lote de referencias de `references/ccleaf/minecraft/`
+- **Pendiente:**
+  - Pulido final de assets vanilla y tipografía `Minecraft` vs `Minecrafter` en el lote de 8 (especialmente `hf-progress-xp-bar`, `hf-item-counter`, `hf-nametag-arrow`, `hf-minimal-objective`).
+  - Escalar al siguiente lote de `references/ccleaf/minecraft/` (crafting 3×3, mapas, calendarios, carruseles, tooltips).

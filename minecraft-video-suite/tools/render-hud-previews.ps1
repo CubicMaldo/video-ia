@@ -20,8 +20,10 @@ function Invoke-Quiet([string]$Exe, [string[]]$ArgList) {
     return $LASTEXITCODE
 }
 try {
-    $root = Join-Path (Split-Path -Parent $PSScriptRoot) 'assets\hud-templates'
-    $cli = 'C:\Program Files\ArtCraft\EffectCraft\effectcraft-cli.exe'
+    $SuiteRoot = Split-Path -Parent $PSScriptRoot
+    . (Join-Path (Split-Path -Parent $SuiteRoot) '_shared\tools\paths.ps1')
+    $root = Join-Path $SuiteRoot 'assets\hud-templates'
+    $cli = Resolve-ArtCraftExe -App EffectCraft -Cli -Required
     $scene = Join-Path $root '_sprites\_scene_check.png'
     $work = Join-Path $env:TEMP 'hud-previews'
     foreach ($exe in @($cli, $scene)) { if (-not (Test-Path $exe)) { throw "No existe: $exe" } }

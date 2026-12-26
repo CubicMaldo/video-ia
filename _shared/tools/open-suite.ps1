@@ -1,11 +1,14 @@
 [CmdletBinding()]
 param(
+    [Parameter(Mandatory = $true)]
+    [string]$SuiteRoot,
     [switch]$OnlyArtCraft,
     [string[]]$Only,
     [switch]$DryRun
 )
 
 $ErrorActionPreference = 'Stop'
+. (Join-Path $PSScriptRoot 'paths.ps1')
 
 $token = [Environment]::GetEnvironmentVariable('FILMCRAFT_CONTROL_TOKEN', 'User')
 if ($token -notmatch '^[0-9a-fA-F]{64}$') {
@@ -13,18 +16,27 @@ if ($token -notmatch '^[0-9a-fA-F]{64}$') {
 }
 $env:FILMCRAFT_CONTROL_TOKEN = $token
 
-$suiteRoot = Split-Path -Parent $PSScriptRoot
+$suiteRoot = (Resolve-Path -LiteralPath $SuiteRoot).Path
+$Only = @($Only -split ',' | Where-Object { $_ })
+
+foreach ($config in Get-ChildItem -Path "$suiteRoot\.mcp.json", "$suiteRoot\.agents\plugins\*\mcp_config.json" -Force -ErrorAction SilentlyContinue) {
+    $figcraft = (Get-Content -LiteralPath $config.FullName -Raw | ConvertFrom-Json).mcpServers.figcraft
+    if ($figcraft -and $figcraft.args -notcontains '--attach') {
+        throw "$($config.FullName): figcraft debe usar 'mcp --attach 9879'; cualquier otro modo puede abrir FigCraft solo."
+    }
+}
 
 $apps = @(
-    @{ Name = 'EffectCraft'; Exe = 'C:\Program Files\ArtCraft\EffectCraft\effectcraft.exe'; Args = @('--control', '9877') },
-    @{ Name = 'FigCraft';    Exe = 'C:\Program Files\ArtCraft\FigCraft\figcraft.exe';       Args = @('--control', '9879', '--automation-read-root', $suiteRoot, '--automation-write-root', $suiteRoot) },
-    @{ Name = 'FilmCraft';   Exe = 'C:\Program Files\ArtCraft\FilmCraft\filmcraft.exe';     Args = @('--control', '9878') }
+    @{ Name = 'EffectCraft'; Exe = (Resolve-ArtCraftExe -App EffectCraft); Args = @('--control', '9877') },
+    @{ Name = 'FigCraft';    Exe = (Resolve-ArtCraftExe -App FigCraft);    Args = @('--control', '9879', '--automation-read-root', $suiteRoot, '--automation-write-root', $suiteRoot) },
+    @{ Name = 'FilmCraft';   Exe = (Resolve-ArtCraftExe -App FilmCraft);   Args = @('--control', '9878') }
 )
 
 if (-not $OnlyArtCraft) {
+    $blenderExe = Resolve-BlenderExe
     $apps += @{
         Name = 'Blender 4.5'
-        Exe  = 'C:\Users\Maldonado\AppData\Local\Programs\Blender Foundation\blender-4.5.18-windows-x64\blender.exe'
+        Exe  = $(if ($blenderExe) { $blenderExe } else { 'blender.exe' })
         Args = @()
     }
 }

@@ -26,7 +26,7 @@ import mc_world as M
 
 TAU = 2 * math.pi
 PLANTAS = ("bush", "wildflowers", "sprouts", "chard", "stalks", "short_grass", "tall_grass", "fern", "flower", "bluette", "fronds")
-SIN_MODELO = ("the_sift:ichor", "sift_portal")
+SIN_MODELO = ("sift_portal",)
 MAREAS = {  # niebla (RGB 0-255), inicio, fin, máximo; luz ambiente; sol: color, energía
     "thrive": dict(niebla=(158, 213, 192), tramo=(45, 210, .9), ambiente=((1, .96, .94), .62), sol=((1, .96, .88), 2.0), cielo=1),
     "flow": dict(niebla=(201, 239, 241), tramo=(45, 210, .9), ambiente=((1, .95, .98), .66), sol=((1, .95, .92), 2.0), cielo=1),
@@ -465,7 +465,7 @@ class Lugar:
         d = np.load(npz)
         self.nombre, self.npz, self.A, self.esq = nombre, npz, d["bloques"], np.array(d["esquina"])
         self.ids = [str(n) for n in d["nombres"]]
-        self.piso = np.array([not any(s in n for s in (*PLANTAS, "air", "ichor", "vine", "roots", "candle", "vein", "torch", "portal", "water")) or "ichor_snow" in n for n in (q.split("[")[0] for q in self.ids)])
+        self.piso = np.array([not any(s in n for s in (*PLANTAS, ":air", "cave_air", "void_air", "ichor", "vine", "roots", "candle", "vein", "torch", "portal", "water")) or "ichor_snow" in n for n in (q.split("[")[0] for q in self.ids)])
         x, y, z = self.esq
         a, b, c = self.A.shape
         self.caja = (x, x + a, max(y, y0 or y), y + b, z, z + c)

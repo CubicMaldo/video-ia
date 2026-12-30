@@ -1,5 +1,6 @@
 """Prueba de las comprobaciones de cámara: blender -b --factory-startup --python-exit-code 1 -P _shared/tools/test_check_scene.py"""
 import io
+import math
 import os
 import sys
 from contextlib import redirect_stdout, suppress
@@ -52,6 +53,19 @@ print("\n".join(avisos))
 for t in ("pegada y terreno están en el mismo plano", "a pegada le falta una cara", "quien (", "12 piezas aparecen desde el cuadro 37", "arranque en falso"):
     assert any(t in a for a in avisos), t
 assert not any("buena" in a for a in avisos)
+for nombre, *claves in (("largo", (1, 178), (13, -80)), ("corto", (1, 178), (13, 280)), ("salto", (1, 178), (2, -178), (12, -80)), ("lento", (1, 0), (40, 200))):
+    r = bpy.data.objects.new(nombre, None)
+    sc.collection.objects.link(r)
+    caja(f"cuerpo_{nombre}", (0, 0, 0), (1, 1, 1), padre=r)
+    for f, g in claves:
+        r.rotation_euler.z = math.radians(g)
+        r.keyframe_insert("rotation_euler", frame=f)
+assert set(giros := C.vueltas(sc, 1, 40)) == {"largo"} and giros["largo"][:2] == (1, 13), f"giro por el lado largo: {giros}"
+bpy.data.objects["largo"]["gira_ok"] = "prueba"
+assert not C.vueltas(sc, 1, 40), "giro con excepción"
+for nombre in ("largo", "corto", "salto", "lento"):
+    bpy.data.objects.remove(bpy.data.objects[f"cuerpo_{nombre}"])
+    bpy.data.objects.remove(bpy.data.objects[nombre])
 
 
 def patinador(nombre, *huesos):
@@ -80,6 +94,36 @@ bpy.context.view_layer.update()
 assert set(C.cuerpos(sc, 1, 40)[1]) == {"jugador"}, "resbala el jugador; un animal sin sus huesos no se mide ni detiene la revisión"
 
 
+def nubes(nombre, f0, dura, talla=.3, sube=.02, paso=0):
+    for i in range(6):
+        o = caja(f"{nombre}{i}", (-.5, -.5, 0), (.5, .5, 0), [(0, 1, 2, 3)])
+        o.scale = (talla,) * 3
+        o.constraints.new("COPY_ROTATION")
+        for f, z in ((f0, 0), (f0 + dura, sube * dura)):
+            o.location = i, 0, z
+            o.keyframe_insert("location", frame=f)
+        ve(o, (1, False), (f0, True), (f0 + dura + i * paso, False))
+
+
+nubes("de_golpe", 3, 10)
+nubes("a_su_tiempo", 3, 15, paso=2)
+nubes("mota", 3, 14, talla=.04)
+nubes("cae", 3, 16, sube=-.02)
+bpy.context.view_layer.update()
+assert C.cortadas(1, 40) == {12: 6}, f"partículas que desaparecen a la vez: {C.cortadas(1, 40)}"
+nubes("sigue", 13, 5, talla=.2)
+for o in [o for o in sc.objects if o.name.startswith("sigue")]:
+    o.location.z = .18
+    for c in C.curves(o):
+        if c.data_path == "location" and c.array_index == 2:
+            for k in c.keyframe_points:
+                k.co.y += .18
+bpy.context.view_layer.update()
+assert 12 not in C.cortadas(1, 40), "otra más pequeña sigue en su sitio"
+for o in [o for o in sc.objects if o.constraints]:
+    bpy.data.objects.remove(o)
+
+
 def salida():
     texto = io.StringIO()
     with redirect_stdout(texto), suppress(SystemExit):
@@ -97,6 +141,24 @@ alma = caja("C03.ichor_soul", (1.4, -2.5, .6), (1.5, -2.5, .7))
 assert C.ichor_mudo(sc, cam, 1, 40) is None, "ichor que suelta almas"
 for o in (charco, alma):
     bpy.data.objects.remove(o)
+haz = caja("haz_01", (1, 3, 1), (1.4, 3, 1.4), CARAS[2:3])
+haz.data.clear_geometry()
+haz.data.from_pydata([(1, 3, 1), (1.4, 3, 1), (1.4, 3, 5), (1, 3, 5)], [], [(0, 1, 2, 3)])
+assert not C.rayos_sueltos(sc, cam, 1, 40), "la punta del rayo queda fuera de cuadro"
+for f, zoom in ((1, 50), (21, 12), (40, 50)):
+    cam.data.lens = zoom
+    cam.data.keyframe_insert("lens", frame=f)
+assert 1 < C.rayos_sueltos(sc, cam, 1, 40).get("haz_01", 0) < 21, "el zoom descubre la punta a mitad de la toma"
+os.environ["REVISA"] = "0"
+sc.timeline_markers.new("prueba", frame=1).camera = cam
+assert "rayos de luz se cortan a la vista" in salida(), "el aviso sale también con REVISA=0, que es como se construye la escena final"
+sc.timeline_markers.clear()
+del os.environ["REVISA"]
+for v in haz.data.vertices[2:]:
+    v.co.z = 200
+assert not C.rayos_sueltos(sc, cam, 1, 40), "rayo largo con el mismo zoom"
+bpy.data.objects.remove(haz)
+cam.data.animation_data_clear()
 os.environ["REVISA"] = "0"
 sc.timeline_markers.new("01", frame=1).camera = cam
 cam.keyframe_insert("location", frame=1)
@@ -124,4 +186,19 @@ assert "da sombra" not in salida(), "translúcido con sombra opaca"
 m.use_transparent_shadow, agua["sombra_ok"] = True, "prueba"
 C.sombras.alfa.cache_clear()
 assert "da sombra" not in salida(), "translúcido con excepción"
+img = bpy.data.images.new("tabla", 16, 16)
+m = bpy.data.materials.new("tabla")
+m.use_nodes = True
+nodo = m.node_tree.nodes.new("ShaderNodeTexImage")
+nodo.image, nodo.interpolation = img, "Closest"
+tabla = caja("tabla", (10, 0, 0), (13, 1, 1), caras=[CARAS[2]])
+tabla.data.materials.append(m)
+uv = tabla.data.uv_layers.new()
+for i, c in enumerate(((0, 0), (1, 0), (1, 1), (0, 1))):
+    uv.data[i].uv = c
+bpy.context.view_layer.update()
+assert "textura estirada en 1 objetos (tabla 3.0x)" in salida(), "tabla de 3 bloques con una sola textura"
+for i, c in enumerate(((0, 0), (3, 0), (3, 1), (0, 1))):
+    uv.data[i].uv = c
+assert "textura estirada" not in salida(), "tabla con la textura repetida"
 print("bien")

@@ -1,0 +1,69 @@
+{
+ "version": 1,
+ "duration": 3.65,
+ "source": {
+  "asr": "parakeet-ultra",
+  "device": "NVIDIA GeForce RTX 2050",
+  "language": "es",
+  "mode": "libre",
+  "times": "parakeet-ultra"
+ },
+ "words": [
+  {
+   "id": "w_0001",
+   "text": "Comenta",
+   "start": 0.16,
+   "end": 0.8,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0002",
+   "text": "Free",
+   "start": 0.8,
+   "end": 1.2,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0003",
+   "text": "Hall",
+   "start": 1.36,
+   "end": 1.76,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0004",
+   "text": "y",
+   "start": 2.08,
+   "end": 2.32,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0005",
+   "text": "sigue",
+   "start": 2.32,
+   "end": 2.88,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0006",
+   "text": "para",
+   "start": 2.88,
+   "end": 3.12,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0007",
+   "text": "ver",
+   "start": 3.12,
+   "end": 3.28,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0008",
+   "text": "más.",
+   "start": 3.28,
+   "end": 3.6,
+   "paragraph": "p_001"
+  }
+ ]
+}

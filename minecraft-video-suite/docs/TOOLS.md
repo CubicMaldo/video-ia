@@ -54,7 +54,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\open-suite.ps1
 | **Dynamic Sky (Blender 4.5)** | Cielo dinámico azul tráiler con horizonte claro | **Listo:** `bl_ext.user_default.dynamic_sky` v1.0.6 instalado y activado (`bpy.ops.sky.dyn`) |
 | **Fuentes OFL con carácter** | Display + tabular para HUDs en `assets/fonts/` | **Listo:** `BarlowCondensed-Bold.ttf`, `BarlowCondensed-ExtraBold.ttf`, `JetBrainsMono-VF.ttf` |
 | **SFX UI (`assets/sfx/ui/`)** | Clicks, snaps, confirms, open/close, glitch | **Listo:** 14 `.wav` CC0 (`Calinou/kenney-interface-sounds`) + `LICENSE_kenney_CC0.txt` |
-| **SFX cinemáticos y del juego** | `_shared/assets/sfx/` (`impacts`, `whooshes`, `risers`, `ui`, `minecraft`, con `catalog.json`) y `assets/sfx/game-cues/` | **En uso** con `tools/mc_sfx.py` |
+| **SFX cinemáticos y del juego** | `_shared/assets/sfx/` (`impacts`, `whooshes`, `risers`, `ui`, `minecraft`, `foley`, `memes`, con `catalog.json`) y `assets/sfx/game-cues/` | **En uso** con `tools/mc_sfx.py` |
 | **Transcripción / audio local** | `tools/transcribe.ps1` reutilizando `studio-audio` (`cli.py`: `transcribe`, `cuts`, `bpm`, `audio` con `faster-whisper`/`parakeet`/`kokoro-onnx`/`piper-tts`) | **Listo** (sin duplicar `.venv`) |
 | **Handy** | Dictado rápido por voz para guiones/notas (`%LOCALAPPDATA%\Handy\handy.exe`) | **Instalado** (`%APPDATA%\com.pais.handy\models` vacío actualmente) |
 | **Junction Claude Code** | Compartir skills sin duplicarlos | **Listo:** `.claude\skills` → `.agents\skills` |

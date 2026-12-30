@@ -1,0 +1,414 @@
+{
+ "personajes": {
+  "player": "Steve",
+  "blub": "Frijol",
+  "blub_meadows": "Otro Blub",
+  "stalker": "Stalker",
+  "scavenger": "Scavenger",
+  "sniffer": "Dark Sniffer",
+  "echo_golem": "Echo Golem",
+  "singer": "Singer"
+ },
+ "tomas": [
+  {
+   "plano": 1,
+   "lugar": "Charco soleado del bosque",
+   "enlace": "",
+   "quiere": "Steve: entrar sin miedo",
+   "voz": "Ni con netherita encantada sobrevives a este charco.",
+   "cuadros": [
+    [
+     3,
+     "Netherite completa y encantada; mete el pie"
+    ],
+    [
+     43,
+     "Los corazones caen a golpes"
+    ],
+    [
+     88,
+     "Muere: quedan sus piezas y el humo"
+    ],
+    [
+     113,
+     "El charco, vacío"
+    ]
+   ]
+  },
+  {
+   "plano": 2,
+   "lugar": "Casa, cuarto",
+   "enlace": "Empieza la historia: tres noches sin ronquidos",
+   "quiere": "Steve: animar a Frijol. Frijol: nada",
+   "voz": "Yo no sabía eso. Pero Frijol dejó de roncar. Creí que extrañaba su casa.",
+   "cuadros": [
+    [
+     116,
+     "Steve espera el ronquido; Frijol, apagado"
+    ],
+    [
+     203,
+     "Abre el cofre y se pone la pechera"
+    ],
+    [
+     226,
+     "Y el casco, sin brillo"
+    ],
+    [
+     261,
+     "Mira a Frijol, que sigue igual"
+    ]
+   ]
+  },
+  {
+   "plano": 3,
+   "lugar": "Bosque de coral",
+   "enlace": "Ya equipado, los dos cruzaron el portal",
+   "quiere": "Steve: presumir armadura. Frijol: bañarse",
+   "voz": "Así que me puse netherita y volvimos al Sift. Salimos a un bosque de coral. Frijol se echó al primer charco como si fuera jacuzzi. Yo metí un pie confiado. Me quemó igual. Segunda regla del Sift: la armadura no cuenta.",
+   "cuadros": [
+    [
+     269,
+     "Llegan entre los árboles"
+    ],
+    [
+     341,
+     "Aparece el charco"
+    ],
+    [
+     435,
+     "Frijol, como en jacuzzi"
+    ],
+    [
+     533,
+     "Steve mete el pie, confiado"
+    ],
+    [
+     544,
+     "Se quema: 9 corazones"
+    ],
+    [
+     610,
+     "Se soba y mira a Frijol"
+    ],
+    [
+     664,
+     "A cámara: la armadura no cuenta"
+    ]
+   ]
+  },
+  {
+   "plano": 4,
+   "lugar": "Campamento abandonado",
+   "enlace": "Siguen caminando ese mismo día",
+   "quiere": "Steve: saber cómo aguantar el líquido. Frijol: sentarse",
+   "voz": "Más adelante vimos un campamento abandonado. Alguien ahí tenía que saber cómo aguantar ese líquido. Revisé todo. Frijol se sentó encima de un cofre escondido. Adentro solo había un mapa.",
+   "cuadros": [
+    [
+     672,
+     "La tienda rota y los barriles"
+    ],
+    [
+     749,
+     "Revisa los barriles"
+    ],
+    [
+     823,
+     "Frijol, sentado sobre un cofre enterrado"
+    ],
+    [
+     894,
+     "Lo levanta y abre"
+    ],
+    [
+     998,
+     "Solo hay un mapa"
+    ]
+   ]
+  },
+  {
+   "plano": 5,
+   "lugar": "Guarida, pasillo",
+   "enlace": "El mapa los lleva bajo tierra",
+   "quiere": "Steve: encontrar armadura. Mobs: echarlos. Frijol: acercarse al Dark Sniffer",
+   "voz": "El mapa llevaba a una guarida enterrada. Bajamos. Todo oscuro, lleno de sculk y ni un ruido. Hasta que algo me arañó. La netherita aguantó. Me sentí intocable. Entonces otro me disparó un alma desde lejos. Esa sí atravesó. Tres corazones menos.",
+   "cuadros": [
+    [
+     1033,
+     "Bajan a la guarida, sin un ruido"
+    ],
+    [
+     1162,
+     "El Stalker le da dos zarpazos y la netherite aguanta"
+    ],
+    [
+     1210,
+     "Steve responde con la espada"
+    ],
+    [
+     1281,
+     "Se siente intocable"
+    ],
+    [
+     1338,
+     "Sale el Scavenger y dispara; Frijol solo mira al Dark Sniffer"
+    ],
+    [
+     1360,
+     "El alma del Scavenger atraviesa: 6 corazones"
+    ],
+    [
+     1411,
+     "Huye; el segundo disparo pasa de largo"
+    ],
+    [
+     1423,
+     "Queda el Scavenger"
+    ]
+   ]
+  },
+  {
+   "plano": 6,
+   "lugar": "Guarida, sala de cofres",
+   "enlace": "Se meten en la sala de donde salieron los guardias",
+   "quiere": "Steve: el premio. Frijol: esperar",
+   "voz": "Primer cofre, carne cruda. Segundo, sculk. En el tercero, un libro que decía Absorción de almas dos. Ni idea de qué hacía. Y arranqué un bloque bonito, de recuerdo.",
+   "cuadros": [
+    [
+     1430,
+     "Dos cofres y una cara tallada"
+    ],
+    [
+     1460,
+     "Primero: carne cruda"
+    ],
+    [
+     1495,
+     "Segundo: sculk"
+    ],
+    [
+     1507,
+     "Rompe la cara"
+    ],
+    [
+     1523,
+     "Detrás hay un tercero"
+    ],
+    [
+     1567,
+     "Adentro, el libro"
+    ],
+    [
+     1635,
+     "No entiende para qué sirve"
+    ],
+    [
+     1679,
+     "Pica un bloque del altar"
+    ],
+    [
+     1731,
+     "Se lo lleva abrazado"
+    ]
+   ]
+  },
+  {
+   "plano": 7,
+   "lugar": "Guarida, misma sala",
+   "enlace": "Mismo sitio, con el libro ya guardado",
+   "quiere": "Steve: que la pechera sirva de algo",
+   "voz": "Armadura no era, pero igual se lo puse a la pechera. Planté un yunque ahí mismo, en una cueva de sculk. No fue mi mejor idea. Salimos corriendo.",
+   "cuadros": [
+    [
+     1738,
+     "Libro guardado y ningún plan"
+    ],
+    [
+     1777,
+     "Planta un yunque ahí mismo"
+    ],
+    [
+     1839,
+     "Silencio antes del golpe"
+    ],
+    [
+     1879,
+     "¡CLANG! La pechera brilla"
+    ],
+    [
+     1927,
+     "El sculk se enciende"
+    ],
+    [
+     2008,
+     "Salen corriendo"
+    ]
+   ]
+  },
+  {
+   "plano": 8,
+   "lugar": "Guarida, charco de la entrada",
+   "enlace": "Siguen huyendo del yunque, por el mismo pasillo de la pelea",
+   "quiere": "Steve: escapar y luego vivir. Mobs: alcanzarlo; hundido, lo dan por muerto. Frijol: seguir un gorjeo",
+   "voz": "Iba corriendo sin mirar y caí entero en un charco de ese líquido. Me quedaban seis corazones. Cerré los ojos y me despedí de Frijol. Pero no me morí. Mis corazones empezaron a subir. Lento, pero subían. Toda esa netherita, y me salvó el libro. Yo ya me sentía invencible, flotando como rey. Y Frijol salió disparado hacia la salida. Corrí detrás, empapado.",
+   "cuadros": [
+    [
+     2018,
+     "Corre mirando atrás, perseguido"
+    ],
+    [
+     2044,
+     "Tropieza y el disparo le pasa por encima"
+    ],
+    [
+     2078,
+     "Cae entero"
+    ],
+    [
+     2195,
+     "Se despide de Frijol, con 6 corazones"
+    ],
+    [
+     2349,
+     "Los corazones suben"
+    ],
+    [
+     2470,
+     "Flota como rey; Frijol sale disparado"
+    ],
+    [
+     2578,
+     "Corre detrás"
+    ]
+   ]
+  },
+  {
+   "plano": 9,
+   "lugar": "Bosque de coral",
+   "enlace": "Salieron de la guarida detrás del gorjeo",
+   "quiere": "Frijol: llegar. Steve: no perderlo",
+   "voz": "Pensé que había encontrado su casa. Que ahora sí me tocaba dejarlo ir.",
+   "cuadros": [
+    [
+     2588,
+     "Los dos entre los troncos"
+    ],
+    [
+     2610,
+     "Frijol le saca ventaja"
+    ],
+    [
+     2640,
+     "Steve lo llama"
+    ],
+    [
+     2697,
+     "Se le escapa"
+    ]
+   ]
+  },
+  {
+   "plano": 10,
+   "lugar": "Claro del bosque",
+   "enlace": "Unos metros más allá",
+   "quiere": "Frijol: quedarse con el otro. Steve: que no sean dos",
+   "voz": "Frenó en seco. No extrañaba su casa. Extrañaba a otro redondo. Se miraron, se subieron uno encima del otro, y los dos voltearon a verme. Les expliqué muy serio que en mi casa no cabían dos.",
+   "cuadros": [
+    [
+     2702,
+     "Un claro con otro Blub"
+    ],
+    [
+     2739,
+     "Frijol frena en seco"
+    ],
+    [
+     2829,
+     "Se suben uno encima del otro"
+    ],
+    [
+     2899,
+     "Los dos voltean a la vez"
+    ],
+    [
+     2971,
+     "Steve explica, muy serio"
+    ],
+    [
+     3046,
+     "No lo convence ni a él"
+    ]
+   ]
+  },
+  {
+   "plano": 11,
+   "lugar": "Patio de la casa",
+   "enlace": "De vuelta en casa los tres, ya de noche",
+   "quiere": "Steve: decorar. Golem: ver quién lo armó",
+   "voz": "Antes de dormir, decoré el patio. Puse mi bloque y le encajé una calabaza.",
+   "cuadros": [
+    [
+     3053,
+     "Pone el bloque"
+    ],
+    [
+     3099,
+     "Le encaja la calabaza y se va"
+    ],
+    [
+     3148,
+     "El adorno se levanta"
+    ],
+    [
+     3189,
+     "Y lo mira"
+    ]
+   ]
+  },
+  {
+   "plano": 12,
+   "lugar": "Casa, cuarto y ventana al patio",
+   "enlace": "Steve entró a dormir",
+   "quiere": "Steve: entender. Golem: cantar. Singer: algo a cambio",
+   "voz": "Ahora roncan en estéreo. Yo duermo en la esquina. Hasta que los dos dejaron de roncar. Afuera, mi adorno estaba cantando. Y del suelo salió alguien. Era el mob que vi en la Ancient City. Trae algo en la mano. ¿Qué quiere a cambio? Comenta REDONDO y sigue para ver más.",
+   "cuadros": [
+    [
+     3194,
+     "Roncan en estéreo; Steve, en la esquina"
+    ],
+    [
+     3258,
+     "El golem mira por la ventana"
+    ],
+    [
+     3311,
+     "Se corta el ronquido"
+    ],
+    [
+     3346,
+     "Se levantan a ver"
+    ],
+    [
+     3351,
+     "El golem canta"
+    ],
+    [
+     3411,
+     "El suelo se abre"
+    ],
+    [
+     3462,
+     "Sale el Singer"
+    ],
+    [
+     3533,
+     "Estira el brazo hasta la ventana"
+    ],
+    [
+     3590,
+     "Ofrece el bloque de alma; corte en seco"
+    ]
+   ]
+  }
+ ]
+}

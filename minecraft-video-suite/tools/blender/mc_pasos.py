@@ -1,7 +1,7 @@
 """Pisadas de verdad para un Char "player" ya animado con actua: cada pie se queda clavado donde pisa y solo se mueve levantado.
 
     actua(p, claves, cadencia)
-    clava(p, 1471, 1649, [("Left", 1493, 1496), ("Right", 1496, 1499), ...])     pie, cuadro en que despega, cuadro en que pisa
+    clava(p, 1471, 1649, [("Left", 1493, 1496), ("Right", 1496, 1499), ...])     pie, cuadro en que despega, cuadro en que pisa; piso = altura del suelo
     bota(p, 1649, 1657, .2)                                                       salto con caída de verdad: altura .2 entre esos cuadros
 
 La cadera, el torso y los brazos no cambian; las piernas se recalculan rígidas hacia su pie. Cada pie pisa bajo la cadera del momento
@@ -30,7 +30,7 @@ def _curvas(p):
     return {(c.data_path, c.array_index): {round(k.co.x): k for k in c.keyframe_points} for c in p.root.animation_data.action.fcurves}
 
 
-def clava(p, a, b, pasos):
+def clava(p, a, b, pasos, piso=0):
     from mathutils import Euler, Matrix, Vector
     c, A, hueso = _curvas(p), p.arm.matrix_parent_inverse @ p.arm.matrix_basis, p.arm.data.bones
     lee = lambda via, f: [c[via, i][f].co.y for i in range(3)]
@@ -38,7 +38,7 @@ def clava(p, a, b, pasos):
     M = {f: raiz(f) for f in range(a, b + 1)}
     for lado, s in (("Left", 1), ("Right", -1)):
         cadera, planta = A @ hueso[f"Leg:{lado}:Upper"].head_local, A @ hueso[f"Leg:{lado}:Lower"].tail_local
-        largo, suelo = planta - cadera, planta.z * p.root.scale.x
+        largo, suelo = planta - cadera, piso + planta.z * p.root.scale.x
 
         def bajo(f):
             f = round(f)

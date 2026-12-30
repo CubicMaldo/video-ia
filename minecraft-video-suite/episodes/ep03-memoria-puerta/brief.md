@@ -15,7 +15,7 @@ Marcar solo cuando el usuario apruebe, con la fecha.
 - [x] Montaje en FilmCraft: aprobado el 2026-12-22
 - [x] Render final limpio, en lugar del borrador: aprobado el 2026-12-22
 - [x] Exportar: pedido y hecho el 2026-12-22, con y sin la canción
-- [ ] Publicado (fecha, título y enlace)
+- [x] Publicado: 2026-12-22 (según `retention-tracker.csv`; falta título usado y enlace)
 
 ## Datos
 

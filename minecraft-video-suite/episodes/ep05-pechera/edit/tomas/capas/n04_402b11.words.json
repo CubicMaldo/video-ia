@@ -1,0 +1,90 @@
+{
+ "version": 1,
+ "duration": 11.74,
+ "source": {
+  "asr": "parakeet-ultra",
+  "device": "NVIDIA GeForce RTX 2050",
+  "language": "es",
+  "mode": "libre",
+  "times": "parakeet-ultra"
+ },
+ "words": [
+  {
+   "id": "w_0001",
+   "text": "¿Qué",
+   "start": 0.0,
+   "end": 0.32,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0002",
+   "text": "quiere",
+   "start": 0.32,
+   "end": 0.64,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0003",
+   "text": "a",
+   "start": 0.64,
+   "end": 0.88,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0004",
+   "text": "cambio?",
+   "start": 0.88,
+   "end": 2.0,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0005",
+   "text": "Comenta",
+   "start": 9.2,
+   "end": 9.76,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0006",
+   "text": "Frijol",
+   "start": 9.76,
+   "end": 10.4,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0007",
+   "text": "y",
+   "start": 10.4,
+   "end": 10.48,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0008",
+   "text": "sigue",
+   "start": 10.48,
+   "end": 10.88,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0009",
+   "text": "para",
+   "start": 10.88,
+   "end": 11.04,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0010",
+   "text": "ver",
+   "start": 11.04,
+   "end": 11.28,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0011",
+   "text": "más.",
+   "start": 11.28,
+   "end": 11.6,
+   "paragraph": "p_001"
+  }
+ ]
+}

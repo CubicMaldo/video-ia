@@ -215,3 +215,29 @@ def rompe(n, hits, at=(-.5, -1.5, 0), mats=TABLE):
     for f in hits[:-1]:
         chips(n, (x + .62, y - .06, z + .78), f, mats, 6, .2, .02, .08, f, 14, (0, -.012, 0))
     chips(n, (x + .5, y + .45, z + .5), hits[-1], mats, 48, .46, .035, .12, hits[-1], 20, (0, -.008, 0))
+
+
+def rojo(c, *golpes):
+    """Tinte de daño del juego en los tramos (a, b), en la piel y la armadura de este personaje. Llamar después de `face`."""
+    hechos = {}
+    for o in c.meshes:
+        for s in o.material_slots:
+            if s.material not in hechos:
+                m = hechos[s.material] = s.material.copy()
+                m.name = f"{s.material.name}@rojo@{c.name}"
+                nt = m.node_tree
+                q = next(x for x in nt.nodes if x.type == "BSDF_PRINCIPLED").inputs["Base Color"]
+                mix = nt.nodes.new("ShaderNodeMixRGB")
+                mix.inputs[2].default_value = (.9, .02, .02, 1)
+                nt.links.new(q.links[0].from_socket, mix.inputs[1])
+                nt.links.new(mix.outputs[0], q)
+                for a, b in golpes:
+                    for f, v in ((a - 1, 0), (a, .55), (b + 1, 0)):
+                        mix.inputs[0].default_value = v
+                        mix.inputs[0].keyframe_insert("default_value", frame=f)
+                for fc in nt.animation_data.action.fcurves:
+                    for k in fc.keyframe_points:
+                        k.interpolation = "CONSTANT"
+            if o.data.materials[0] == s.material and s.link == "DATA":
+                o.data = o.data.copy()
+            s.material = hechos[s.material]

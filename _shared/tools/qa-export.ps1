@@ -39,6 +39,12 @@ param(
 
     [double]$TempoMaxQuietPct = 25.0,
 
+    [double]$MinAvgLuma = 0.0,
+
+    [int]$MaxDarkRunSec = 0,
+
+    [double]$DarkLumaThreshold = 70.0,
+
     [switch]$Strict
 )
 
@@ -60,6 +66,9 @@ if ($suiteCfg) {
     if (-not $PSBoundParameters.ContainsKey('TempoTail') -and $null -ne $suiteCfg.tempoTail) { $TempoTail = [double]$suiteCfg.tempoTail }
     if (-not $PSBoundParameters.ContainsKey('TempoMinMedianPct') -and $null -ne $suiteCfg.tempoMinMedianPct) { $TempoMinMedianPct = [double]$suiteCfg.tempoMinMedianPct }
     if (-not $PSBoundParameters.ContainsKey('TempoMaxQuietPct') -and $null -ne $suiteCfg.tempoMaxQuietPct) { $TempoMaxQuietPct = [double]$suiteCfg.tempoMaxQuietPct }
+    if (-not $PSBoundParameters.ContainsKey('MinAvgLuma') -and $null -ne $suiteCfg.minAvgLuma) { $MinAvgLuma = [double]$suiteCfg.minAvgLuma }
+    if (-not $PSBoundParameters.ContainsKey('MaxDarkRunSec') -and $null -ne $suiteCfg.maxDarkRunSec) { $MaxDarkRunSec = [int]$suiteCfg.maxDarkRunSec }
+    if (-not $PSBoundParameters.ContainsKey('DarkLumaThreshold') -and $null -ne $suiteCfg.darkLumaThreshold) { $DarkLumaThreshold = [double]$suiteCfg.darkLumaThreshold }
 }
 
 if ([string]::IsNullOrWhiteSpace($OutDir)) {
@@ -197,6 +206,61 @@ foreach ($f in $freezes) {
     $warnings.Add("Imagen congelada $($f.start)-$($f.end) s (>= ${FreezeMinSec} s sin cambio visible).")
 }
 
+$lumaSummary = $null
+if ($MinAvgLuma -gt 0 -or $MaxDarkRunSec -gt 0) {
+    $lumaTmp = [System.IO.Path]::GetTempFileName()
+    try {
+        $prevLumaEap = $ErrorActionPreference
+        $ErrorActionPreference = 'Continue'
+        & ffmpeg -hide_banner -loglevel error -y -i $video -an -vf "fps=1,scale=32:32,format=gray" -f rawvideo $lumaTmp 2>&1 | Out-Null
+        $lumaExit = $LASTEXITCODE
+        $ErrorActionPreference = $prevLumaEap
+        if ($lumaExit -eq 0 -and (Test-Path -LiteralPath $lumaTmp)) {
+            $bytes = [System.IO.File]::ReadAllBytes($lumaTmp)
+            $frameSize = 1024
+            $frameCount = [int][math]::Floor($bytes.Length / $frameSize)
+            if ($frameCount -gt 0) {
+                $totalSum = 0.0
+                $darkFrames = 0
+                $curDark = 0
+                $maxDark = 0
+                for ($fi = 0; $fi -lt $frameCount; $fi++) {
+                    $offset = $fi * $frameSize
+                    $sum = 0
+                    for ($bi = 0; $bi -lt $frameSize; $bi++) {
+                        $sum += $bytes[$offset + $bi]
+                    }
+                    $fMean = $sum / $frameSize
+                    $totalSum += $fMean
+                    if ($fMean -lt $DarkLumaThreshold) {
+                        $darkFrames++
+                        $curDark++
+                        if ($curDark -gt $maxDark) { $maxDark = $curDark }
+                    } else {
+                        $curDark = 0
+                    }
+                }
+                $avgLuma = [math]::Round($totalSum / $frameCount, 1)
+                $darkPct = [math]::Round(($darkFrames * 100.0) / $frameCount, 1)
+                $lumaSummary = [ordered]@{
+                    avgLuma       = $avgLuma
+                    darkFramesPct = $darkPct
+                    maxDarkRunSec = $maxDark
+                    darkThreshold = $DarkLumaThreshold
+                }
+                if ($MinAvgLuma -gt 0 -and $avgLuma -lt $MinAvgLuma) {
+                    $warnings.Add("Brillo medio bajo ($avgLuma < $MinAvgLuma; en TV/YT Shorts hunde la retencion).")
+                }
+                if ($MaxDarkRunSec -gt 0 -and $maxDark -gt $MaxDarkRunSec) {
+                    $warnings.Add("Tramo oscuro continuo de $maxDark s (luma < $DarkLumaThreshold, meta <= $MaxDarkRunSec s).")
+                }
+            }
+        }
+    } finally {
+        if (Test-Path -LiteralPath $lumaTmp) { Remove-Item -LiteralPath $lumaTmp -Force -ErrorAction SilentlyContinue }
+    }
+}
+
 $tempoSummary = $null
 if ($RunTempo -and -not $NoTempo) {
     $tempoScript = Join-Path $PSScriptRoot 'tempo.py'
@@ -257,6 +321,7 @@ $report = [ordered]@{
     blackSegments   = $blacks.Count
     blacks          = $blacks.ToArray()
     freezes         = $freezes.ToArray()
+    luminance       = $lumaSummary
     tempo           = $tempoSummary
     failures        = $failures.ToArray()
     warnings        = $warnings.ToArray()
@@ -265,12 +330,13 @@ $report = [ordered]@{
 $report | ConvertTo-Json -Depth 5 | Set-Content -LiteralPath $reportPath -Encoding UTF8
 
 Write-Output "QA $verdict -> $reportPath"
-Write-Output ("Specs: {0}x{1} @ {2} fps | {3} s | LUFS: {4} | Peak: {5} dBTP | LRA: {6} LU | Silencios: {7} | Negros: {8} | Congelados: {9}" -f `
+Write-Output ("Specs: {0}x{1} @ {2} fps | {3} s | LUFS: {4} | Peak: {5} dBTP | LRA: {6} LU | Silencios: {7} | Negros: {8} | Congelados: {9}{10}" -f `
     $report.width, $report.height, $report.fps, $report.durationSec, `
     $(if ($null -ne $loudI) { $loudI } else { 'n/a' }), `
     $(if ($null -ne $truePeak) { $truePeak } else { 'n/a' }), `
     $(if ($null -ne $loudRange) { $loudRange } else { 'n/a' }), `
-    $silences.Count, $blacks.Count, $freezes.Count)
+    $silences.Count, $blacks.Count, $freezes.Count, `
+    $(if ($lumaSummary) { " | Luma: $($lumaSummary.avgLuma) (osc. max: $($lumaSummary.maxDarkRunSec) s)" } else { '' }))
 Write-Output "Contact sheet: $contactSheet"
 foreach ($f in $failures) { Write-Output "  FALLO: $f" }
 foreach ($w in $warnings) { Write-Output "  AVISO: $w" }

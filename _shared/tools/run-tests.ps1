@@ -65,7 +65,7 @@ Run-Check 'Sintaxis Node (_shared/tools/*.mjs)' {
 }
 
 # 3. Tests Python estandar
-foreach ($t in @('test_montaje.py', 'test_tempo.py', 'test_sfx_mix.py', 'test_token_report.py')) {
+foreach ($t in @('test_montaje.py', 'test_tempo.py', 'test_sfx_mix.py', 'test_token_report.py', 'test_colab_render.py', 'test_freno_gasto.py')) {
     $p = Join-Path $Tools $t
     Run-Check "Python $t" {
         $prevEap = $ErrorActionPreference

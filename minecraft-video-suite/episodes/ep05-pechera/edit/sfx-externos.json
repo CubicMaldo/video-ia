@@ -1,0 +1,632 @@
+[
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0001_wet-impact.wav",
+  "cuadro": 1,
+  "desde": 0,
+  "cuadros": 9
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0001_impact_deep.wav",
+  "cuadro": 1,
+  "desde": 0,
+  "cuadros": 10
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0021_hit-impact.wav",
+  "cuadro": 21,
+  "desde": 19,
+  "cuadros": 8
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0034_hit-impact.wav",
+  "cuadro": 34,
+  "desde": 32,
+  "cuadros": 8
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0048_hit-impact.wav",
+  "cuadro": 48,
+  "desde": 46,
+  "cuadros": 8
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0061_hit-impact.wav",
+  "cuadro": 61,
+  "desde": 59,
+  "cuadros": 8
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0072_boom-1-wav.wav",
+  "cuadro": 72,
+  "desde": 70,
+  "cuadros": 16
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0084_soft-cinematic-impact.wav",
+  "cuadro": 84,
+  "desde": 80,
+  "cuadros": 31
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0228_metal-impact.wav",
+  "cuadro": 228,
+  "desde": 226,
+  "cuadros": 8
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0266_backwards-whoosh.wav",
+  "cuadro": 266,
+  "desde": 254,
+  "cuadros": 15
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0267_floating-whoosh-slow-wav.wav",
+  "cuadro": 267,
+  "desde": 266,
+  "cuadros": 764
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0408_swoosh-15-windy.wav",
+  "cuadro": 408,
+  "desde": 405,
+  "cuadros": 12
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0416_wet-impact.wav",
+  "cuadro": 416,
+  "desde": 412,
+  "cuadros": 13
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0416_impact_deep.wav",
+  "cuadro": 416,
+  "desde": 412,
+  "cuadros": 13
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0542_hit-impact.wav",
+  "cuadro": 542,
+  "desde": 540,
+  "cuadros": 8
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0543_fx-swoosh-oil-boiling.wav",
+  "cuadro": 543,
+  "desde": 539,
+  "cuadros": 26
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0550_swoosh-11-wav.wav",
+  "cuadro": 550,
+  "desde": 542,
+  "cuadros": 19
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0558_impact_deep.wav",
+  "cuadro": 558,
+  "desde": 554,
+  "cuadros": 13
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0790_swoosh-3.wav",
+  "cuadro": 790,
+  "desde": 786,
+  "cuadros": 16
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0793_door-wood-impact-hit-kick-open-sudden-ex.wav",
+  "cuadro": 793,
+  "desde": 790,
+  "cuadros": 18
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0825_wooden-chest-lid-close-wav.wav",
+  "cuadro": 825,
+  "desde": 821,
+  "cuadros": 24
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0895_fx-swoosh-light.wav",
+  "cuadro": 895,
+  "desde": 891,
+  "cuadros": 19
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_0998_swoosh-1.wav",
+  "cuadro": 998,
+  "desde": 994,
+  "cuadros": 11
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1031_temple-cave-myts-storm.wav",
+  "cuadro": 1031,
+  "desde": 1030,
+  "cuadros": 396
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1031_ambience-int-water-drip-dropping-cave-gr.wav",
+  "cuadro": 1031,
+  "desde": 1030,
+  "cuadros": 396
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1031_soft-cinematic-impact.wav",
+  "cuadro": 1031,
+  "desde": 1027,
+  "cuadros": 73
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1153_deep-whoosh-3.wav",
+  "cuadro": 1153,
+  "desde": 1141,
+  "cuadros": 19
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1158_impact_deep.wav",
+  "cuadro": 1158,
+  "desde": 1154,
+  "cuadros": 13
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1161_metal-impact.wav",
+  "cuadro": 1161,
+  "desde": 1159,
+  "cuadros": 24
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1161_hit-impact.wav",
+  "cuadro": 1161,
+  "desde": 1159,
+  "cuadros": 7
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1175_metal-impact.wav",
+  "cuadro": 1175,
+  "desde": 1173,
+  "cuadros": 24
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1175_hit-impact.wav",
+  "cuadro": 1175,
+  "desde": 1173,
+  "cuadros": 7
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1198_fx-swoosh-knife-high-pitch.wav",
+  "cuadro": 1198,
+  "desde": 1194,
+  "cuadros": 28
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1208_swinging-staff-whoosh-low-03-wav.wav",
+  "cuadro": 1208,
+  "desde": 1205,
+  "cuadros": 7
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1209_hit-impact-sword-2.wav",
+  "cuadro": 1209,
+  "desde": 1205,
+  "cuadros": 34
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1232_swinging-staff-whoosh-low-05-wav.wav",
+  "cuadro": 1232,
+  "desde": 1229,
+  "cuadros": 9
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1233_hit-impact-sword-3.wav",
+  "cuadro": 1233,
+  "desde": 1229,
+  "cuadros": 33
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1243_swinging-staff-whoosh-low-04-wav.wav",
+  "cuadro": 1243,
+  "desde": 1240,
+  "cuadros": 9
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1244_hit-impact.wav",
+  "cuadro": 1244,
+  "desde": 1242,
+  "cuadros": 9
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1244_boom-1-wav.wav",
+  "cuadro": 1244,
+  "desde": 1242,
+  "cuadros": 15
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1254_impact_deep.wav",
+  "cuadro": 1254,
+  "desde": 1250,
+  "cuadros": 15
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1267_whoosh_soft.wav",
+  "cuadro": 1267,
+  "desde": 1263,
+  "cuadros": 28
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1272_fx-swoosh-light.wav",
+  "cuadro": 1272,
+  "desde": 1268,
+  "cuadros": 26
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1284_boom-1-wav.wav",
+  "cuadro": 1284,
+  "desde": 1282,
+  "cuadros": 26
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1301_boom-1-wav.wav",
+  "cuadro": 1301,
+  "desde": 1299,
+  "cuadros": 26
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1318_boom-1-wav.wav",
+  "cuadro": 1318,
+  "desde": 1316,
+  "cuadros": 27
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1335_boom-1-wav.wav",
+  "cuadro": 1335,
+  "desde": 1333,
+  "cuadros": 27
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1354_space-swoosh-brighter.wav",
+  "cuadro": 1354,
+  "desde": 1347,
+  "cuadros": 34
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1358_spell-impact.wav",
+  "cuadro": 1358,
+  "desde": 1354,
+  "cuadros": 50
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1358_impact_deep.wav",
+  "cuadro": 1358,
+  "desde": 1354,
+  "cuadros": 13
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1412_space-swoosh-brighter.wav",
+  "cuadro": 1412,
+  "desde": 1405,
+  "cuadros": 33
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1427_ambience-int-water-drip-dropping-cave-gr.wav",
+  "cuadro": 1427,
+  "desde": 1426,
+  "cuadros": 348
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1441_squish-impact.wav",
+  "cuadro": 1441,
+  "desde": 1439,
+  "cuadros": 26
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1482_squish-impact.wav",
+  "cuadro": 1482,
+  "desde": 1480,
+  "cuadros": 30
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1516_impact-stone-wav.wav",
+  "cuadro": 1516,
+  "desde": 1514,
+  "cuadros": 35
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1516_impact_deep.wav",
+  "cuadro": 1516,
+  "desde": 1512,
+  "cuadros": 13
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1535_logotone-03-sparkle-and-sweep.wav",
+  "cuadro": 1535,
+  "desde": 1533,
+  "cuadros": 68
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1687_impact-stone-wav.wav",
+  "cuadro": 1687,
+  "desde": 1685,
+  "cuadros": 35
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1687_impact_deep.wav",
+  "cuadro": 1687,
+  "desde": 1683,
+  "cuadros": 13
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1766_swoosh-7-wav.wav",
+  "cuadro": 1766,
+  "desde": 1756,
+  "cuadros": 18
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1775_impact_deep.wav",
+  "cuadro": 1775,
+  "desde": 1771,
+  "cuadros": 13
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1775_metal-impact.wav",
+  "cuadro": 1775,
+  "desde": 1773,
+  "cuadros": 31
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1874_swinging-staff-whoosh-low-06-wav.wav",
+  "cuadro": 1874,
+  "desde": 1871,
+  "cuadros": 8
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1877_metal-impact.wav",
+  "cuadro": 1877,
+  "desde": 1875,
+  "cuadros": 49
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1877_boom-1-wav.wav",
+  "cuadro": 1877,
+  "desde": 1875,
+  "cuadros": 14
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1877_metal-impact_2.wav",
+  "cuadro": 1877,
+  "desde": 1875,
+  "cuadros": 28
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1968_textured-riser-rise-up-swirly.wav",
+  "cuadro": 1968,
+  "desde": 1907,
+  "cuadros": 62
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_1972_swoosh-10-wav.wav",
+  "cuadro": 1972,
+  "desde": 1968,
+  "cuadros": 20
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_2013_temple-cave-myts-storm.wav",
+  "cuadro": 2013,
+  "desde": 2012,
+  "cuadros": 37
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_2041_hit-impact.wav",
+  "cuadro": 2041,
+  "desde": 2039,
+  "cuadros": 24
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_2050_space-swoosh-brighter.wav",
+  "cuadro": 2050,
+  "desde": 2041,
+  "cuadros": 34
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_2050_wet-impact.wav",
+  "cuadro": 2050,
+  "desde": 2046,
+  "cuadros": 15
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_2050_boom-1-wav.wav",
+  "cuadro": 2050,
+  "desde": 2048,
+  "cuadros": 15
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_2054_underwater-deep-impact.wav",
+  "cuadro": 2054,
+  "desde": 2051,
+  "cuadros": 46
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_2281_ambience-int-water-drip-dropping-cave-gr.wav",
+  "cuadro": 2281,
+  "desde": 2280,
+  "cuadros": 305
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_2385_magic-whoosh.wav",
+  "cuadro": 2385,
+  "desde": 2380,
+  "cuadros": 26
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_2408_underwater-deep-impact.wav",
+  "cuadro": 2408,
+  "desde": 2405,
+  "cuadros": 46
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_2494_wet-impact.wav",
+  "cuadro": 2494,
+  "desde": 2490,
+  "cuadros": 14
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_2531_wet-impact.wav",
+  "cuadro": 2531,
+  "desde": 2527,
+  "cuadros": 27
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_2536_swoosh-10-wav.wav",
+  "cuadro": 2536,
+  "desde": 2532,
+  "cuadros": 31
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_2586_floating-whoosh-slow-wav.wav",
+  "cuadro": 2586,
+  "desde": 2585,
+  "cuadros": 464
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_2836_swoosh-15-windy.wav",
+  "cuadro": 2836,
+  "desde": 2833,
+  "cuadros": 11
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_2842_oven-mitt-impact.wav",
+  "cuadro": 2842,
+  "desde": 2839,
+  "cuadros": 6
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_2922_swoosh-1.wav",
+  "cuadro": 2922,
+  "desde": 2918,
+  "cuadros": 10
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_3050_floating-whoosh-slow-wav.wav",
+  "cuadro": 3050,
+  "desde": 3049,
+  "cuadros": 142
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_3064_impact_deep.wav",
+  "cuadro": 3064,
+  "desde": 3060,
+  "cuadros": 13
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_3099_wood-impact.wav",
+  "cuadro": 3099,
+  "desde": 3096,
+  "cuadros": 19
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_3139_backwards-whoosh.wav",
+  "cuadro": 3139,
+  "desde": 3124,
+  "cuadros": 17
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_3140_impact-stone-wav.wav",
+  "cuadro": 3140,
+  "desde": 3138,
+  "cuadros": 43
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_3140_boom-1-wav.wav",
+  "cuadro": 3140,
+  "desde": 3138,
+  "cuadros": 16
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_3155_impact_deep.wav",
+  "cuadro": 3155,
+  "desde": 3151,
+  "cuadros": 16
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_3182_deep-impact.wav",
+  "cuadro": 3182,
+  "desde": 3179,
+  "cuadros": 35
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_3192_temple-cave-myts-storm.wav",
+  "cuadro": 3192,
+  "desde": 3191,
+  "cuadros": 88
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_3353_floating-whoosh-slow-wav.wav",
+  "cuadro": 3353,
+  "desde": 3352,
+  "cuadros": 241
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_3403_boom-1-wav.wav",
+  "cuadro": 3403,
+  "desde": 3401,
+  "cuadros": 26
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_3403_hit-impact.wav",
+  "cuadro": 3403,
+  "desde": 3400,
+  "cuadros": 24
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_3452_impact_deep.wav",
+  "cuadro": 3452,
+  "desde": 3448,
+  "cuadros": 15
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_3452_explosion-with-debris-wav.wav",
+  "cuadro": 3452,
+  "desde": 3450,
+  "cuadros": 34
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_3455_deep-whoosh-1.wav",
+  "cuadro": 3455,
+  "desde": 3450,
+  "cuadros": 16
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_3462_boom-1-wav.wav",
+  "cuadro": 3462,
+  "desde": 3460,
+  "cuadros": 17
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_3462_deep-impact.wav",
+  "cuadro": 3462,
+  "desde": 3459,
+  "cuadros": 40
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_3484_boom-1-wav.wav",
+  "cuadro": 3484,
+  "desde": 3482,
+  "cuadros": 26
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_3493_boom-1-wav.wav",
+  "cuadro": 3493,
+  "desde": 3491,
+  "cuadros": 26
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_3502_boom-1-wav.wav",
+  "cuadro": 3502,
+  "desde": 3500,
+  "cuadros": 26
+ },
+ {
+  "archivo": "clips/sfx-externos/sfx-externos_3530_eerie-atmosphere-swoosh.wav",
+  "cuadro": 3530,
+  "desde": 3493,
+  "cuadros": 64
+ }
+]

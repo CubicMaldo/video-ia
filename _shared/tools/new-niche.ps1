@@ -91,7 +91,7 @@ New-Item -ItemType Junction -Path (Join-Path $Suite '.claude\skills') -Target $s
 
 $assets = Join-Path $Shared 'assets'
 $links = @(Get-ChildItem -LiteralPath (Join-Path $assets 'music') -Directory) +
-    @('impacts', 'risers', 'ui', 'whooshes' | ForEach-Object { Get-Item -LiteralPath (Join-Path $assets "sfx\$_") })
+    @('foley', 'impacts', 'memes', 'risers', 'ui', 'whooshes' | ForEach-Object { Get-Item -LiteralPath (Join-Path $assets "sfx\$_") })
 foreach ($dir in $links) {
     $parent = Join-Path $Suite "assets\$($dir.Parent.Name)"
     New-Item -ItemType Directory -Force -Path $parent | Out-Null
@@ -106,6 +106,8 @@ Move-Item -LiteralPath (Join-Path $Suite 'gitignore') -Destination $gitignore
 if (-not (Test-Path -LiteralPath (Join-Path $RepoRoot '.git')) -and (Get-Command git -ErrorAction SilentlyContinue)) {
     git -C $Suite init --quiet
 }
+
+& (Join-Path $PSScriptRoot 'sync-suites.ps1') | Out-Null
 
 Write-Output "Nicho creado: $Suite ($($ignore.Count) skills y $($links.Count) carpetas de audio enlazadas)"
 Write-Output 'Abre un agente en esa carpeta y pidele: "Sigue el Primer arranque de AGENTS.md".'

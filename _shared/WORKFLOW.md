@@ -46,20 +46,21 @@ Decisión del usuario *(2026-12-21 / 2026-12-24 / 2026-12-25)*. El episodio se p
 
 | Sesión | Etapas | Modelo (Claude Code · Antigravity) | Termina cuando |
 | :-- | :-- | :-- | :-- |
-| **Principal**: `<ep>` | 1, 11 y 12, y abrir cada bloque | Opus · Neon | Publicado y documentado |
-| `<ep> · 1 Historia` | 2 | Opus · Neon | Historia aprobada |
-| `<ep> · 2 Storyboard` | 2b y 3 | Opus · Neon | Boceto y lámina aprobados, y una ficha y un archivo por secuencia |
-| `<ep> · 3A Animación <secuencia>`, `3B`… | 4, solo sus planos | Opus · Neon, sin subagentes | Sus planos animados y sin avisos por mirar |
-| `<ep> · 3 Unión` | 4, video completo | Opus · Neon, sin subagentes | Borrador entregado y lista de cambios recibida, o borrador aprobado |
-| `<ep> · 3 Cambios vN` | 4, una lista de cambios | Opus · Neon, sin subagentes | Versión entregada; la aprobada sigue con lámina final y Colab |
-| `<ep> · 4 Sonido` | 5, 6, 7 y 7b, en ese orden, sobre borrador | Opus · Neon | Sonidos y voz aprobados |
+| **Principal**: `<ep>` | 1, 11 y 12, y abrir cada bloque | **Sonnet · Helium** | Publicado y documentado |
+| `<ep> · 1 Historia` | 2 | **Opus · Neon** | Historia aprobada |
+| `<ep> · 2 Storyboard` | 2b y 3 | **Opus · Neon** | Boceto y lámina aprobados, y una ficha y un archivo por secuencia |
+| `<ep> · 3A Animación <secuencia>`, `3B`… | 4, solo sus planos | **Sonnet · Helium**, sin subagentes *(Opus solo si falla 1 intento complejo)* | Sus planos animados y sin avisos por mirar |
+| `<ep> · 3 Unión` | 4, video completo | **Opus · Neon** *(o Sonnet si solo empalma sin rediseño)*, sin subagentes | Borrador entregado y lista de cambios recibida, o borrador aprobado |
+| `<ep> · 3 Cambios vN` | 4, una lista de cambios | **Sonnet · Helium**, sin subagentes | Versión entregada; la aprobada sigue con lámina final y Colab |
+| `<ep> · 3 Render` | vigilar `colab` en paralelo | **Sonnet · Helium** *(o Haiku para conteo/polling)* | Render final descargado y verificado |
+| `<ep> · 4 Sonido` | 5, 6, 7 y 7b, en ese orden, sobre borrador | **Sonnet · Helium** | Sonidos y voz aprobados |
 | `<ep> · 5 Montaje y render` | 8, 9 y 10 | **Sonnet · Helium**, sin subagentes | Exportado |
 
 - **Paridad Claude Code y Antigravity:** solo la principal abre un bloque a la vez, con contexto limpio y **sin worktree** (voz, renders y `.blend`/`.fcproj` no están en git).
   - **Claude Code:** `start_session` (`initiation: "user_asked"`, `context: "fresh"`, `use_worktree: false`). Una subsesión no abre otras.
   - **Antigravity:** `invoke_subagent` con `TypeName: "self"` y `Workspace: "inherit"`, o conversación nueva «Continúa `<ep>`, bloque N» cuando haya varios turnos interactivos de aprobación.
   - **Regla de workspace:** abrir la carpeta de la suite (`agency-video-suite/`, `minecraft-video-suite/`) como workspace para cargar sus `.agents/`, `.mcp.json`, `AGENTS.md` y `CLAUDE.md`.
-- **Misma carpeta, sin worktree:** trabaja **una subsesión a la vez** (única excepción: Colab en segundo plano vigilado por la última sesión de animación mientras `4 Sonido` edita).
+- **Misma carpeta, sin worktree:** trabaja **una subsesión a la vez** (única excepción: Colab en segundo plano, lanzado y vigilado por una sesión corta `<ep> · 3 Render`, mientras `4 Sonido` edita).
 - **Modelo fijo dentro del bloque:** se elige al abrir y no se cambia a mitad (evita reescribir caché). Si en Montaje surge un cambio creativo, se devuelve a su bloque.
 - **Animación por secuencias** *(decisión del usuario, 2026-12-26)*: una secuencia son 3 a 5 planos seguidos que comparten lugar; un Short de 30 s suele tener 2 y uno de 100 s, 3 o 4. Un video de una sola secuencia se anima en una sesión, `<ep> · 3 Animación`, que también entrega el borrador.
   - **Traspaso de Storyboard:** al aprobar la lámina deja la escena construida, un archivo por secuencia, lo compartido en `comun.py` y las piezas nuevas en la librería. En `brief.md`, sección «Para animar», una ficha de ≤ 10 líneas por secuencia: planos y cuadros, qué pasa, cómo empieza y cómo termina cada personaje, y piezas que usa.
@@ -88,7 +89,7 @@ Decisión del usuario *(2026-12-21 / 2026-12-24 / 2026-12-25)*. El episodio se p
 
 ## Qué lee cada bloque
 
-Lo creativo se lee entero; el código se consulta por partes (lista de funciones primero). **No leas módulos de otros bloques ni `POSTMORTEMS.md` durante producción.**
+Lo creativo se lee entero; el código se consulta por partes (lista de funciones primero, **prohibido `cat` de múltiples archivos o salidas > 20 KB**). Las imágenes de revisión se leen como **JPEG `q=82`, máx. `1280 px`** (recorte `.png` solo para defectos finos); tandas de > 6–8 imágenes o revisión de MP4 van en Antigravity. **No leas módulos de otros bloques ni `POSTMORTEMS.md` durante producción.**
 
 | Bloque | Entero | Solo la parte que toque |
 | :-- | :-- | :-- |

@@ -27,6 +27,7 @@ EYES = {
     "golpe": {3: ".l....l.", 4: "sslsslss", 5: ".l....l."},
     "aburrido": {3: ".ll..ll."},
     "asombro": {2: ".bb..bb.", 3: ".ww..ww.", 4: ".wp..pw."},
+    "un_ojo": {4: ".wp..ll."},
 }
 
 

@@ -16,7 +16,7 @@ Marcar solo cuando el usuario apruebe, con la fecha.
 - [x] Montaje en FilmCraft, 2026-12-25
 - [x] Render final limpio, en lugar del borrador, 2026-12-25
 - [x] Exportar, 2026-12-25: `exports/ep04-sift_youtube.mp4`
-- [ ] Publicado (fecha, título y enlace)
+- [x] Publicado: 2026-12-25 (según `retention-tracker.csv`; falta título usado y enlace)
 
 ## Datos
 

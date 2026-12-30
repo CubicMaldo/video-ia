@@ -9,5 +9,8 @@
   "runTempo": false,
   "tempoTail": 1.2,
   "tempoMinMedianPct": 6.0,
-  "tempoMaxQuietPct": 25.0
+  "tempoMaxQuietPct": 25.0,
+  "minAvgLuma": 65.0,
+  "maxDarkRunSec": 25,
+  "darkLumaThreshold": 60.0
 }

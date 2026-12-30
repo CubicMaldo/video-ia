@@ -4,11 +4,12 @@ Uso: python ../_shared/tools/montaje.py episodes/<ep>   ->   episodes/<ep>/edit/
 Se repite en cada etapa: la primera vez crea el proyecto y después solo rellena las pistas vacías. Lo que ya tiene clips no se toca,
 y lo nuevo se coloca según los cortes que el usuario haya hecho en Render y Voz. Para rehacer una pista, vaciarla en FilmCraft,
 guardar y repetir. La voz puede llegar la última: se añade su pista y los sonidos ya puestos bajan donde se habla. Antes de escribir deja una copia en edit/_backups. El proyecto tiene que estar guardado y se vuelve a abrir al terminar.
+Con --tramo 2263-2585 (varios, con comas) cambia solo los sonidos cuyo golpe cae en esos cuadros del video; el resto del timeline no se toca (ver TRAMO en sfx_mix.py).
 Entrada en episodes/<ep>/edit/:
   montaje.json     video (el borrador limpio y, al final, el render con el mismo nombre), voz (sin ella, quitar voz, palabras y frases), palabras, sonidos, fps, cuadros, tamano, `frases`: [segundo en la toma, segundo en el video] y opcional `broll` ("broll.json" o lista)
                    sonidos: {"pista": "capa.json"} de sfx_mix.py (un clip por sonido) o {"pista": "musica.wav"} (un clip seguido)
   broll.json       opcional; clips de B-roll anclados por `at` o `startSec` (ver broll.py) en pista V2 sin audio
-  rotulos.json     opcional; [[primer cuadro, último, "imagen.png"], ...] del tamaño del video, en la pista Rótulos
+  rotulos.json     opcional; [[primer cuadro, último, "imagen.png"], ...] del tamaño del video, en la pista Rótulos; los que coinciden en el tiempo, en Rótulos 2
   subtitulos.txt   opcional; un golpe por línea con el texto del guion; `!` = remate; `@296 ` = altura en px
 Estilo de los subtítulos en <suite>/assets/subtitulos.json, uno por canal. Ejemplo: minecraft-video-suite.
 """
@@ -20,6 +21,7 @@ from fontTools.ttLib import TTFont
 
 from broll import check_overlaps, load_broll, resolve_broll_item
 from paths import load_suite_config, resolve_artcraft
+from sfx_mix import tramos
 
 CLI = resolve_artcraft("FilmCraft", cli=True)
 FONT_DIRS = [Path(os.environ["LOCALAPPDATA"]) / "Microsoft/Windows/Fonts", Path(os.environ["WINDIR"]) / "Fonts"]
@@ -218,7 +220,56 @@ def lanes(sounds):
     return rows
 
 
-def main(ep):
+def redo(project, name, path, tracks, pieces, total, level, tramo, look_at):
+    """Cambia en el timeline los sonidos de una capa cuyo golpe cae en `tramo` por los que hay ahora en su json; los demás clips no se mueven."""
+    hit = lambda f: any(a <= f <= b for a, b in tramo)
+    inside = lambda file: hit(int(re.match(re.escape(path.stem) + r"_(\d{4})_", file)[1]))
+    of_layer = lambda file: re.match(re.escape(path.stem) + r"_\d{4}_", file)
+    mine = [t for n, t in tracks.items() if re.fullmatch(re.escape(name) + r"( \d+)?", n)]
+    assert not any(c["name"] == name for t in mine for c in t["items"]), f"los sonidos de {name} están anidados: deshacer el anidado en FilmCraft antes de rehacer un tramo"
+    old = [c["clip"] for t in mine for c in t["items"] if of_layer(c["name"]) and inside(c["name"])]
+    if old:
+        cli(project, [("timeline.delete", {"clips": old, "ripple": False})])
+    gone = [i for file, i in items(project).items() if of_layer(file) and inside(file)]
+    if gone:
+        cli(project, [("project.delete", {"items": gone})])
+    new = moved([c for c in json.loads(path.read_text(encoding="utf-8")) if hit(c["cuadro"])], pieces, total)
+    now = {t["id"]: t for t in look_at()["audio"]}
+    busy = [[(c["startFrame"], c["endFrame"]) for c in now[t["id"]]["items"]] for t in mine]
+    rows = [[] for _ in mine]
+    for s in new:
+        k = next((k for k, b in enumerate(busy) if all(s[1] + s[3] <= x or y <= s[1] for x, y in b)), None)
+        if k is None:
+            k = len(busy)
+            busy.append([])
+            rows.append([])
+        busy[k].append((s[1], s[1] + s[3]))
+        rows[k].append(s)
+    if len(rows) > len(mine):
+        cli(project, [("sequence.addTracks", {"video": 0, "audio": len(rows) - len(mine)})])
+        extra = look_at()["audio"][len(mine) - len(rows):]
+        cli(project, [("timeline.setTrack", {"track": t["id"], "name": f"{name} {k}"}) for k, t in enumerate(extra, len(mine) + 1)])
+        mine += extra
+    root = json.loads(cli(project, None, "inspect", "project"))["root"]["children"]
+    where = next(({"bin": c["id"]} for c in root if c["name"] == name and "item" not in c), {})
+    cli(project, [("file.import", {"paths": [(project.parent / s[0]).as_posix() for s in new], **where})])
+    found = items(project)
+    cli(project, [("timeline.place", {"item": found[Path(f).name], "track": t["id"], "frame": at, "sourceIn": {"frame": src}, "duration": {"frame": n}}) for t, row in zip(mine, rows) for f, at, src, n, _ in row])
+    got = {c["name"]: c for t in look_at()["audio"] for c in t["items"]}
+    assert all((got[Path(f).name]["startFrame"], got[Path(f).name]["durationFrames"]) == (at, n) for f, at, _, n, _ in new), f"FilmCraft colocó los sonidos de {name} en otro sitio"
+    steps = [("clip.audioGain", {"clips": [got[Path(x[0]).name]["clip"]], "mode": "set", "db": round(level(x[4]), 1)}) for x in new if level(x[4])]
+    if steps:
+        cli(project, steps)
+    return f"{name}: {len(old)} clips fuera y {len(new)} puestos en {", ".join(f"{a}-{b}" for a, b in tramo)}"
+
+
+def label_tracks(labels, fps):
+    """Rótulos por pista: los que coinciden en el tiempo (corazones y un texto) van en «Rótulos 2», «Rótulos 3»…"""
+    rows = lanes([(f, a - 1, 0, b - a + 1) for a, b, f in sorted(labels)])
+    return {"Rótulos" if k == 1 else f"Rótulos {k}": [{"id": f"rotulo-{k}-{i}", "file": f, "startSec": at / fps, "dur": n / fps, "fit": "none", "license": "propio"} for i, (f, at, _, n) in enumerate(row, 1)] for k, row in enumerate(rows, 1)}
+
+
+def main(ep, tramo=None):
     ep = Path(ep).resolve()
     edit = ep / "edit"
     cfg = json.loads((edit / "montaje.json").read_text(encoding="utf-8-sig"))
@@ -239,7 +290,7 @@ def main(ep):
     broll_src = load_broll(edit / broll_raw) if isinstance(broll_raw, str) else (broll_raw or [])
     labels = edit / "rotulos.json"
     labels = json.loads(labels.read_text(encoding="utf-8")) if labels.exists() else []
-    images = {"B-roll": broll_src, "Rótulos": [{"id": f"rotulo-{k}", "file": f, "startSec": (a - 1) / fps, "dur": (b - a + 1) / fps, "fit": "none", "license": "propio"} for k, (a, b, f) in enumerate(labels, 1)]}
+    images = {"B-roll": broll_src} | label_tracks(labels, fps)
     T = lambda f: f * TICKS // fps
     look_at = lambda: json.loads(cli(out, None, "inspect", "sequence"))
     done = []
@@ -329,6 +380,9 @@ def main(ep):
         mine = [t for n, t in tracks.items() if re.fullmatch(re.escape(name) + r"( \d+)?", n)]
         loose = path.suffix == ".json"
         placed = [c for t in mine for c in t["items"]]
+        if tramo and placed:
+            done.append(redo(out, name, path, tracks, pieces, total, level, tramo, look_at))
+            continue
         if placed and late:
             lead = {Path(c["archivo"]).name: c["cuadro"] - 1 - c["desde"] for c in json.loads(path.read_text(encoding="utf-8"))} if loose else {}
             hits = [(c, level(c["startFrame"] - round(c["sourceIn"] * fps / TICKS) + lead[c["name"]])) for c in placed if c["name"] in lead]
@@ -366,6 +420,6 @@ def main(ep):
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     try:
-        main(sys.argv[1])
+        main(sys.argv[1], tramos(sys.argv[3]) if sys.argv[2:3] == ["--tramo"] else None)
     except AssertionError as e:
         sys.exit(f"No se armó el montaje: {e}")

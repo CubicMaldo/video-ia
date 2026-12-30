@@ -2,7 +2,7 @@
 
 Guía de arranque para `video-edit-blueprint`. **Los números son rangos iniciales orientativos**: si `references/` del proyecto ya tiene mediciones reales (p. ej. `references/speedsilver-sword4000-style.md`), **las referencias del proyecto siempre ganan**.
 
-> **Nota sobre música y SFX:** las categorías citadas corresponden a carpetas reales en `_shared/assets/music/` (`ambient`, `cinematic`, `corporate`, `documentary`, `epic`, `instrumental`, `lofi`, `story`, `tension`) y `_shared/assets/sfx/` (`impacts`, `risers`, `ui`, `whooshes`, más subcarpetas propias de cada suite).
+> **Nota sobre música y SFX:** las categorías citadas corresponden a carpetas reales en `_shared/assets/music/` (`ambient`, `cinematic`, `comedy`, `corporate`, `documentary`, `energetic`, `epic`, `instrumental`, `lofi`, `sad`, `stealth`, `story`, `tension`) y `_shared/assets/sfx/` (`impacts`, `risers`, `ui`, `whooshes`, más subcarpetas propias de cada suite).
 
 | Nicho / Formato | Eje Autenticidad ↔ Entretenimiento (1=auth, 10=estímulo) | Cadencia orientativa (Hook / Cuerpo / Clímax) | Balance visual sugerido | Pausas y captions | Audio y dinámicas | Errores que matan retención |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |

@@ -158,6 +158,10 @@ def gira(p, eje, grados, c=.5):
     return q
 
 
+PLANA = {(0, -1, 0): lambda x, y, z: (x, 1 - z), (0, 1, 0): lambda x, y, z: (x, z), (0, 0, -1): lambda x, y, z: (1 - x, 1 - y),
+         (0, 0, 1): lambda x, y, z: (x, 1 - y), (-1, 0, 0): lambda x, y, z: (z, 1 - y), (1, 0, 0): lambda x, y, z: (1 - z, 1 - y)}
+
+
 def caras(ref):
     """Caras de un modelo aplicado: [(4 puntos, 4 uv, textura, dirección que la tapa o None, tinte)]."""
     out, (el, tx) = [], modelo(ref["model"])
@@ -180,10 +184,12 @@ def caras(ref):
             uv = [(u[0], u[1]), (u[0], u[3]), (u[2], u[3]), (u[2], u[1])]
             k = f.get("rotation", 0) // 90
             uv = uv[k:] + uv[:k]
-            d = np.array(CARAS[f["cullface"]] if f.get("cullface") in CARAS else (0, 0, 0), float)
+            d, mira, P0 = np.array(CARAS[f["cullface"]] if f.get("cullface") in CARAS else (0, 0, 0), float), np.array(CARAS[lado], float), P
             for eje, g in (("x", -ref.get("x", 0)), ("y", -ref.get("y", 0))):
                 if g:
-                    P, d = gira(P, eje, g), gira(d, eje, g, 0)
+                    P, d, mira = gira(P, eje, g), gira(d, eje, g, 0), gira(mira, eje, g, 0)
+            if ref.get("uvlock") and not r and np.allclose(uv, [[16 * v for v in PLANA[CARAS[lado]](*q)] for q in P0]):
+                uv = [tuple(16 * v for v in PLANA[tuple(int(round(v)) for v in mira)](*q)) for q in P]
             t = f["texture"]
             while t.startswith("#"):
                 t = tx.get(t[1:], "minecraft:block/stone")
@@ -372,4 +378,8 @@ if __name__ == "__main__":
         cama = {(0, 0, -1): "minecraft:yellow_bed[facing=north,part=head]", (0, 0, 0): "minecraft:yellow_bed[facing=north,part=foot]"}
         V = malla(_celdas(cama), (0, 0, 0))[0]
         assert len(V) == 30, f"la cama completa tiene 30 caras, no {len(V)}"
+        for giro in ({}, dict(y=90), dict(y=180), dict(x=180, y=270)):
+            for P, uv, *_ in caras(dict(model="minecraft:block/oak_stairs", uvlock=True, **giro)):
+                if np.ptp(P[:, 1]) < .01:
+                    assert np.allclose([u for u, _ in uv], P[:, 0]), f"escalera girada {giro}: la textura de arriba debe seguir al mundo, no al bloque"
         print("bien")

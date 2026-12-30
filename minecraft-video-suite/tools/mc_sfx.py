@@ -16,6 +16,8 @@ from sfx_mix import World
 
 HIT, SWISH = "impacts/hits/", "whooshes/swoosh/"
 CELL = .22
+# El usuario no quiere volver a oírlos (2026-12-27); ep04-sift ya estaba aprobado con uno.
+VETADOS, YA_APROBADOS = {"entity.player.breath"}, {"ep04-sift"}
 MODS = {"the_sift": os.path.expanduser("~/Downloads/mielon-s-the-sift-2.0.6-mc26.3-fabric.jar")}
 HIERRO, CRUJE = "block.iron.hit", "item.armor.equip_iron"
 STAFF = "whooshes/whoosh/swinging-staff-whoosh-low-"
@@ -103,6 +105,8 @@ class Minecraft(Receta, World):
     find = found
 
     def render(self):
+        bad = [(c["f"], c["event"]) for c in self.cues if c["event"] in VETADOS]
+        assert not bad or os.path.basename(os.path.dirname(self.here)) in YA_APROBADOS, f"sonidos vetados por el usuario: {bad}"
         real = {ev: self.mod(ev) for ev in {c["event"] for c in self.cues}}
         for c in self.cues:
             c["event"] = real[c["event"]]

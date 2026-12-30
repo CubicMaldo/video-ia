@@ -85,6 +85,13 @@ class TestMontajeCore(unittest.TestCase):
         self.assertEqual([x[0] for x in rows[0]], ["a.wav", "c.wav"])
         self.assertEqual([x[0] for x in rows[1]], ["b.wav"])
 
+    def test_label_tracks(self):
+        """Los corazones y un texto a la vez van en pistas distintas."""
+        rows = montaje.label_tracks([[1, 20, "a.png"], [1, 83, "b.png"], [21, 33, "c.png"]], fps=30)
+        self.assertEqual({k: [x["file"] for x in v] for k, v in rows.items()}, {"Rótulos": ["a.png", "c.png"], "Rótulos 2": ["b.png"]})
+        self.assertAlmostEqual(rows["Rótulos"][1]["startSec"], 20 / 30)
+        self.assertEqual(montaje.label_tracks([], fps=30), {})
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -18,11 +18,14 @@ Módulo del [flujo común](../WORKFLOW.md). Léelo solo en la **sesión principa
 - Cada video se evalúa por separado contra su mismo tema: un video flojo no condena al siguiente, y mantener el nicho ayuda a que espectadores recientes vuelvan a verlo.
 - No borrar ni resubir un video por bajas vistas en la primera hora (puede estar en revisión automática); revisar primero *Estado de la cuenta*, banner de *No elegible para Para Ti* y fuente de tráfico (*Para Ti* vs. *Perfil*).
 
-## Reporte post-publicación (16–24 h) y métricas madre
+## Reporte post-publicación (16–24 h y día 7) y métricas madre
+- Al publicar, anotar en el tracker el título, la portada y el CTA usados (`title`, `cover`, `cta`).
+- Repetir la lectura al **día 7** y actualizar la fila.
+- La mediana y `hit_ratio` se calculan con **vistas interesadas** (`engaged_views`): desde el 24-ago-2026 las vistas públicas cuentan desde el primer cuadro ([YouTube Blog, 19-ago-2026](https://blog.youtube/inside-youtube/engaged-views-youtube-explained/)). Las filas sin ese dato se calcularon con vistas públicas; no mezclar las dos.
 - Consultar Ask Studio pidiendo solo números reales (vistas, interesadas, se quedaron vs. deslizaron, duración promedio, `%` reproducido, interacción `%`, fuentes, dispositivos y cuello de botella) y guardarlos en `episodes/retention-tracker.csv` junto con **`craft_check`** (si idea, packaging, intro y ritmo mejoraron frente al episodio anterior — en los primeros 10–20 videos, medir progreso de habilidad, no solo vistas) y **1 único experimento** (`next_experiment`) para el siguiente episodio.
 - **Diagnóstico real de las 2 métricas madre:**
   - **`viewed_vs_swiped_pct`** evalúa el frame `0–1 s` sin sonido (un gag/valor que no se entiende al instante cae aunque luego retenga bien).
   - **`avd_pct`** evalúa premisa `≤ 5 s`, ritmo y corte seco.
-  - *(Referencia propia medida: `test-1.0-mc` `40 s` → `67,8%` / `67%`, `ep02` `31 s` → `69,4%` / **`79%`**, `ep03` `12 s` → `45,7%` / `102%`, `ep04-sift` `105 s` → **`82,7%`** / `61%`.)*
-- Medir contra la **mediana de vistas de los últimos 20 Shorts** (hit = ≥ 3× la mediana), registrar tiempo visto en segundos (`avd_sec`) y revisar conversión de espectadores nuevos a ocasionales/habituales en Studio. Cuando un episodio pega, hacer los **siguientes 5** con el mismo formato y un giro nuevo sin bajar la calidad. No descartar un formato antes de 10 Shorts; si en 20–30 no hay hit real, cambiar la idea/formato. Para diagnosticar techos (`0` / `1K` / `10K` / `30K`), usar `script-track`.
+  - *(Referencia propia medida: `test-1.0-mc` `40 s` → `67,8%` / `67%`, `ep02` `31 s` → `69,4%` / **`79%`**, `ep03` `12 s` → `45,7%` / `102%`, `ep04-sift` `105 s` → **`87,3%`** / `74%`.)*
+- Medir contra la **mediana de vistas interesadas de los últimos 20 Shorts** (hit = ≥ 3× la mediana), registrar tiempo visto en segundos (`avd_sec`) y revisar conversión de espectadores nuevos a ocasionales/habituales en Studio. Cuando un episodio pega, hacer los **siguientes 5** con el mismo formato y un giro nuevo sin bajar la calidad. No descartar un formato antes de 10 Shorts; si en 20–30 no hay hit real, cambiar la idea/formato. Para diagnosticar techos (`0` / `1K` / `10K` / `30K`), usar `script-track`.
 - Cerrar etapa 12 con `powershell -ExecutionPolicy Bypass -File ..\_shared\tools\close-episode.ps1 -EpisodeDir episodes\<ep>`.

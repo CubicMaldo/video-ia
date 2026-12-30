@@ -8,6 +8,7 @@ En episodes/<ep>/edit/sfx_mundo.py:
     m.render()
 render() deja dos cosas: <capa>.json con un WAV por sonido en edit/clips/ (lo que montaje.py pone suelto en el timeline)
 y <capa>.wav con la mezcla, solo para comparar.
+Para rehacer un tramo sin tocar los demás clips: TRAMO=2263-2585 en el entorno al correr la capa, y después montaje.py --tramo 2263-2585. Varios, con comas: 600-600,2263-2585.
 External toma los sonidos de _shared/assets/sfx (sfx-find.mjs --free) y falla si alguno no es de uso libre.
 Para proyectos HyperFrames se usa motion/cues.json con sfx-cues.mjs, no esto.
 Ejemplo completo: minecraft-video-suite/episodes/test-1.0-mc/edit.
@@ -57,8 +58,14 @@ def write(x, out):
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f64le", "-ar", str(SR), "-ac", "2", "-i", "-", "-af", "aresample=192000,alimiter=limit=0.75:level=false:latency=true,aresample=48000", "-c:a", "pcm_s24le", out], input=x.tobytes(), check=True)
 
 
-def split(sounds, out, fps):
-    """Un WAV por sonido, alineado a cuadro entero, y <capa>.json: archivo, cuadro del golpe y cuadro (desde 0) donde empieza el archivo."""
+def tramos(text):
+    """«600-600,2263-2585» -> [(600, 600), (2263, 2585)]"""
+    return [tuple(map(int, t.split("-"))) for t in text.split(",")]
+
+
+def split(sounds, out, fps, tramo=None):
+    """Un WAV por sonido, alineado a cuadro entero, y <capa>.json: archivo, cuadro del golpe y cuadro (desde 0) donde empieza el archivo.
+    Con `tramo` = [(primero, último), …] solo escribe los sonidos cuyo golpe cae ahí y conserva los demás clips del <capa>.json anterior."""
     base, layer = os.path.dirname(out), os.path.splitext(os.path.basename(out))[0]
     os.makedirs(f"{base}/clips/{layer}", exist_ok=True)
     step, seen, files = SR // fps, {}, []
@@ -67,6 +74,13 @@ def split(sounds, out, fps):
         name = f"{c['f']:04}_{event}"
         seen[name] = seen.get(name, 0) + 1
         files.append(f"clips/{layer}/{layer}_{name}{'_' + str(seen[name]) if seen[name] > 1 else ''}.wav")
+
+    kept, todo = [], list(zip(sounds, files))
+    if tramo:
+        inside = lambda f: any(a <= f <= b for a, b in tramo)
+        with open(f"{base}/{layer}.json", encoding="utf-8") as f:
+            kept = [i for i in json.load(f) if not inside(i["cuadro"]) and i["archivo"] in files]
+        todo = [(s, f) for s, f in todo if inside(s[0]["f"])]
 
     def clip(sound, file):
         c, st, i = sound
@@ -82,7 +96,7 @@ def split(sounds, out, fps):
         return {"archivo": file, "cuadro": c["f"], "desde": first, "cuadros": n}
 
     with ThreadPoolExecutor(HILOS) as pool:
-        items = list(pool.map(clip, sounds, files))
+        items = sorted(kept + list(pool.map(clip, *zip(*todo))), key=lambda i: i["cuadro"])
     with open(f"{base}/{layer}.json", "w", encoding="utf-8") as f:
         json.dump(items, f, ensure_ascii=False, indent=1)
 
@@ -131,7 +145,8 @@ def render(cues, find, out, fps, frames):
     mix = (dry + room(wet)[:len(wet)])[:total]
     mix[-int(.004 * SR):] *= np.linspace(1, 0, int(.004 * SR))[:, None]
     write(mix, out)
-    split(sounds, out, fps)
+    tramo = os.environ.get("TRAMO")
+    split(sounds, out, fps, tramos(tramo) if tramo else None)
     print(len(cues), "sonidos de", len(bank), "eventos")
 
 

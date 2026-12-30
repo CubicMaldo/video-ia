@@ -1,0 +1,10422 @@
+{
+ "version": 1,
+ "duration": 605.019,
+ "source": {
+  "asr": "parakeet-ultra",
+  "device": "NVIDIA GeForce RTX 2050",
+  "language": "en",
+  "mode": "libre",
+  "times": "parakeet-ultra"
+ },
+ "words": [
+  {
+   "id": "w_0001",
+   "text": "Please",
+   "start": 0.64,
+   "end": 1.12,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0002",
+   "text": "don't",
+   "start": 1.12,
+   "end": 1.44,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0003",
+   "text": "get",
+   "start": 1.44,
+   "end": 1.76,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0004",
+   "text": "me.",
+   "start": 1.76,
+   "end": 2.56,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0005",
+   "text": "Please",
+   "start": 2.56,
+   "end": 2.96,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0006",
+   "text": "don't",
+   "start": 2.96,
+   "end": 3.2,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0007",
+   "text": "get",
+   "start": 3.2,
+   "end": 3.36,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0008",
+   "text": "me.",
+   "start": 3.6,
+   "end": 4.08,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0009",
+   "text": "Please",
+   "start": 4.08,
+   "end": 4.48,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0010",
+   "text": "don't",
+   "start": 4.48,
+   "end": 4.64,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0011",
+   "text": "get",
+   "start": 4.64,
+   "end": 4.72,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0012",
+   "text": "me.",
+   "start": 4.8,
+   "end": 5.04,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0013",
+   "text": "Please",
+   "start": 5.04,
+   "end": 5.2,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0014",
+   "text": "don't",
+   "start": 5.2,
+   "end": 5.36,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0015",
+   "text": "get",
+   "start": 5.36,
+   "end": 5.44,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0016",
+   "text": "me.",
+   "start": 5.52,
+   "end": 5.68,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0017",
+   "text": "Please",
+   "start": 5.68,
+   "end": 5.92,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0018",
+   "text": "don't",
+   "start": 5.92,
+   "end": 6.08,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0019",
+   "text": "get",
+   "start": 6.08,
+   "end": 6.16,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0020",
+   "text": "me.",
+   "start": 6.16,
+   "end": 6.4,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0021",
+   "text": "Please",
+   "start": 6.4,
+   "end": 6.56,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0022",
+   "text": "don't",
+   "start": 6.64,
+   "end": 6.8,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0023",
+   "text": "get",
+   "start": 6.8,
+   "end": 6.96,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0024",
+   "text": "me.",
+   "start": 7.2,
+   "end": 8.72,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0025",
+   "text": "Ooh.",
+   "start": 8.72,
+   "end": 13.2,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0026",
+   "text": "Hey.",
+   "start": 13.2,
+   "end": 14.24,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0027",
+   "text": "Hello",
+   "start": 14.24,
+   "end": 14.8,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0028",
+   "text": "everyone.",
+   "start": 14.96,
+   "end": 15.84,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0029",
+   "text": "I",
+   "start": 15.84,
+   "end": 16.16,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0030",
+   "text": "just",
+   "start": 16.16,
+   "end": 16.4,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0031",
+   "text": "got",
+   "start": 16.4,
+   "end": 16.64,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0032",
+   "text": "early",
+   "start": 16.64,
+   "end": 17.04,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0033",
+   "text": "access",
+   "start": 17.04,
+   "end": 17.36,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0034",
+   "text": "to",
+   "start": 17.36,
+   "end": 17.52,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0035",
+   "text": "a",
+   "start": 17.52,
+   "end": 17.76,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0036",
+   "text": "horror",
+   "start": 17.76,
+   "end": 18.08,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0037",
+   "text": "mod,",
+   "start": 18.08,
+   "end": 18.4,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0038",
+   "text": "a",
+   "start": 18.4,
+   "end": 18.48,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0039",
+   "text": "horror",
+   "start": 18.48,
+   "end": 18.8,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0040",
+   "text": "Minecraft",
+   "start": 18.8,
+   "end": 19.2,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0041",
+   "text": "mod,",
+   "start": 19.2,
+   "end": 19.44,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0042",
+   "text": "a",
+   "start": 19.44,
+   "end": 19.6,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0043",
+   "text": "a",
+   "start": 19.6,
+   "end": 19.76,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0044",
+   "text": "Minecraft",
+   "start": 19.76,
+   "end": 20.16,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0045",
+   "text": "a",
+   "start": 20.32,
+   "end": 20.4,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0046",
+   "text": "my",
+   "start": 20.4,
+   "end": 20.48,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0047",
+   "text": "a",
+   "start": 20.72,
+   "end": 20.88,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0048",
+   "text": "strap",
+   "start": 21.04,
+   "end": 21.6,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0049",
+   "text": "me",
+   "start": 21.6,
+   "end": 21.92,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0050",
+   "text": "down",
+   "start": 21.92,
+   "end": 22.24,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0051",
+   "text": "into",
+   "start": 22.24,
+   "end": 22.56,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0052",
+   "text": "a",
+   "start": 22.64,
+   "end": 22.88,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0053",
+   "text": "chair",
+   "start": 22.88,
+   "end": 23.44,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0054",
+   "text": "in",
+   "start": 23.44,
+   "end": 23.68,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0055",
+   "text": "a",
+   "start": 23.68,
+   "end": 23.92,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0056",
+   "text": "sixth",
+   "start": 23.92,
+   "end": 24.32,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0057",
+   "text": "grade",
+   "start": 24.32,
+   "end": 24.56,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0058",
+   "text": "class",
+   "start": 24.56,
+   "end": 24.88,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0059",
+   "text": "and",
+   "start": 24.88,
+   "end": 25.12,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0060",
+   "text": "have",
+   "start": 25.12,
+   "end": 25.28,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0061",
+   "text": "me",
+   "start": 25.28,
+   "end": 25.44,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0062",
+   "text": "learn",
+   "start": 25.44,
+   "end": 25.76,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0063",
+   "text": "English",
+   "start": 25.76,
+   "end": 26.4,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0064",
+   "text": "right",
+   "start": 26.4,
+   "end": 26.56,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0065",
+   "text": "away",
+   "start": 26.56,
+   "end": 26.96,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0066",
+   "text": "because",
+   "start": 27.2,
+   "end": 27.52,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0067",
+   "text": "this",
+   "start": 27.52,
+   "end": 27.68,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0068",
+   "text": "is",
+   "start": 27.68,
+   "end": 27.92,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0069",
+   "text": "ridiculous.",
+   "start": 27.92,
+   "end": 28.88,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0070",
+   "text": "Okay,",
+   "start": 29.16,
+   "end": 29.8,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0071",
+   "text": "I",
+   "start": 29.8,
+   "end": 30.12,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0072",
+   "text": "got",
+   "start": 30.12,
+   "end": 30.44,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0073",
+   "text": "this",
+   "start": 30.44,
+   "end": 30.76,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0074",
+   "text": "early",
+   "start": 30.76,
+   "end": 31.16,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0075",
+   "text": "access",
+   "start": 31.16,
+   "end": 31.56,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0076",
+   "text": "to",
+   "start": 31.56,
+   "end": 31.64,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0077",
+   "text": "this",
+   "start": 31.64,
+   "end": 31.88,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0078",
+   "text": "horror",
+   "start": 31.88,
+   "end": 32.28,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0079",
+   "text": "mod",
+   "start": 32.28,
+   "end": 32.52,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0080",
+   "text": "called",
+   "start": 32.52,
+   "end": 32.92,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0081",
+   "text": "Submerged.",
+   "start": 32.92,
+   "end": 33.96,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0082",
+   "text": "It's",
+   "start": 33.96,
+   "end": 34.28,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0083",
+   "text": "made",
+   "start": 34.28,
+   "end": 34.52,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0084",
+   "text": "by",
+   "start": 34.52,
+   "end": 34.68,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0085",
+   "text": "the",
+   "start": 34.68,
+   "end": 34.76,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0086",
+   "text": "same",
+   "start": 34.76,
+   "end": 35.0,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0087",
+   "text": "person",
+   "start": 35.0,
+   "end": 35.24,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0088",
+   "text": "who",
+   "start": 35.24,
+   "end": 35.4,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0089",
+   "text": "made",
+   "start": 35.4,
+   "end": 35.56,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0090",
+   "text": "the",
+   "start": 35.56,
+   "end": 35.72,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0091",
+   "text": "lowlands.",
+   "start": 35.72,
+   "end": 36.68,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0092",
+   "text": "So",
+   "start": 36.68,
+   "end": 36.92,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0093",
+   "text": "I",
+   "start": 37.24,
+   "end": 37.56,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0094",
+   "text": "will",
+   "start": 37.88,
+   "end": 38.2,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0095",
+   "text": "be",
+   "start": 38.2,
+   "end": 38.52,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0096",
+   "text": "going",
+   "start": 38.52,
+   "end": 38.84,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0097",
+   "text": "right",
+   "start": 39.16,
+   "end": 39.48,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0098",
+   "text": "into",
+   "start": 39.72,
+   "end": 40.04,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0099",
+   "text": "this.",
+   "start": 40.04,
+   "end": 40.36,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0100",
+   "text": "Honestly,",
+   "start": 40.36,
+   "end": 40.92,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0101",
+   "text": "I'm",
+   "start": 40.92,
+   "end": 41.08,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0102",
+   "text": "not",
+   "start": 41.08,
+   "end": 41.24,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0103",
+   "text": "even",
+   "start": 41.24,
+   "end": 41.32,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0104",
+   "text": "gonna",
+   "start": 41.32,
+   "end": 41.48,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0105",
+   "text": "waste",
+   "start": 41.48,
+   "end": 41.64,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0106",
+   "text": "any",
+   "start": 41.64,
+   "end": 41.8,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0107",
+   "text": "more",
+   "start": 41.8,
+   "end": 41.88,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0108",
+   "text": "time.",
+   "start": 41.88,
+   "end": 42.04,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0109",
+   "text": "I'm",
+   "start": 42.04,
+   "end": 42.2,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0110",
+   "text": "not",
+   "start": 42.2,
+   "end": 42.36,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0111",
+   "text": "even",
+   "start": 42.36,
+   "end": 42.44,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0112",
+   "text": "gonna",
+   "start": 42.44,
+   "end": 42.6,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0113",
+   "text": "waste",
+   "start": 42.6,
+   "end": 42.76,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0114",
+   "text": "any",
+   "start": 42.76,
+   "end": 42.84,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0115",
+   "text": "more",
+   "start": 42.84,
+   "end": 42.92,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0116",
+   "text": "time.",
+   "start": 42.92,
+   "end": 43.08,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0117",
+   "text": "I'm",
+   "start": 43.08,
+   "end": 43.24,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0118",
+   "text": "just",
+   "start": 43.24,
+   "end": 43.32,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0119",
+   "text": "gonna",
+   "start": 43.32,
+   "end": 43.48,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0120",
+   "text": "play",
+   "start": 43.48,
+   "end": 43.56,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0121",
+   "text": "it.",
+   "start": 43.56,
+   "end": 43.72,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0122",
+   "text": "I",
+   "start": 43.72,
+   "end": 43.8,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0123",
+   "text": "added",
+   "start": 43.8,
+   "end": 44.12,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0124",
+   "text": "a",
+   "start": 44.12,
+   "end": 44.2,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0125",
+   "text": "bunch",
+   "start": 44.2,
+   "end": 44.36,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0126",
+   "text": "of",
+   "start": 44.36,
+   "end": 44.44,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0127",
+   "text": "other",
+   "start": 44.44,
+   "end": 44.6,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0128",
+   "text": "stuff,",
+   "start": 44.6,
+   "end": 44.76,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0129",
+   "text": "so",
+   "start": 44.76,
+   "end": 45.0,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0130",
+   "text": "if",
+   "start": 45.0,
+   "end": 45.08,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0131",
+   "text": "it",
+   "start": 45.08,
+   "end": 45.24,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0132",
+   "text": "breaks,",
+   "start": 45.24,
+   "end": 45.64,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0133",
+   "text": "that's",
+   "start": 45.64,
+   "end": 45.96,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0134",
+   "text": "on",
+   "start": 45.96,
+   "end": 46.2,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0135",
+   "text": "me.",
+   "start": 46.2,
+   "end": 46.44,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0136",
+   "text": "That's",
+   "start": 46.44,
+   "end": 46.84,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0137",
+   "text": "my",
+   "start": 46.84,
+   "end": 47.08,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0138",
+   "text": "fault.",
+   "start": 47.08,
+   "end": 47.96,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0139",
+   "text": "But",
+   "start": 47.96,
+   "end": 48.2,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0140",
+   "text": "I'm",
+   "start": 48.36,
+   "end": 48.6,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0141",
+   "text": "gonna",
+   "start": 48.6,
+   "end": 48.92,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0142",
+   "text": "hit",
+   "start": 48.92,
+   "end": 49.16,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0143",
+   "text": "play.",
+   "start": 49.16,
+   "end": 53.0,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0144",
+   "text": "Ooh.",
+   "start": 53.0,
+   "end": 55.72,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0145",
+   "text": "That's",
+   "start": 55.76,
+   "end": 56.24,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0146",
+   "text": "that's",
+   "start": 56.32,
+   "end": 56.72,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0147",
+   "text": "crazy,",
+   "start": 56.72,
+   "end": 57.28,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0148",
+   "text": "dude.",
+   "start": 57.28,
+   "end": 60.24,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0149",
+   "text": "If",
+   "start": 60.24,
+   "end": 60.56,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0150",
+   "text": "it",
+   "start": 60.56,
+   "end": 60.8,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0151",
+   "text": "to-",
+   "start": 60.88,
+   "end": 61.12,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0152",
+   "text": "okay,",
+   "start": 61.2,
+   "end": 61.36,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0153",
+   "text": "I",
+   "start": 61.36,
+   "end": 61.44,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0154",
+   "text": "thought",
+   "start": 61.44,
+   "end": 61.68,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0155",
+   "text": "it",
+   "start": 61.68,
+   "end": 61.76,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0156",
+   "text": "was",
+   "start": 61.76,
+   "end": 61.84,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0157",
+   "text": "gonna",
+   "start": 61.92,
+   "end": 62.08,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0158",
+   "text": "put",
+   "start": 62.08,
+   "end": 62.16,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0159",
+   "text": "me",
+   "start": 62.16,
+   "end": 62.24,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0160",
+   "text": "on",
+   "start": 62.32,
+   "end": 62.4,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0161",
+   "text": "to",
+   "start": 62.4,
+   "end": 62.56,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0162",
+   "text": "like",
+   "start": 62.56,
+   "end": 62.72,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0163",
+   "text": "an",
+   "start": 62.72,
+   "end": 62.88,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0164",
+   "text": "actual",
+   "start": 62.88,
+   "end": 63.2,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0165",
+   "text": "This",
+   "start": 63.76,
+   "end": 64.08,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0166",
+   "text": "is",
+   "start": 64.08,
+   "end": 64.4,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0167",
+   "text": "crazy!",
+   "start": 64.4,
+   "end": 65.52,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0168",
+   "text": "What?",
+   "start": 65.52,
+   "end": 66.88,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0169",
+   "text": "Endless.",
+   "start": 66.88,
+   "end": 68.08,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0170",
+   "text": "What?",
+   "start": 68.08,
+   "end": 70.4,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0171",
+   "text": "It's",
+   "start": 70.4,
+   "end": 70.8,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0172",
+   "text": "not",
+   "start": 70.8,
+   "end": 70.88,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0173",
+   "text": "recommended",
+   "start": 70.88,
+   "end": 71.28,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0174",
+   "text": "to",
+   "start": 71.28,
+   "end": 71.36,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0175",
+   "text": "use",
+   "start": 71.36,
+   "end": 71.44,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0176",
+   "text": "cheese,",
+   "start": 71.52,
+   "end": 71.84,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0177",
+   "text": "it's",
+   "start": 71.84,
+   "end": 72.0,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0178",
+   "text": "probably-",
+   "start": 72.0,
+   "end": 72.4,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0179",
+   "text": "dude,",
+   "start": 72.48,
+   "end": 72.64,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0180",
+   "text": "this",
+   "start": 72.64,
+   "end": 72.72,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0181",
+   "text": "is",
+   "start": 72.72,
+   "end": 72.8,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0182",
+   "text": "like",
+   "start": 72.8,
+   "end": 72.96,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0183",
+   "text": "Resident",
+   "start": 72.96,
+   "end": 73.2,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0184",
+   "text": "Evil",
+   "start": 73.28,
+   "end": 73.6,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0185",
+   "text": "kinda.",
+   "start": 73.68,
+   "end": 74.24,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0186",
+   "text": "Dude,",
+   "start": 74.24,
+   "end": 74.72,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0187",
+   "text": "I",
+   "start": 74.72,
+   "end": 74.8,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0188",
+   "text": "love",
+   "start": 74.8,
+   "end": 74.96,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0189",
+   "text": "Resident",
+   "start": 74.96,
+   "end": 75.36,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0190",
+   "text": "Evil",
+   "start": 75.36,
+   "end": 75.76,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0191",
+   "text": "so",
+   "start": 75.76,
+   "end": 76.08,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0192",
+   "text": "much.",
+   "start": 76.08,
+   "end": 78.24,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0193",
+   "text": "This",
+   "start": 78.24,
+   "end": 78.56,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0194",
+   "text": "is",
+   "start": 78.56,
+   "end": 78.88,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0195",
+   "text": "Ooo!",
+   "start": 79.36,
+   "end": 80.64,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0196",
+   "text": "Oh.",
+   "start": 81.24,
+   "end": 89.32,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0197",
+   "text": "Oh",
+   "start": 89.32,
+   "end": 89.56,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0198",
+   "text": "me",
+   "start": 89.72,
+   "end": 89.88,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0199",
+   "text": "oh",
+   "start": 90.04,
+   "end": 90.2,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0200",
+   "text": "my.",
+   "start": 90.2,
+   "end": 90.52,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0201",
+   "text": "My",
+   "start": 90.52,
+   "end": 90.6,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0202",
+   "text": "name",
+   "start": 90.6,
+   "end": 90.76,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0203",
+   "text": "is",
+   "start": 90.76,
+   "end": 90.84,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0204",
+   "text": "Grace.",
+   "start": 90.84,
+   "end": 91.32,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0205",
+   "text": "I'm",
+   "start": 91.32,
+   "end": 91.56,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0206",
+   "text": "a",
+   "start": 91.56,
+   "end": 91.64,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0207",
+   "text": "dermatologist.",
+   "start": 91.64,
+   "end": 92.92,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0208",
+   "text": "Married",
+   "start": 92.92,
+   "end": 93.24,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0209",
+   "text": "to",
+   "start": 93.24,
+   "end": 93.4,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0210",
+   "text": "Joseph,",
+   "start": 93.4,
+   "end": 93.88,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0211",
+   "text": "and",
+   "start": 93.88,
+   "end": 94.04,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0212",
+   "text": "I",
+   "start": 94.04,
+   "end": 94.2,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0213",
+   "text": "have",
+   "start": 94.2,
+   "end": 94.28,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0214",
+   "text": "a",
+   "start": 94.28,
+   "end": 94.36,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0215",
+   "text": "daughter",
+   "start": 94.36,
+   "end": 94.6,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0216",
+   "text": "named",
+   "start": 94.6,
+   "end": 94.84,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0217",
+   "text": "Claire.",
+   "start": 94.84,
+   "end": 95.64,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0218",
+   "text": "Okay.",
+   "start": 95.64,
+   "end": 96.12,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0219",
+   "text": "Usually",
+   "start": 96.12,
+   "end": 96.52,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0220",
+   "text": "the",
+   "start": 96.52,
+   "end": 96.6,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0221",
+   "text": "work",
+   "start": 96.6,
+   "end": 96.76,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0222",
+   "text": "isn't",
+   "start": 96.76,
+   "end": 97.08,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0223",
+   "text": "this",
+   "start": 97.08,
+   "end": 97.24,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0224",
+   "text": "tight,",
+   "start": 97.24,
+   "end": 97.72,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0225",
+   "text": "but",
+   "start": 97.72,
+   "end": 97.96,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0226",
+   "text": "a",
+   "start": 97.96,
+   "end": 98.12,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0227",
+   "text": "lot",
+   "start": 98.12,
+   "end": 98.28,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0228",
+   "text": "of",
+   "start": 98.28,
+   "end": 98.44,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0229",
+   "text": "things",
+   "start": 98.44,
+   "end": 98.68,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0230",
+   "text": "have",
+   "start": 98.68,
+   "end": 98.84,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0231",
+   "text": "increased",
+   "start": 98.84,
+   "end": 99.24,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0232",
+   "text": "with",
+   "start": 99.24,
+   "end": 99.4,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0233",
+   "text": "the",
+   "start": 99.4,
+   "end": 99.48,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0234",
+   "text": "cold",
+   "start": 99.48,
+   "end": 99.72,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0235",
+   "text": "around",
+   "start": 99.72,
+   "end": 99.96,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0236",
+   "text": "here.",
+   "start": 99.96,
+   "end": 100.2,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0237",
+   "text": "I",
+   "start": 100.2,
+   "end": 100.28,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0238",
+   "text": "hope",
+   "start": 100.28,
+   "end": 100.52,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0239",
+   "text": "I",
+   "start": 100.52,
+   "end": 100.6,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0240",
+   "text": "can",
+   "start": 100.6,
+   "end": 100.68,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0241",
+   "text": "get",
+   "start": 100.68,
+   "end": 100.84,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0242",
+   "text": "through",
+   "start": 100.84,
+   "end": 101.0,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0243",
+   "text": "this",
+   "start": 101.0,
+   "end": 101.16,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0244",
+   "text": "day",
+   "start": 101.16,
+   "end": 101.32,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0245",
+   "text": "again,",
+   "start": 101.32,
+   "end": 101.72,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0246",
+   "text": "even",
+   "start": 101.72,
+   "end": 101.88,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0247",
+   "text": "if",
+   "start": 101.88,
+   "end": 101.96,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0248",
+   "text": "it's",
+   "start": 101.96,
+   "end": 102.2,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0249",
+   "text": "stressful",
+   "start": 102.2,
+   "end": 102.6,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0250",
+   "text": "or",
+   "start": 102.6,
+   "end": 102.68,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0251",
+   "text": "not,",
+   "start": 102.68,
+   "end": 102.92,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0252",
+   "text": "as",
+   "start": 102.92,
+   "end": 103.08,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0253",
+   "text": "much",
+   "start": 103.08,
+   "end": 103.24,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0254",
+   "text": "as",
+   "start": 103.24,
+   "end": 103.4,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0255",
+   "text": "I",
+   "start": 103.4,
+   "end": 103.56,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0256",
+   "text": "love",
+   "start": 103.56,
+   "end": 103.72,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0257",
+   "text": "my",
+   "start": 103.72,
+   "end": 103.88,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0258",
+   "text": "work",
+   "start": 103.88,
+   "end": 104.04,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0259",
+   "text": "even.",
+   "start": 104.28,
+   "end": 104.92,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0260",
+   "text": "Much",
+   "start": 106.68,
+   "end": 106.84,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0261",
+   "text": "as",
+   "start": 106.84,
+   "end": 107.0,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0262",
+   "text": "I",
+   "start": 107.0,
+   "end": 107.08,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0263",
+   "text": "love",
+   "start": 107.08,
+   "end": 107.32,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0264",
+   "text": "my",
+   "start": 107.32,
+   "end": 107.4,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0265",
+   "text": "work.",
+   "start": 107.4,
+   "end": 107.8,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0266",
+   "text": "Oh,",
+   "start": 107.8,
+   "end": 107.96,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0267",
+   "text": "it's",
+   "start": 107.96,
+   "end": 108.12,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0268",
+   "text": "a",
+   "start": 108.12,
+   "end": 108.28,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0269",
+   "text": "burst",
+   "start": 108.28,
+   "end": 108.52,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0270",
+   "text": "door.",
+   "start": 108.76,
+   "end": 110.04,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0271",
+   "text": "Dude,",
+   "start": 118.712,
+   "end": 119.032,
+   "paragraph": "p_006"
+  },
+  {
+   "id": "w_0272",
+   "text": "I'm",
+   "start": 119.032,
+   "end": 119.192,
+   "paragraph": "p_006"
+  },
+  {
+   "id": "w_0273",
+   "text": "dude",
+   "start": 119.352,
+   "end": 119.512,
+   "paragraph": "p_006"
+  },
+  {
+   "id": "w_0274",
+   "text": "I'm",
+   "start": 119.592,
+   "end": 119.832,
+   "paragraph": "p_006"
+  },
+  {
+   "id": "w_0275",
+   "text": "frying",
+   "start": 119.832,
+   "end": 120.232,
+   "paragraph": "p_006"
+  },
+  {
+   "id": "w_0276",
+   "text": "at",
+   "start": 120.232,
+   "end": 120.392,
+   "paragraph": "p_006"
+  },
+  {
+   "id": "w_0277",
+   "text": "the",
+   "start": 120.392,
+   "end": 120.552,
+   "paragraph": "p_006"
+  },
+  {
+   "id": "w_0278",
+   "text": "door",
+   "start": 120.552,
+   "end": 120.792,
+   "paragraph": "p_006"
+  },
+  {
+   "id": "w_0279",
+   "text": "opening",
+   "start": 120.792,
+   "end": 121.272,
+   "paragraph": "p_006"
+  },
+  {
+   "id": "w_0280",
+   "text": "sound",
+   "start": 121.272,
+   "end": 121.512,
+   "paragraph": "p_006"
+  },
+  {
+   "id": "w_0281",
+   "text": "bro.",
+   "start": 121.672,
+   "end": 125.432,
+   "paragraph": "p_006"
+  },
+  {
+   "id": "w_0282",
+   "text": "Oh",
+   "start": 125.432,
+   "end": 125.752,
+   "paragraph": "p_006"
+  },
+  {
+   "id": "w_0283",
+   "text": "ooh.",
+   "start": 126.152,
+   "end": 127.912,
+   "paragraph": "p_006"
+  },
+  {
+   "id": "w_0284",
+   "text": "Whoa.",
+   "start": 127.912,
+   "end": 128.872,
+   "paragraph": "p_006"
+  },
+  {
+   "id": "w_0285",
+   "text": "Dude,",
+   "start": 137.192,
+   "end": 137.672,
+   "paragraph": "p_006"
+  },
+  {
+   "id": "w_0286",
+   "text": "this",
+   "start": 137.672,
+   "end": 137.832,
+   "paragraph": "p_006"
+  },
+  {
+   "id": "w_0287",
+   "text": "is",
+   "start": 137.832,
+   "end": 137.992,
+   "paragraph": "p_006"
+  },
+  {
+   "id": "w_0288",
+   "text": "an",
+   "start": 137.992,
+   "end": 138.152,
+   "paragraph": "p_006"
+  },
+  {
+   "id": "w_0289",
+   "text": "insane",
+   "start": 138.152,
+   "end": 138.552,
+   "paragraph": "p_006"
+  },
+  {
+   "id": "w_0290",
+   "text": "visual.",
+   "start": 138.552,
+   "end": 138.952,
+   "paragraph": "p_006"
+  },
+  {
+   "id": "w_0291",
+   "text": "This",
+   "start": 138.952,
+   "end": 139.112,
+   "paragraph": "p_006"
+  },
+  {
+   "id": "w_0292",
+   "text": "is",
+   "start": 139.112,
+   "end": 139.272,
+   "paragraph": "p_006"
+  },
+  {
+   "id": "w_0293",
+   "text": "all",
+   "start": 139.272,
+   "end": 139.432,
+   "paragraph": "p_006"
+  },
+  {
+   "id": "w_0294",
+   "text": "like",
+   "start": 139.432,
+   "end": 139.752,
+   "paragraph": "p_006"
+  },
+  {
+   "id": "w_0295",
+   "text": "insane.",
+   "start": 139.752,
+   "end": 141.032,
+   "paragraph": "p_006"
+  },
+  {
+   "id": "w_0296",
+   "text": "Oh",
+   "start": 142.312,
+   "end": 142.632,
+   "paragraph": "p_006"
+  },
+  {
+   "id": "w_0297",
+   "text": "whoa.",
+   "start": 143.192,
+   "end": 144.472,
+   "paragraph": "p_006"
+  },
+  {
+   "id": "w_0298",
+   "text": "What",
+   "start": 146.392,
+   "end": 147.032,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0299",
+   "text": "am",
+   "start": 147.032,
+   "end": 147.352,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0300",
+   "text": "I",
+   "start": 147.352,
+   "end": 147.592,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0301",
+   "text": "playing",
+   "start": 147.592,
+   "end": 148.072,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0302",
+   "text": "dude?",
+   "start": 148.232,
+   "end": 148.952,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0303",
+   "text": "What",
+   "start": 148.952,
+   "end": 149.352,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0304",
+   "text": "am",
+   "start": 149.352,
+   "end": 149.592,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0305",
+   "text": "I",
+   "start": 149.592,
+   "end": 149.752,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0306",
+   "text": "actually",
+   "start": 149.752,
+   "end": 150.152,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0307",
+   "text": "playing",
+   "start": 150.152,
+   "end": 150.712,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0308",
+   "text": "right",
+   "start": 150.712,
+   "end": 151.032,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0309",
+   "text": "now?",
+   "start": 151.032,
+   "end": 152.232,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0310",
+   "text": "This",
+   "start": 152.232,
+   "end": 152.552,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0311",
+   "text": "is",
+   "start": 152.552,
+   "end": 152.872,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0312",
+   "text": "like",
+   "start": 153.112,
+   "end": 153.352,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0313",
+   "text": "insane.",
+   "start": 153.592,
+   "end": 154.392,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0314",
+   "text": "Bro,",
+   "start": 154.392,
+   "end": 154.872,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0315",
+   "text": "just",
+   "start": 154.872,
+   "end": 155.192,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0316",
+   "text": "oh",
+   "start": 155.592,
+   "end": 155.912,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0317",
+   "text": "get",
+   "start": 156.312,
+   "end": 156.472,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0318",
+   "text": "Mr.",
+   "start": 156.712,
+   "end": 157.112,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0319",
+   "text": "Hale's",
+   "start": 157.112,
+   "end": 157.672,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0320",
+   "text": "file.",
+   "start": 157.672,
+   "end": 158.232,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0321",
+   "text": "Oh,",
+   "start": 158.232,
+   "end": 158.552,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0322",
+   "text": "is",
+   "start": 158.552,
+   "end": 158.712,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0323",
+   "text": "this",
+   "start": 158.712,
+   "end": 158.952,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0324",
+   "text": "like",
+   "start": 158.952,
+   "end": 159.112,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0325",
+   "text": "where",
+   "start": 159.112,
+   "end": 159.352,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0326",
+   "text": "I",
+   "start": 159.352,
+   "end": 159.432,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0327",
+   "text": "can",
+   "start": 159.432,
+   "end": 159.512,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0328",
+   "text": "go",
+   "start": 159.512,
+   "end": 159.592,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0329",
+   "text": "for",
+   "start": 159.592,
+   "end": 159.672,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0330",
+   "text": "help?",
+   "start": 159.672,
+   "end": 159.992,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0331",
+   "text": "Hey,",
+   "start": 159.992,
+   "end": 160.232,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0332",
+   "text": "I'm",
+   "start": 160.232,
+   "end": 160.312,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0333",
+   "text": "a",
+   "start": 160.312,
+   "end": 160.392,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0334",
+   "text": "dermatologist,",
+   "start": 160.392,
+   "end": 161.112,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0335",
+   "text": "so",
+   "start": 161.112,
+   "end": 161.192,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0336",
+   "text": "that's",
+   "start": 161.192,
+   "end": 161.352,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0337",
+   "text": "like",
+   "start": 161.352,
+   "end": 161.512,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0338",
+   "text": "dentist",
+   "start": 161.512,
+   "end": 161.912,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0339",
+   "text": "shit,",
+   "start": 161.912,
+   "end": 162.232,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0340",
+   "text": "isn't",
+   "start": 162.232,
+   "end": 162.712,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0341",
+   "text": "it?",
+   "start": 162.712,
+   "end": 163.352,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0342",
+   "text": "Dude,",
+   "start": 165.352,
+   "end": 165.752,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0343",
+   "text": "this",
+   "start": 165.752,
+   "end": 165.992,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0344",
+   "text": "is",
+   "start": 165.992,
+   "end": 166.152,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0345",
+   "text": "Minecraft.",
+   "start": 166.152,
+   "end": 166.872,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0346",
+   "text": "This",
+   "start": 166.872,
+   "end": 167.112,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0347",
+   "text": "is",
+   "start": 167.112,
+   "end": 167.352,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0348",
+   "text": "like",
+   "start": 167.352,
+   "end": 167.592,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0349",
+   "text": "crazy.",
+   "start": 168.872,
+   "end": 171.352,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0350",
+   "text": "Whoa!",
+   "start": 171.352,
+   "end": 172.232,
+   "paragraph": "p_007"
+  },
+  {
+   "id": "w_0351",
+   "text": "Two",
+   "start": 172.832,
+   "end": 173.232,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0352",
+   "text": "left,",
+   "start": 173.232,
+   "end": 173.632,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0353",
+   "text": "Grace.",
+   "start": 173.632,
+   "end": 174.272,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0354",
+   "text": "Mr.",
+   "start": 174.272,
+   "end": 174.592,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0355",
+   "text": "Hale",
+   "start": 174.592,
+   "end": 175.152,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0356",
+   "text": "first.",
+   "start": 175.152,
+   "end": 175.712,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0357",
+   "text": "He's",
+   "start": 175.712,
+   "end": 176.032,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0358",
+   "text": "been",
+   "start": 176.032,
+   "end": 176.192,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0359",
+   "text": "here",
+   "start": 176.192,
+   "end": 176.352,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0360",
+   "text": "since",
+   "start": 176.352,
+   "end": 176.592,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0361",
+   "text": "half",
+   "start": 176.592,
+   "end": 176.912,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0362",
+   "text": "nine",
+   "start": 176.912,
+   "end": 177.152,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0363",
+   "text": "and",
+   "start": 177.232,
+   "end": 177.312,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0364",
+   "text": "I've",
+   "start": 177.312,
+   "end": 177.552,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0365",
+   "text": "heard",
+   "start": 177.552,
+   "end": 177.712,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0366",
+   "text": "about",
+   "start": 177.712,
+   "end": 177.872,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0367",
+   "text": "the",
+   "start": 177.872,
+   "end": 178.032,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0368",
+   "text": "boat",
+   "start": 178.032,
+   "end": 178.512,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0369",
+   "text": "twice.",
+   "start": 178.512,
+   "end": 179.712,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0370",
+   "text": "Be",
+   "start": 179.712,
+   "end": 179.952,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0371",
+   "text": "nice.",
+   "start": 180.192,
+   "end": 180.832,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0372",
+   "text": "I",
+   "start": 180.832,
+   "end": 181.072,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0373",
+   "text": "am",
+   "start": 181.072,
+   "end": 181.232,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0374",
+   "text": "nice.",
+   "start": 181.232,
+   "end": 181.712,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0375",
+   "text": "I'm",
+   "start": 181.712,
+   "end": 181.952,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0376",
+   "text": "nice",
+   "start": 181.952,
+   "end": 182.192,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0377",
+   "text": "at",
+   "start": 182.192,
+   "end": 182.272,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0378",
+   "text": "two",
+   "start": 182.272,
+   "end": 182.512,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0379",
+   "text": "in",
+   "start": 182.512,
+   "end": 182.672,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0380",
+   "text": "the",
+   "start": 182.672,
+   "end": 182.752,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0381",
+   "text": "morning.",
+   "start": 182.752,
+   "end": 183.072,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0382",
+   "text": "That's",
+   "start": 183.072,
+   "end": 183.392,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0383",
+   "text": "how",
+   "start": 183.392,
+   "end": 183.552,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0384",
+   "text": "nice",
+   "start": 183.552,
+   "end": 183.792,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0385",
+   "text": "I",
+   "start": 183.792,
+   "end": 184.032,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0386",
+   "text": "am.",
+   "start": 184.032,
+   "end": 184.512,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0387",
+   "text": "She",
+   "start": 184.512,
+   "end": 184.912,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0388",
+   "text": "slid",
+   "start": 184.912,
+   "end": 185.232,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0389",
+   "text": "the",
+   "start": 185.312,
+   "end": 185.392,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0390",
+   "text": "file",
+   "start": 185.392,
+   "end": 185.712,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0391",
+   "text": "over.",
+   "start": 185.712,
+   "end": 186.272,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0392",
+   "text": "Mole,",
+   "start": 186.272,
+   "end": 186.832,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0393",
+   "text": "left",
+   "start": 186.832,
+   "end": 187.072,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0394",
+   "text": "shoulder.",
+   "start": 187.072,
+   "end": 187.552,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0395",
+   "text": "He's",
+   "start": 187.552,
+   "end": 187.792,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0396",
+   "text": "fine.",
+   "start": 187.792,
+   "end": 188.192,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0397",
+   "text": "He's",
+   "start": 188.192,
+   "end": 188.512,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0398",
+   "text": "always",
+   "start": 188.512,
+   "end": 189.072,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0399",
+   "text": "fine.",
+   "start": 189.072,
+   "end": 190.832,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0400",
+   "text": "Whoa.",
+   "start": 190.832,
+   "end": 193.712,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0401",
+   "text": "Ow",
+   "start": 193.712,
+   "end": 194.352,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0402",
+   "text": "Grace",
+   "start": 197.872,
+   "end": 198.352,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0403",
+   "text": "dermatology,",
+   "start": 198.432,
+   "end": 199.312,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0404",
+   "text": "patient",
+   "start": 199.312,
+   "end": 199.632,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0405",
+   "text": "record.",
+   "start": 199.632,
+   "end": 199.952,
+   "paragraph": "p_008"
+  },
+  {
+   "id": "w_0406",
+   "text": "Number",
+   "start": 200.032,
+   "end": 200.432,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0407",
+   "text": "52.",
+   "start": 200.432,
+   "end": 200.912,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0408",
+   "text": "Appointment",
+   "start": 200.912,
+   "end": 201.312,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0409",
+   "text": "annual.",
+   "start": 201.312,
+   "end": 201.712,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0410",
+   "text": "Uh",
+   "start": 201.712,
+   "end": 201.872,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0411",
+   "text": "930.",
+   "start": 201.952,
+   "end": 202.752,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0412",
+   "text": "Patient",
+   "start": 202.752,
+   "end": 203.312,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0413",
+   "text": "hail.",
+   "start": 203.552,
+   "end": 204.192,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0414",
+   "text": "Mr.",
+   "start": 204.192,
+   "end": 204.592,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0415",
+   "text": "M71.",
+   "start": 204.592,
+   "end": 205.472,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0416",
+   "text": "Accompanied",
+   "start": 205.472,
+   "end": 205.952,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0417",
+   "text": "by",
+   "start": 205.952,
+   "end": 206.112,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0418",
+   "text": "no",
+   "start": 206.112,
+   "end": 206.272,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0419",
+   "text": "one.",
+   "start": 206.272,
+   "end": 206.512,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0420",
+   "text": "Occupation?",
+   "start": 206.512,
+   "end": 207.152,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0421",
+   "text": "Retired.",
+   "start": 207.152,
+   "end": 207.712,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0422",
+   "text": "Allergies?",
+   "start": 207.712,
+   "end": 208.352,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0423",
+   "text": "None",
+   "start": 208.352,
+   "end": 208.672,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0424",
+   "text": "known.",
+   "start": 208.672,
+   "end": 209.232,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0425",
+   "text": "Medication.",
+   "start": 209.232,
+   "end": 209.872,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0426",
+   "text": "Armadillo",
+   "start": 209.872,
+   "end": 210.752,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0427",
+   "text": "5",
+   "start": 210.912,
+   "end": 211.472,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0428",
+   "text": "metagrams.",
+   "start": 211.792,
+   "end": 212.912,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0429",
+   "text": "Unchanged.",
+   "start": 212.912,
+   "end": 213.712,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0430",
+   "text": "Previous",
+   "start": 213.712,
+   "end": 214.032,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0431",
+   "text": "visits.",
+   "start": 214.112,
+   "end": 214.592,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0432",
+   "text": "9",
+   "start": 214.592,
+   "end": 215.072,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0433",
+   "text": "every",
+   "start": 215.072,
+   "end": 215.312,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0434",
+   "text": "winter.",
+   "start": 215.312,
+   "end": 215.792,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0435",
+   "text": "Vitals",
+   "start": 215.792,
+   "end": 216.352,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0436",
+   "text": "at",
+   "start": 216.352,
+   "end": 216.512,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0437",
+   "text": "intake.",
+   "start": 216.512,
+   "end": 217.232,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0438",
+   "text": "Uh",
+   "start": 217.232,
+   "end": 217.472,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0439",
+   "text": "1000",
+   "start": 217.632,
+   "end": 218.272,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0440",
+   "text": "bajillion",
+   "start": 218.272,
+   "end": 219.072,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0441",
+   "text": "degrees",
+   "start": 219.072,
+   "end": 219.392,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0442",
+   "text": "Kelvin.",
+   "start": 219.552,
+   "end": 220.512,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0443",
+   "text": "Uh",
+   "start": 220.512,
+   "end": 221.072,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0444",
+   "text": "bajillion",
+   "start": 221.392,
+   "end": 222.352,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0445",
+   "text": "quatrillion",
+   "start": 222.752,
+   "end": 223.712,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0446",
+   "text": "heart",
+   "start": 223.712,
+   "end": 223.952,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0447",
+   "text": "heart",
+   "start": 224.192,
+   "end": 224.592,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0448",
+   "text": "rate",
+   "start": 224.592,
+   "end": 224.832,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0449",
+   "text": "per",
+   "start": 224.832,
+   "end": 225.072,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0450",
+   "text": "second.",
+   "start": 225.072,
+   "end": 225.632,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0451",
+   "text": "Um,",
+   "start": 225.632,
+   "end": 226.272,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0452",
+   "text": "BP",
+   "start": 226.272,
+   "end": 226.912,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0453",
+   "text": "is",
+   "start": 226.912,
+   "end": 227.072,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0454",
+   "text": "about",
+   "start": 227.072,
+   "end": 227.312,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0455",
+   "text": "like",
+   "start": 227.312,
+   "end": 227.552,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0456",
+   "text": "2.",
+   "start": 227.552,
+   "end": 228.192,
+   "paragraph": "p_009"
+  },
+  {
+   "id": "w_0457",
+   "text": "And",
+   "start": 228.632,
+   "end": 228.952,
+   "paragraph": "p_010"
+  },
+  {
+   "id": "w_0458",
+   "text": "uh",
+   "start": 229.112,
+   "end": 229.352,
+   "paragraph": "p_010"
+  },
+  {
+   "id": "w_0459",
+   "text": "sunscreen",
+   "start": 229.752,
+   "end": 230.552,
+   "paragraph": "p_010"
+  },
+  {
+   "id": "w_0460",
+   "text": "is",
+   "start": 230.552,
+   "end": 230.872,
+   "paragraph": "p_010"
+  },
+  {
+   "id": "w_0461",
+   "text": "about",
+   "start": 230.872,
+   "end": 231.192,
+   "paragraph": "p_010"
+  },
+  {
+   "id": "w_0462",
+   "text": "uh",
+   "start": 231.352,
+   "end": 231.592,
+   "paragraph": "p_010"
+  },
+  {
+   "id": "w_0463",
+   "text": "forty.",
+   "start": 231.752,
+   "end": 232.392,
+   "paragraph": "p_010"
+  },
+  {
+   "id": "w_0464",
+   "text": "Reason",
+   "start": 232.392,
+   "end": 232.712,
+   "paragraph": "p_010"
+  },
+  {
+   "id": "w_0465",
+   "text": "for",
+   "start": 232.712,
+   "end": 232.872,
+   "paragraph": "p_010"
+  },
+  {
+   "id": "w_0466",
+   "text": "this",
+   "start": 233.032,
+   "end": 233.112,
+   "paragraph": "p_010"
+  },
+  {
+   "id": "w_0467",
+   "text": "visit.",
+   "start": 233.192,
+   "end": 233.672,
+   "paragraph": "p_010"
+  },
+  {
+   "id": "w_0468",
+   "text": "Annual",
+   "start": 233.672,
+   "end": 233.992,
+   "paragraph": "p_010"
+  },
+  {
+   "id": "w_0469",
+   "text": "check",
+   "start": 233.992,
+   "end": 234.232,
+   "paragraph": "p_010"
+  },
+  {
+   "id": "w_0470",
+   "text": "of",
+   "start": 234.232,
+   "end": 234.392,
+   "paragraph": "p_010"
+  },
+  {
+   "id": "w_0471",
+   "text": "pigmented",
+   "start": 234.392,
+   "end": 234.952,
+   "paragraph": "p_010"
+  },
+  {
+   "id": "w_0472",
+   "text": "lesion,",
+   "start": 234.952,
+   "end": 235.432,
+   "paragraph": "p_010"
+  },
+  {
+   "id": "w_0473",
+   "text": "left",
+   "start": 235.432,
+   "end": 235.672,
+   "paragraph": "p_010"
+  },
+  {
+   "id": "w_0474",
+   "text": "shoulder,",
+   "start": 235.672,
+   "end": 236.072,
+   "paragraph": "p_010"
+  },
+  {
+   "id": "w_0475",
+   "text": "at",
+   "start": 236.19,
+   "end": 236.35,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0476",
+   "text": "his",
+   "start": 236.35,
+   "end": 236.43,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0477",
+   "text": "wife's",
+   "start": 236.43,
+   "end": 236.83,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0478",
+   "text": "request,",
+   "start": 236.83,
+   "end": 237.31,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0479",
+   "text": "no",
+   "start": 237.31,
+   "end": 237.47,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0480",
+   "text": "symptoms",
+   "start": 237.47,
+   "end": 237.95,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0481",
+   "text": "reported,",
+   "start": 237.95,
+   "end": 238.43,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0482",
+   "text": "lesion",
+   "start": 238.43,
+   "end": 238.67,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0483",
+   "text": "history.",
+   "start": 238.83,
+   "end": 239.39,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0484",
+   "text": "Left",
+   "start": 239.39,
+   "end": 239.71,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0485",
+   "text": "shoulder",
+   "start": 239.71,
+   "end": 240.03,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0486",
+   "text": "pigmented",
+   "start": 240.19,
+   "end": 240.83,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0487",
+   "text": "navus.",
+   "start": 241.07,
+   "end": 242.11,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0488",
+   "text": "Six",
+   "start": 242.11,
+   "end": 242.51,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0489",
+   "text": "millimeters",
+   "start": 242.51,
+   "end": 243.07,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0490",
+   "text": "round,",
+   "start": 243.07,
+   "end": 243.47,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0491",
+   "text": "regular",
+   "start": 243.47,
+   "end": 243.79,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0492",
+   "text": "border,",
+   "start": 243.79,
+   "end": 244.51,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0493",
+   "text": "single,",
+   "start": 244.51,
+   "end": 245.15,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0494",
+   "text": "even",
+   "start": 245.15,
+   "end": 245.47,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0495",
+   "text": "brown",
+   "start": 245.47,
+   "end": 245.79,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0496",
+   "text": "flat.",
+   "start": 245.87,
+   "end": 246.43,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0497",
+   "text": "No",
+   "start": 246.43,
+   "end": 246.75,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0498",
+   "text": "itch,",
+   "start": 246.75,
+   "end": 247.31,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0499",
+   "text": "bleeding,",
+   "start": 247.31,
+   "end": 248.03,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0500",
+   "text": "or",
+   "start": 248.03,
+   "end": 248.27,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0501",
+   "text": "change",
+   "start": 248.27,
+   "end": 248.75,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0502",
+   "text": "in",
+   "start": 248.75,
+   "end": 248.99,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0503",
+   "text": "the",
+   "start": 248.99,
+   "end": 249.23,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0504",
+   "text": "nine",
+   "start": 249.23,
+   "end": 249.55,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0505",
+   "text": "recorded",
+   "start": 249.55,
+   "end": 250.11,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0506",
+   "text": "visits.",
+   "start": 250.11,
+   "end": 250.83,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0507",
+   "text": "Present",
+   "start": 250.83,
+   "end": 251.23,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0508",
+   "text": "thirty",
+   "start": 251.23,
+   "end": 251.47,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0509",
+   "text": "years",
+   "start": 251.47,
+   "end": 251.63,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0510",
+   "text": "by",
+   "start": 251.63,
+   "end": 251.79,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0511",
+   "text": "his",
+   "start": 251.79,
+   "end": 251.87,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0512",
+   "text": "account.",
+   "start": 251.87,
+   "end": 252.27,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0513",
+   "text": "Requested",
+   "start": 252.27,
+   "end": 252.59,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0514",
+   "text": "of",
+   "start": 252.59,
+   "end": 252.75,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0515",
+   "text": "doctor",
+   "start": 252.75,
+   "end": 252.91,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0516",
+   "text": "Grace.",
+   "start": 252.99,
+   "end": 253.39,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0517",
+   "text": "Examine",
+   "start": 253.39,
+   "end": 253.63,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0518",
+   "text": "and",
+   "start": 253.79,
+   "end": 253.87,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0519",
+   "text": "measure",
+   "start": 253.87,
+   "end": 254.19,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0520",
+   "text": "against",
+   "start": 254.19,
+   "end": 254.51,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0521",
+   "text": "last",
+   "start": 254.51,
+   "end": 254.67,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0522",
+   "text": "year's",
+   "start": 254.67,
+   "end": 254.99,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0523",
+   "text": "entry.",
+   "start": 254.99,
+   "end": 255.47,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0524",
+   "text": "Photograph",
+   "start": 255.47,
+   "end": 256.03,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0525",
+   "text": "for",
+   "start": 256.11,
+   "end": 256.27,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0526",
+   "text": "the",
+   "start": 256.27,
+   "end": 256.35,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0527",
+   "text": "record.",
+   "start": 256.35,
+   "end": 256.83,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0528",
+   "text": "If",
+   "start": 256.83,
+   "end": 257.07,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0529",
+   "text": "unchanged,",
+   "start": 257.07,
+   "end": 257.71,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0530",
+   "text": "discharge,",
+   "start": 257.71,
+   "end": 258.35,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0531",
+   "text": "review",
+   "start": 258.35,
+   "end": 258.67,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0532",
+   "text": "in",
+   "start": 258.67,
+   "end": 258.75,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0533",
+   "text": "twelve",
+   "start": 258.75,
+   "end": 258.99,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0534",
+   "text": "months.",
+   "start": 258.99,
+   "end": 259.39,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0535",
+   "text": "Last",
+   "start": 259.39,
+   "end": 259.63,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0536",
+   "text": "year's",
+   "start": 259.63,
+   "end": 259.87,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0537",
+   "text": "photo",
+   "start": 259.87,
+   "end": 260.03,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0538",
+   "text": "didn't",
+   "start": 260.11,
+   "end": 260.35,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0539",
+   "text": "save,",
+   "start": 260.35,
+   "end": 260.67,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0540",
+   "text": "so",
+   "start": 260.67,
+   "end": 260.83,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0541",
+   "text": "please",
+   "start": 260.83,
+   "end": 260.99,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0542",
+   "text": "take",
+   "start": 260.99,
+   "end": 261.15,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0543",
+   "text": "a",
+   "start": 261.15,
+   "end": 261.23,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0544",
+   "text": "new",
+   "start": 261.23,
+   "end": 261.47,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0545",
+   "text": "one.",
+   "start": 261.47,
+   "end": 261.87,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0546",
+   "text": "Thirty",
+   "start": 261.87,
+   "end": 262.27,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0547",
+   "text": "years",
+   "start": 262.27,
+   "end": 262.59,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0548",
+   "text": "of",
+   "start": 262.59,
+   "end": 262.75,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0549",
+   "text": "the",
+   "start": 262.75,
+   "end": 262.99,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0550",
+   "text": "same",
+   "start": 262.99,
+   "end": 263.55,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0551",
+   "text": "mole.",
+   "start": 263.55,
+   "end": 264.27,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0552",
+   "text": "He's",
+   "start": 264.27,
+   "end": 264.59,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0553",
+   "text": "always",
+   "start": 264.59,
+   "end": 264.91,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0554",
+   "text": "fine.",
+   "start": 264.91,
+   "end": 265.55,
+   "paragraph": "p_011"
+  },
+  {
+   "id": "w_0555",
+   "text": "He",
+   "start": 266.55,
+   "end": 266.87,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0556",
+   "text": "didn't",
+   "start": 266.87,
+   "end": 267.19,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0557",
+   "text": "look",
+   "start": 267.19,
+   "end": 267.43,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0558",
+   "text": "up.",
+   "start": 267.43,
+   "end": 267.83,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0559",
+   "text": "One",
+   "start": 267.83,
+   "end": 268.15,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0560",
+   "text": "hand",
+   "start": 268.15,
+   "end": 268.39,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0561",
+   "text": "held",
+   "start": 268.39,
+   "end": 268.63,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0562",
+   "text": "the",
+   "start": 268.63,
+   "end": 268.71,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0563",
+   "text": "other",
+   "start": 268.71,
+   "end": 268.95,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0564",
+   "text": "forearm",
+   "start": 268.95,
+   "end": 269.51,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0565",
+   "text": "tight,",
+   "start": 269.51,
+   "end": 269.99,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0566",
+   "text": "like",
+   "start": 269.99,
+   "end": 270.15,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0567",
+   "text": "it",
+   "start": 270.15,
+   "end": 270.31,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0568",
+   "text": "might",
+   "start": 270.31,
+   "end": 270.47,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0569",
+   "text": "get",
+   "start": 270.47,
+   "end": 270.63,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0570",
+   "text": "away",
+   "start": 270.63,
+   "end": 270.95,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0571",
+   "text": "from",
+   "start": 270.95,
+   "end": 271.27,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0572",
+   "text": "him.",
+   "start": 271.27,
+   "end": 271.91,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0573",
+   "text": "Oh,",
+   "start": 272.23,
+   "end": 272.79,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0574",
+   "text": "so",
+   "start": 272.79,
+   "end": 272.95,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0575",
+   "text": "he'll",
+   "start": 272.95,
+   "end": 273.27,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0576",
+   "text": "let",
+   "start": 273.27,
+   "end": 273.43,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0577",
+   "text": "you",
+   "start": 273.51,
+   "end": 273.67,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0578",
+   "text": "look",
+   "start": 273.67,
+   "end": 273.91,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0579",
+   "text": "at",
+   "start": 273.91,
+   "end": 273.99,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0580",
+   "text": "it.",
+   "start": 273.99,
+   "end": 274.39,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0581",
+   "text": "Three",
+   "start": 274.39,
+   "end": 274.71,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0582",
+   "text": "days",
+   "start": 274.71,
+   "end": 274.95,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0583",
+   "text": "I've",
+   "start": 274.95,
+   "end": 275.11,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0584",
+   "text": "been",
+   "start": 275.11,
+   "end": 275.19,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0585",
+   "text": "asking.",
+   "start": 275.19,
+   "end": 275.59,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0586",
+   "text": "Three",
+   "start": 275.59,
+   "end": 275.75,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0587",
+   "text": "days",
+   "start": 275.75,
+   "end": 275.99,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0588",
+   "text": "of",
+   "start": 275.99,
+   "end": 276.07,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0589",
+   "text": "it's",
+   "start": 276.31,
+   "end": 276.47,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0590",
+   "text": "fine,",
+   "start": 276.47,
+   "end": 276.79,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0591",
+   "text": "it's",
+   "start": 276.79,
+   "end": 276.95,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0592",
+   "text": "nothing.",
+   "start": 276.95,
+   "end": 277.35,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0593",
+   "text": "Stop",
+   "start": 277.35,
+   "end": 277.51,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0594",
+   "text": "staring",
+   "start": 277.67,
+   "end": 278.07,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0595",
+   "text": "at",
+   "start": 278.07,
+   "end": 278.23,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0596",
+   "text": "it.",
+   "start": 278.23,
+   "end": 278.71,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0597",
+   "text": "She",
+   "start": 278.71,
+   "end": 278.95,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0598",
+   "text": "didn't",
+   "start": 278.95,
+   "end": 279.19,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0599",
+   "text": "get",
+   "start": 279.19,
+   "end": 279.35,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0600",
+   "text": "up.",
+   "start": 279.35,
+   "end": 279.59,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0601",
+   "text": "She",
+   "start": 279.59,
+   "end": 279.83,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0602",
+   "text": "crossed",
+   "start": 279.83,
+   "end": 280.15,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0603",
+   "text": "her",
+   "start": 280.15,
+   "end": 280.23,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0604",
+   "text": "arms,",
+   "start": 280.23,
+   "end": 280.55,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0605",
+   "text": "then",
+   "start": 280.55,
+   "end": 280.79,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0606",
+   "text": "uncrossed",
+   "start": 280.79,
+   "end": 281.27,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0607",
+   "text": "them,",
+   "start": 281.43,
+   "end": 281.75,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0608",
+   "text": "then",
+   "start": 281.75,
+   "end": 281.99,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0609",
+   "text": "looked",
+   "start": 281.99,
+   "end": 282.23,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0610",
+   "text": "at",
+   "start": 282.23,
+   "end": 282.31,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0611",
+   "text": "the",
+   "start": 282.31,
+   "end": 282.39,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0612",
+   "text": "door",
+   "start": 282.39,
+   "end": 282.55,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0613",
+   "text": "he'd",
+   "start": 282.55,
+   "end": 282.87,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0614",
+   "text": "gone",
+   "start": 282.87,
+   "end": 283.11,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0615",
+   "text": "through.",
+   "start": 283.11,
+   "end": 283.99,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0616",
+   "text": "He's",
+   "start": 283.99,
+   "end": 284.31,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0617",
+   "text": "not",
+   "start": 284.31,
+   "end": 284.47,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0618",
+   "text": "fine,",
+   "start": 284.47,
+   "end": 284.79,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0619",
+   "text": "is",
+   "start": 284.79,
+   "end": 285.03,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0620",
+   "text": "he?",
+   "start": 285.03,
+   "end": 285.27,
+   "paragraph": "p_012"
+  },
+  {
+   "id": "w_0621",
+   "text": "Dude,",
+   "start": 285.39,
+   "end": 286.27,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0622",
+   "text": "because",
+   "start": 286.27,
+   "end": 286.59,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0623",
+   "text": "this",
+   "start": 286.75,
+   "end": 286.91,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0624",
+   "text": "like",
+   "start": 287.07,
+   "end": 287.23,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0625",
+   "text": "doesn't",
+   "start": 287.31,
+   "end": 287.55,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0626",
+   "text": "feel",
+   "start": 287.55,
+   "end": 287.71,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0627",
+   "text": "like",
+   "start": 287.71,
+   "end": 287.95,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0628",
+   "text": "Minecraft,",
+   "start": 287.95,
+   "end": 288.59,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0629",
+   "text": "I'm",
+   "start": 288.59,
+   "end": 288.83,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0630",
+   "text": "trying",
+   "start": 288.83,
+   "end": 289.07,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0631",
+   "text": "to",
+   "start": 289.07,
+   "end": 289.23,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0632",
+   "text": "run",
+   "start": 289.23,
+   "end": 289.39,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0633",
+   "text": "by",
+   "start": 289.39,
+   "end": 289.55,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0634",
+   "text": "holding",
+   "start": 289.55,
+   "end": 289.87,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0635",
+   "text": "shift",
+   "start": 289.87,
+   "end": 290.27,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0636",
+   "text": "because",
+   "start": 290.35,
+   "end": 290.59,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0637",
+   "text": "usually",
+   "start": 290.59,
+   "end": 290.91,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0638",
+   "text": "I'll",
+   "start": 290.91,
+   "end": 291.15,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0639",
+   "text": "do",
+   "start": 291.15,
+   "end": 291.23,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0640",
+   "text": "that.",
+   "start": 291.23,
+   "end": 291.47,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0641",
+   "text": "Usually",
+   "start": 291.71,
+   "end": 291.87,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0642",
+   "text": "only",
+   "start": 291.95,
+   "end": 292.11,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0643",
+   "text": "in",
+   "start": 292.11,
+   "end": 292.27,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0644",
+   "text": "Minecraft",
+   "start": 292.27,
+   "end": 292.67,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0645",
+   "text": "will",
+   "start": 292.67,
+   "end": 292.83,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0646",
+   "text": "I",
+   "start": 292.83,
+   "end": 292.99,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0647",
+   "text": "run",
+   "start": 292.99,
+   "end": 293.15,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0648",
+   "text": "by",
+   "start": 293.15,
+   "end": 293.31,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0649",
+   "text": "hitting",
+   "start": 293.31,
+   "end": 293.63,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0650",
+   "text": "control.",
+   "start": 293.63,
+   "end": 294.11,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0651",
+   "text": "Mr.",
+   "start": 294.11,
+   "end": 294.51,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0652",
+   "text": "Harrow?",
+   "start": 294.51,
+   "end": 295.47,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0653",
+   "text": "And",
+   "start": 295.71,
+   "end": 295.95,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0654",
+   "text": "that's",
+   "start": 295.95,
+   "end": 296.27,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0655",
+   "text": "me.",
+   "start": 296.27,
+   "end": 296.59,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0656",
+   "text": "I",
+   "start": 296.59,
+   "end": 296.75,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0657",
+   "text": "can",
+   "start": 296.75,
+   "end": 296.91,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0658",
+   "text": "see",
+   "start": 296.91,
+   "end": 297.07,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0659",
+   "text": "you're",
+   "start": 297.07,
+   "end": 297.31,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0660",
+   "text": "busy.",
+   "start": 297.31,
+   "end": 297.79,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0661",
+   "text": "Come",
+   "start": 297.79,
+   "end": 298.03,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0662",
+   "text": "through.",
+   "start": 298.03,
+   "end": 298.43,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0663",
+   "text": "Let's",
+   "start": 298.43,
+   "end": 298.67,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0664",
+   "text": "have",
+   "start": 298.67,
+   "end": 298.75,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0665",
+   "text": "a",
+   "start": 298.75,
+   "end": 298.83,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0666",
+   "text": "look",
+   "start": 298.83,
+   "end": 299.07,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0667",
+   "text": "at",
+   "start": 299.07,
+   "end": 299.31,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0668",
+   "text": "you",
+   "start": 299.31,
+   "end": 299.55,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0669",
+   "text": "right",
+   "start": 299.55,
+   "end": 299.87,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0670",
+   "text": "now.",
+   "start": 299.87,
+   "end": 300.19,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0671",
+   "text": "He",
+   "start": 300.19,
+   "end": 300.43,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0672",
+   "text": "got",
+   "start": 300.43,
+   "end": 300.59,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0673",
+   "text": "up",
+   "start": 300.59,
+   "end": 300.75,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0674",
+   "text": "slowly.",
+   "start": 300.75,
+   "end": 301.47,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0675",
+   "text": "The",
+   "start": 301.47,
+   "end": 301.63,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0676",
+   "text": "way",
+   "start": 301.63,
+   "end": 301.87,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0677",
+   "text": "a",
+   "start": 301.87,
+   "end": 301.95,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0678",
+   "text": "man",
+   "start": 301.95,
+   "end": 302.19,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0679",
+   "text": "who",
+   "start": 302.19,
+   "end": 302.51,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0680",
+   "text": "the",
+   "start": 302.83,
+   "end": 303.07,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0681",
+   "text": "way",
+   "start": 303.07,
+   "end": 303.23,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0682",
+   "text": "a",
+   "start": 303.23,
+   "end": 303.39,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0683",
+   "text": "man",
+   "start": 303.39,
+   "end": 303.55,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0684",
+   "text": "does",
+   "start": 303.55,
+   "end": 303.87,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0685",
+   "text": "who",
+   "start": 303.87,
+   "end": 304.11,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0686",
+   "text": "sat",
+   "start": 304.11,
+   "end": 304.35,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0687",
+   "text": "who",
+   "start": 304.43,
+   "end": 304.67,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0688",
+   "text": "sat",
+   "start": 304.67,
+   "end": 304.99,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0689",
+   "text": "too",
+   "start": 304.99,
+   "end": 305.31,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0690",
+   "text": "long",
+   "start": 305.31,
+   "end": 305.47,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0691",
+   "text": "and",
+   "start": 305.63,
+   "end": 305.87,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0692",
+   "text": "took",
+   "start": 305.87,
+   "end": 306.11,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0693",
+   "text": "off",
+   "start": 306.11,
+   "end": 306.27,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0694",
+   "text": "his",
+   "start": 306.27,
+   "end": 306.43,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0695",
+   "text": "coat",
+   "start": 306.43,
+   "end": 306.67,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0696",
+   "text": "and",
+   "start": 306.75,
+   "end": 306.91,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0697",
+   "text": "took",
+   "start": 306.91,
+   "end": 307.15,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0698",
+   "text": "it",
+   "start": 307.15,
+   "end": 307.31,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0699",
+   "text": "and",
+   "start": 307.79,
+   "end": 307.95,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0700",
+   "text": "took",
+   "start": 307.95,
+   "end": 308.19,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0701",
+   "text": "off",
+   "start": 308.19,
+   "end": 308.35,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0702",
+   "text": "and",
+   "start": 308.51,
+   "end": 308.67,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0703",
+   "text": "took",
+   "start": 308.67,
+   "end": 309.15,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0704",
+   "text": "and",
+   "start": 310.59,
+   "end": 310.83,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0705",
+   "text": "took",
+   "start": 310.83,
+   "end": 311.15,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0706",
+   "text": "his",
+   "start": 311.15,
+   "end": 311.31,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0707",
+   "text": "coat",
+   "start": 311.31,
+   "end": 311.71,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0708",
+   "text": "off",
+   "start": 311.71,
+   "end": 311.87,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0709",
+   "text": "the",
+   "start": 311.87,
+   "end": 312.03,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0710",
+   "text": "chair.",
+   "start": 312.03,
+   "end": 312.67,
+   "paragraph": "p_013"
+  },
+  {
+   "id": "w_0711",
+   "text": "Whoa!",
+   "start": 312.71,
+   "end": 313.35,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0712",
+   "text": "Oh",
+   "start": 313.35,
+   "end": 313.59,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0713",
+   "text": "my",
+   "start": 313.59,
+   "end": 313.83,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0714",
+   "text": "god,",
+   "start": 313.83,
+   "end": 314.15,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0715",
+   "text": "you",
+   "start": 314.15,
+   "end": 314.47,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0716",
+   "text": "you",
+   "start": 314.71,
+   "end": 315.03,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0717",
+   "text": "are",
+   "start": 315.03,
+   "end": 315.27,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0718",
+   "text": "in",
+   "start": 315.27,
+   "end": 315.43,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0719",
+   "text": "my",
+   "start": 315.43,
+   "end": 315.59,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0720",
+   "text": "way.",
+   "start": 315.59,
+   "end": 315.99,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0721",
+   "text": "Terrible",
+   "start": 315.99,
+   "end": 316.39,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0722",
+   "text": "night",
+   "start": 316.39,
+   "end": 316.63,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0723",
+   "text": "for",
+   "start": 316.63,
+   "end": 316.79,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0724",
+   "text": "it.",
+   "start": 316.79,
+   "end": 317.11,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0725",
+   "text": "My",
+   "start": 317.11,
+   "end": 317.27,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0726",
+   "text": "wife",
+   "start": 317.27,
+   "end": 317.51,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0727",
+   "text": "said",
+   "start": 317.51,
+   "end": 317.59,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0728",
+   "text": "don't",
+   "start": 317.75,
+   "end": 317.99,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0729",
+   "text": "go.",
+   "start": 317.99,
+   "end": 318.31,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0730",
+   "text": "And",
+   "start": 318.31,
+   "end": 318.47,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0731",
+   "text": "I",
+   "start": 318.47,
+   "end": 318.63,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0732",
+   "text": "said,",
+   "start": 318.63,
+   "end": 318.95,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0733",
+   "text": "It's",
+   "start": 318.95,
+   "end": 319.27,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0734",
+   "text": "the",
+   "start": 319.27,
+   "end": 319.35,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0735",
+   "text": "doctor,",
+   "start": 319.35,
+   "end": 319.75,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0736",
+   "text": "she'll",
+   "start": 319.75,
+   "end": 319.99,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0737",
+   "text": "be",
+   "start": 319.99,
+   "end": 320.15,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0738",
+   "text": "quick.",
+   "start": 320.15,
+   "end": 320.71,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0739",
+   "text": "He",
+   "start": 320.71,
+   "end": 320.87,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0740",
+   "text": "laughed",
+   "start": 320.87,
+   "end": 321.27,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0741",
+   "text": "at",
+   "start": 321.27,
+   "end": 321.43,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0742",
+   "text": "his",
+   "start": 321.43,
+   "end": 321.59,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0743",
+   "text": "own",
+   "start": 321.59,
+   "end": 321.83,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0744",
+   "text": "joke.",
+   "start": 321.83,
+   "end": 322.47,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0745",
+   "text": "Okay?",
+   "start": 322.47,
+   "end": 322.87,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0746",
+   "text": "She's",
+   "start": 322.87,
+   "end": 323.19,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0747",
+   "text": "right",
+   "start": 323.19,
+   "end": 323.43,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0748",
+   "text": "about",
+   "start": 323.43,
+   "end": 323.59,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0749",
+   "text": "the",
+   "start": 323.59,
+   "end": 323.67,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0750",
+   "text": "night.",
+   "start": 323.67,
+   "end": 324.07,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0751",
+   "text": "I",
+   "start": 324.07,
+   "end": 324.15,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0752",
+   "text": "guess",
+   "start": 324.15,
+   "end": 324.39,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0753",
+   "text": "I'll",
+   "start": 324.39,
+   "end": 324.55,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0754",
+   "text": "just",
+   "start": 324.55,
+   "end": 324.71,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0755",
+   "text": "take",
+   "start": 324.71,
+   "end": 324.95,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0756",
+   "text": "you",
+   "start": 324.95,
+   "end": 325.19,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0757",
+   "text": "to",
+   "start": 325.19,
+   "end": 325.51,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0758",
+   "text": "Okay,",
+   "start": 327.43,
+   "end": 327.91,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0759",
+   "text": "you",
+   "start": 327.91,
+   "end": 328.15,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0760",
+   "text": "can",
+   "start": 328.15,
+   "end": 328.31,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0761",
+   "text": "just",
+   "start": 328.31,
+   "end": 328.39,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0762",
+   "text": "walk",
+   "start": 328.39,
+   "end": 328.63,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0763",
+   "text": "through",
+   "start": 328.63,
+   "end": 328.79,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0764",
+   "text": "doors,",
+   "start": 328.87,
+   "end": 329.11,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0765",
+   "text": "that's",
+   "start": 329.11,
+   "end": 329.35,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0766",
+   "text": "fine.",
+   "start": 329.35,
+   "end": 329.83,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0767",
+   "text": "Have",
+   "start": 329.83,
+   "end": 330.07,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0768",
+   "text": "him",
+   "start": 330.07,
+   "end": 330.23,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0769",
+   "text": "lie",
+   "start": 330.23,
+   "end": 330.31,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0770",
+   "text": "down.",
+   "start": 330.39,
+   "end": 330.55,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0771",
+   "text": "Yeah,",
+   "start": 330.55,
+   "end": 330.79,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0772",
+   "text": "yeah,",
+   "start": 330.79,
+   "end": 331.03,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0773",
+   "text": "yeah.",
+   "start": 331.03,
+   "end": 331.19,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0774",
+   "text": "Lie",
+   "start": 331.19,
+   "end": 331.43,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0775",
+   "text": "down.",
+   "start": 331.43,
+   "end": 331.83,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0776",
+   "text": "Up",
+   "start": 331.83,
+   "end": 332.07,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0777",
+   "text": "on",
+   "start": 332.07,
+   "end": 332.15,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0778",
+   "text": "the",
+   "start": 332.15,
+   "end": 332.31,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0779",
+   "text": "table",
+   "start": 332.31,
+   "end": 332.55,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0780",
+   "text": "for",
+   "start": 332.55,
+   "end": 332.63,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0781",
+   "text": "me.",
+   "start": 332.63,
+   "end": 332.95,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0782",
+   "text": "Shut",
+   "start": 332.95,
+   "end": 333.27,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0783",
+   "text": "off",
+   "start": 333.43,
+   "end": 333.59,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0784",
+   "text": "the",
+   "start": 333.59,
+   "end": 333.67,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0785",
+   "text": "shoulder,",
+   "start": 333.67,
+   "end": 334.07,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0786",
+   "text": "he",
+   "start": 334.07,
+   "end": 334.31,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0787",
+   "text": "did",
+   "start": 334.31,
+   "end": 334.55,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0788",
+   "text": "with",
+   "start": 334.55,
+   "end": 334.63,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0789",
+   "text": "a",
+   "start": 334.63,
+   "end": 334.71,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0790",
+   "text": "grunt.",
+   "start": 334.71,
+   "end": 335.19,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0791",
+   "text": "It's",
+   "start": 335.19,
+   "end": 335.43,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0792",
+   "text": "the",
+   "start": 335.43,
+   "end": 335.51,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0793",
+   "text": "same",
+   "start": 335.51,
+   "end": 335.75,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0794",
+   "text": "one.",
+   "start": 335.75,
+   "end": 336.15,
+   "paragraph": "p_014"
+  },
+  {
+   "id": "w_0795",
+   "text": "Been",
+   "start": 336.39,
+   "end": 336.55,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0796",
+   "text": "there",
+   "start": 336.55,
+   "end": 336.79,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0797",
+   "text": "thirty",
+   "start": 336.79,
+   "end": 337.03,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0798",
+   "text": "years.",
+   "start": 337.03,
+   "end": 337.35,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0799",
+   "text": "Wife",
+   "start": 337.35,
+   "end": 337.67,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0800",
+   "text": "wants",
+   "start": 337.67,
+   "end": 337.91,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0801",
+   "text": "it",
+   "start": 337.91,
+   "end": 337.99,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0802",
+   "text": "looked",
+   "start": 337.99,
+   "end": 338.31,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0803",
+   "text": "at",
+   "start": 338.31,
+   "end": 338.55,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0804",
+   "text": "every",
+   "start": 338.55,
+   "end": 338.71,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0805",
+   "text": "winter.",
+   "start": 338.71,
+   "end": 339.27,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0806",
+   "text": "Okay,",
+   "start": 339.27,
+   "end": 339.67,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0807",
+   "text": "can",
+   "start": 339.67,
+   "end": 339.91,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0808",
+   "text": "you",
+   "start": 339.91,
+   "end": 340.15,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0809",
+   "text": "take",
+   "start": 340.15,
+   "end": 340.55,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0810",
+   "text": "off",
+   "start": 340.55,
+   "end": 340.79,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0811",
+   "text": "your",
+   "start": 340.79,
+   "end": 341.11,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0812",
+   "text": "shirt",
+   "start": 341.11,
+   "end": 341.67,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0813",
+   "text": "or",
+   "start": 341.67,
+   "end": 341.99,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0814",
+   "text": "something?",
+   "start": 341.99,
+   "end": 342.95,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0815",
+   "text": "Ooh",
+   "start": 343.27,
+   "end": 343.83,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0816",
+   "text": "Dude,",
+   "start": 344.39,
+   "end": 344.79,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0817",
+   "text": "this",
+   "start": 344.79,
+   "end": 344.95,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0818",
+   "text": "is",
+   "start": 344.95,
+   "end": 345.11,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0819",
+   "text": "actually",
+   "start": 345.11,
+   "end": 345.35,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0820",
+   "text": "insane.",
+   "start": 345.35,
+   "end": 345.83,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0821",
+   "text": "It's",
+   "start": 345.83,
+   "end": 345.99,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0822",
+   "text": "the",
+   "start": 345.99,
+   "end": 346.07,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0823",
+   "text": "same",
+   "start": 346.07,
+   "end": 346.31,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0824",
+   "text": "one.",
+   "start": 346.31,
+   "end": 346.71,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0825",
+   "text": "Same",
+   "start": 346.71,
+   "end": 346.95,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0826",
+   "text": "size,",
+   "start": 346.95,
+   "end": 347.35,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0827",
+   "text": "same",
+   "start": 347.35,
+   "end": 347.59,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0828",
+   "text": "edges,",
+   "start": 347.59,
+   "end": 348.15,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0829",
+   "text": "same",
+   "start": 348.15,
+   "end": 348.39,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0830",
+   "text": "color.",
+   "start": 348.39,
+   "end": 348.95,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0831",
+   "text": "It's",
+   "start": 348.95,
+   "end": 349.19,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0832",
+   "text": "a",
+   "start": 349.19,
+   "end": 349.35,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0833",
+   "text": "mole,",
+   "start": 349.35,
+   "end": 349.75,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0834",
+   "text": "Mr.",
+   "start": 349.75,
+   "end": 349.99,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0835",
+   "text": "Hale.",
+   "start": 349.99,
+   "end": 350.47,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0836",
+   "text": "Dolder.",
+   "start": 350.47,
+   "end": 351.11,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0837",
+   "text": "Let",
+   "start": 351.11,
+   "end": 351.19,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0838",
+   "text": "me",
+   "start": 351.19,
+   "end": 351.27,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0839",
+   "text": "get",
+   "start": 351.27,
+   "end": 351.43,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0840",
+   "text": "it",
+   "start": 351.43,
+   "end": 351.59,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0841",
+   "text": "on",
+   "start": 351.59,
+   "end": 351.67,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0842",
+   "text": "the",
+   "start": 351.67,
+   "end": 351.75,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0843",
+   "text": "record",
+   "start": 351.75,
+   "end": 352.07,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0844",
+   "text": "anyway.",
+   "start": 352.07,
+   "end": 352.55,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0845",
+   "text": "But",
+   "start": 352.55,
+   "end": 352.63,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0846",
+   "text": "next",
+   "start": 352.79,
+   "end": 353.03,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0847",
+   "text": "winter",
+   "start": 353.03,
+   "end": 353.27,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0848",
+   "text": "we've",
+   "start": 353.35,
+   "end": 353.59,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0849",
+   "text": "got",
+   "start": 353.59,
+   "end": 353.75,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0850",
+   "text": "something",
+   "start": 353.75,
+   "end": 353.99,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0851",
+   "text": "to",
+   "start": 353.99,
+   "end": 354.07,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0852",
+   "text": "hold",
+   "start": 354.07,
+   "end": 354.23,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0853",
+   "text": "it",
+   "start": 354.23,
+   "end": 354.39,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0854",
+   "text": "against.",
+   "start": 354.39,
+   "end": 354.79,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0855",
+   "text": "Well",
+   "start": 354.79,
+   "end": 354.95,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0856",
+   "text": "still",
+   "start": 355.11,
+   "end": 355.43,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0857",
+   "text": "for",
+   "start": 355.43,
+   "end": 355.59,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0858",
+   "text": "me.",
+   "start": 355.59,
+   "end": 355.91,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0859",
+   "text": "And",
+   "start": 355.91,
+   "end": 356.07,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0860",
+   "text": "that's",
+   "start": 356.07,
+   "end": 356.31,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0861",
+   "text": "when",
+   "start": 356.31,
+   "end": 356.47,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0862",
+   "text": "the",
+   "start": 356.47,
+   "end": 356.63,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0863",
+   "text": "outboard",
+   "start": 356.63,
+   "end": 357.27,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0864",
+   "text": "goes.",
+   "start": 357.27,
+   "end": 357.67,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0865",
+   "text": "He's",
+   "start": 357.67,
+   "end": 357.91,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0866",
+   "text": "talking",
+   "start": 357.91,
+   "end": 358.15,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0867",
+   "text": "about",
+   "start": 358.15,
+   "end": 358.31,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0868",
+   "text": "the",
+   "start": 358.31,
+   "end": 358.63,
+   "paragraph": "p_015"
+  },
+  {
+   "id": "w_0869",
+   "text": "He's",
+   "start": 358.716,
+   "end": 358.876,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0870",
+   "text": "talking",
+   "start": 358.956,
+   "end": 359.116,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0871",
+   "text": "about",
+   "start": 359.196,
+   "end": 359.356,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0872",
+   "text": "the",
+   "start": 359.356,
+   "end": 359.516,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0873",
+   "text": "This",
+   "start": 363.196,
+   "end": 363.516,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0874",
+   "text": "is",
+   "start": 363.836,
+   "end": 364.156,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0875",
+   "text": "so",
+   "start": 364.156,
+   "end": 364.476,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0876",
+   "text": "fing",
+   "start": 364.476,
+   "end": 364.956,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0877",
+   "text": "cool!",
+   "start": 365.276,
+   "end": 366.636,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0878",
+   "text": "Dude,",
+   "start": 368.396,
+   "end": 368.796,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0879",
+   "text": "this",
+   "start": 368.796,
+   "end": 368.956,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0880",
+   "text": "is",
+   "start": 368.956,
+   "end": 369.116,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0881",
+   "text": "like",
+   "start": 369.116,
+   "end": 369.276,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0882",
+   "text": "Resident",
+   "start": 369.276,
+   "end": 369.676,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0883",
+   "text": "Evil,",
+   "start": 369.756,
+   "end": 370.076,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0884",
+   "text": "but",
+   "start": 370.076,
+   "end": 370.236,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0885",
+   "text": "like",
+   "start": 370.236,
+   "end": 370.396,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0886",
+   "text": "like",
+   "start": 370.476,
+   "end": 370.636,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0887",
+   "text": "with",
+   "start": 370.636,
+   "end": 370.796,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0888",
+   "text": "like",
+   "start": 370.796,
+   "end": 370.956,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0889",
+   "text": "the",
+   "start": 370.956,
+   "end": 371.036,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0890",
+   "text": "little",
+   "start": 371.036,
+   "end": 371.276,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0891",
+   "text": "with",
+   "start": 371.356,
+   "end": 371.516,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0892",
+   "text": "the",
+   "start": 371.516,
+   "end": 371.596,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0893",
+   "text": "thing",
+   "start": 371.596,
+   "end": 371.836,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0894",
+   "text": "down",
+   "start": 371.836,
+   "end": 371.996,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0895",
+   "text": "here,",
+   "start": 371.996,
+   "end": 372.156,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0896",
+   "text": "but",
+   "start": 372.156,
+   "end": 372.316,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0897",
+   "text": "it's",
+   "start": 372.316,
+   "end": 372.396,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0898",
+   "text": "like",
+   "start": 372.476,
+   "end": 372.716,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0899",
+   "text": "not",
+   "start": 372.716,
+   "end": 372.876,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0900",
+   "text": "Resident",
+   "start": 372.876,
+   "end": 373.276,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0901",
+   "text": "Evil.",
+   "start": 373.356,
+   "end": 373.996,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0902",
+   "text": "Dude,",
+   "start": 373.996,
+   "end": 374.396,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0903",
+   "text": "this",
+   "start": 374.396,
+   "end": 374.556,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0904",
+   "text": "is",
+   "start": 374.556,
+   "end": 374.716,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0905",
+   "text": "actually",
+   "start": 374.716,
+   "end": 374.956,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0906",
+   "text": "so",
+   "start": 374.956,
+   "end": 375.116,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0907",
+   "text": "cool.",
+   "start": 375.116,
+   "end": 375.596,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0908",
+   "text": "This",
+   "start": 375.596,
+   "end": 375.836,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0909",
+   "text": "is",
+   "start": 375.836,
+   "end": 375.996,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0910",
+   "text": "still",
+   "start": 375.996,
+   "end": 376.316,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0911",
+   "text": "Minecraft.",
+   "start": 376.316,
+   "end": 376.956,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0912",
+   "text": "This",
+   "start": 376.956,
+   "end": 377.196,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0913",
+   "text": "is",
+   "start": 377.196,
+   "end": 377.436,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0914",
+   "text": "dude,",
+   "start": 378.316,
+   "end": 378.716,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0915",
+   "text": "I",
+   "start": 378.716,
+   "end": 378.956,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0916",
+   "text": "could",
+   "start": 378.956,
+   "end": 379.116,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0917",
+   "text": "just",
+   "start": 379.116,
+   "end": 379.276,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0918",
+   "text": "drop",
+   "start": 379.276,
+   "end": 379.756,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0919",
+   "text": "it.",
+   "start": 379.756,
+   "end": 380.396,
+   "paragraph": "p_016"
+  },
+  {
+   "id": "w_0920",
+   "text": "That's",
+   "start": 383.836,
+   "end": 384.556,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0921",
+   "text": "crazy.",
+   "start": 384.556,
+   "end": 391.116,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0922",
+   "text": "That's",
+   "start": 391.116,
+   "end": 391.756,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0923",
+   "text": "you.",
+   "start": 391.756,
+   "end": 392.156,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0924",
+   "text": "Keep",
+   "start": 392.156,
+   "end": 392.556,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0925",
+   "text": "an",
+   "start": 392.556,
+   "end": 392.636,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0926",
+   "text": "eye",
+   "start": 392.636,
+   "end": 392.796,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0927",
+   "text": "on",
+   "start": 392.796,
+   "end": 392.876,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0928",
+   "text": "it.",
+   "start": 392.876,
+   "end": 393.196,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0929",
+   "text": "If",
+   "start": 393.196,
+   "end": 393.436,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0930",
+   "text": "it",
+   "start": 393.436,
+   "end": 393.596,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0931",
+   "text": "changes",
+   "start": 393.596,
+   "end": 393.996,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0932",
+   "text": "shape",
+   "start": 393.996,
+   "end": 394.476,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0933",
+   "text": "or",
+   "start": 394.476,
+   "end": 394.636,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0934",
+   "text": "color,",
+   "start": 394.636,
+   "end": 395.196,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0935",
+   "text": "you",
+   "start": 395.196,
+   "end": 395.436,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0936",
+   "text": "call.",
+   "start": 395.436,
+   "end": 396.156,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0937",
+   "text": "You",
+   "start": 396.156,
+   "end": 396.316,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0938",
+   "text": "don't",
+   "start": 396.316,
+   "end": 396.556,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0939",
+   "text": "wait",
+   "start": 396.556,
+   "end": 396.796,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0940",
+   "text": "for",
+   "start": 396.796,
+   "end": 397.036,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0941",
+   "text": "winter.",
+   "start": 397.036,
+   "end": 397.836,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0942",
+   "text": "Keep",
+   "start": 397.836,
+   "end": 398.236,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0943",
+   "text": "an",
+   "start": 398.236,
+   "end": 398.316,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0944",
+   "text": "eye",
+   "start": 398.316,
+   "end": 398.476,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0945",
+   "text": "on",
+   "start": 398.476,
+   "end": 398.636,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0946",
+   "text": "it.",
+   "start": 398.636,
+   "end": 398.956,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0947",
+   "text": "Right.",
+   "start": 398.956,
+   "end": 399.516,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0948",
+   "text": "He",
+   "start": 399.516,
+   "end": 399.756,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0949",
+   "text": "got",
+   "start": 399.756,
+   "end": 399.916,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0950",
+   "text": "his",
+   "start": 399.916,
+   "end": 400.076,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0951",
+   "text": "coat",
+   "start": 400.076,
+   "end": 400.396,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0952",
+   "text": "on,",
+   "start": 400.396,
+   "end": 400.796,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0953",
+   "text": "one",
+   "start": 400.796,
+   "end": 400.956,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0954",
+   "text": "arm",
+   "start": 401.116,
+   "end": 401.276,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0955",
+   "text": "and",
+   "start": 401.356,
+   "end": 401.516,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0956",
+   "text": "then",
+   "start": 401.516,
+   "end": 401.676,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0957",
+   "text": "the",
+   "start": 401.676,
+   "end": 401.836,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0958",
+   "text": "other.",
+   "start": 401.836,
+   "end": 402.236,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0959",
+   "text": "You're",
+   "start": 402.236,
+   "end": 402.476,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0960",
+   "text": "a",
+   "start": 402.476,
+   "end": 402.556,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0961",
+   "text": "good",
+   "start": 402.636,
+   "end": 402.796,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0962",
+   "text": "girl,",
+   "start": 402.876,
+   "end": 403.116,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0963",
+   "text": "doctor.",
+   "start": 403.116,
+   "end": 403.516,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0964",
+   "text": "So",
+   "start": 403.516,
+   "end": 403.596,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0965",
+   "text": "drive",
+   "start": 403.756,
+   "end": 403.996,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0966",
+   "text": "safe",
+   "start": 403.996,
+   "end": 404.236,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0967",
+   "text": "tonight.",
+   "start": 404.236,
+   "end": 404.636,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0968",
+   "text": "Good",
+   "start": 404.636,
+   "end": 404.796,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0969",
+   "text": "good",
+   "start": 404.796,
+   "end": 404.876,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0970",
+   "text": "night,",
+   "start": 405.036,
+   "end": 405.356,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0971",
+   "text": "Mr.",
+   "start": 405.356,
+   "end": 405.676,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0972",
+   "text": "Hale.",
+   "start": 405.676,
+   "end": 406.156,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0973",
+   "text": "He",
+   "start": 406.156,
+   "end": 406.316,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0974",
+   "text": "kept",
+   "start": 406.316,
+   "end": 406.556,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0975",
+   "text": "a",
+   "start": 406.556,
+   "end": 406.636,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0976",
+   "text": "step",
+   "start": 406.636,
+   "end": 406.876,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0977",
+   "text": "behind",
+   "start": 406.876,
+   "end": 407.116,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0978",
+   "text": "you,",
+   "start": 407.116,
+   "end": 407.436,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0979",
+   "text": "doing",
+   "start": 407.436,
+   "end": 407.756,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0980",
+   "text": "his",
+   "start": 407.756,
+   "end": 407.996,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0981",
+   "text": "coat",
+   "start": 407.996,
+   "end": 408.316,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0982",
+   "text": "up",
+   "start": 408.316,
+   "end": 408.476,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0983",
+   "text": "wrong.",
+   "start": 408.476,
+   "end": 408.956,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0984",
+   "text": "You'll",
+   "start": 408.956,
+   "end": 409.196,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0985",
+   "text": "be",
+   "start": 409.196,
+   "end": 409.356,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0986",
+   "text": "in",
+   "start": 409.356,
+   "end": 409.516,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0987",
+   "text": "on",
+   "start": 409.516,
+   "end": 409.596,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0988",
+   "text": "Saturday?",
+   "start": 409.596,
+   "end": 410.156,
+   "paragraph": "p_017"
+  },
+  {
+   "id": "w_0989",
+   "text": "I'll",
+   "start": 410.316,
+   "end": 410.556,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_0990",
+   "text": "bring",
+   "start": 410.556,
+   "end": 410.796,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_0991",
+   "text": "the",
+   "start": 410.796,
+   "end": 410.876,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_0992",
+   "text": "photos",
+   "start": 410.876,
+   "end": 411.356,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_0993",
+   "text": "of",
+   "start": 411.356,
+   "end": 411.516,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_0994",
+   "text": "the",
+   "start": 411.516,
+   "end": 411.756,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_0995",
+   "text": "boat.",
+   "start": 411.756,
+   "end": 412.636,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_0996",
+   "text": "Bring",
+   "start": 412.636,
+   "end": 413.036,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_0997",
+   "text": "the",
+   "start": 413.036,
+   "end": 413.116,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_0998",
+   "text": "photos,",
+   "start": 413.116,
+   "end": 413.436,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_0999",
+   "text": "mister",
+   "start": 413.436,
+   "end": 413.596,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1000",
+   "text": "Hale.",
+   "start": 413.756,
+   "end": 414.396,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1001",
+   "text": "And",
+   "start": 414.396,
+   "end": 414.636,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1002",
+   "text": "the",
+   "start": 414.796,
+   "end": 415.036,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1003",
+   "text": "last",
+   "start": 415.036,
+   "end": 415.196,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1004",
+   "text": "one",
+   "start": 415.196,
+   "end": 415.356,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1005",
+   "text": "is",
+   "start": 415.356,
+   "end": 415.516,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1006",
+   "text": "yours,",
+   "start": 415.516,
+   "end": 415.836,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1007",
+   "text": "Grace.",
+   "start": 415.836,
+   "end": 416.156,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1008",
+   "text": "His",
+   "start": 416.156,
+   "end": 416.316,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1009",
+   "text": "name",
+   "start": 416.316,
+   "end": 416.476,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1010",
+   "text": "is",
+   "start": 416.476,
+   "end": 416.636,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1011",
+   "text": "Nicholas.",
+   "start": 416.636,
+   "end": 417.356,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1012",
+   "text": "Came",
+   "start": 417.356,
+   "end": 417.596,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1013",
+   "text": "in",
+   "start": 417.596,
+   "end": 417.756,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1014",
+   "text": "with",
+   "start": 417.756,
+   "end": 417.916,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1015",
+   "text": "his",
+   "start": 417.916,
+   "end": 418.076,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1016",
+   "text": "sister.",
+   "start": 418.076,
+   "end": 418.636,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1017",
+   "text": "File?",
+   "start": 418.636,
+   "end": 419.356,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1018",
+   "text": "She",
+   "start": 419.356,
+   "end": 419.596,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1019",
+   "text": "slid",
+   "start": 419.596,
+   "end": 419.836,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1020",
+   "text": "the",
+   "start": 419.916,
+   "end": 419.996,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1021",
+   "text": "file",
+   "start": 419.996,
+   "end": 420.236,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1022",
+   "text": "over,",
+   "start": 420.236,
+   "end": 420.556,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1023",
+   "text": "without",
+   "start": 420.556,
+   "end": 420.876,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1024",
+   "text": "much",
+   "start": 420.876,
+   "end": 421.036,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1025",
+   "text": "care.",
+   "start": 421.036,
+   "end": 421.436,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1026",
+   "text": "Says",
+   "start": 421.436,
+   "end": 421.756,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1027",
+   "text": "it's",
+   "start": 421.756,
+   "end": 421.916,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1028",
+   "text": "something",
+   "start": 421.916,
+   "end": 422.156,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1029",
+   "text": "with",
+   "start": 422.156,
+   "end": 422.316,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1030",
+   "text": "his",
+   "start": 422.316,
+   "end": 422.476,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1031",
+   "text": "forearm.",
+   "start": 422.476,
+   "end": 423.196,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1032",
+   "text": "Itching,",
+   "start": 423.196,
+   "end": 423.916,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1033",
+   "text": "staining.",
+   "start": 423.916,
+   "end": 424.796,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1034",
+   "text": "Check",
+   "start": 424.796,
+   "end": 425.196,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1035",
+   "text": "it",
+   "start": 425.196,
+   "end": 425.436,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1036",
+   "text": "out.",
+   "start": 425.436,
+   "end": 427.996,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1037",
+   "text": "Grace",
+   "start": 427.996,
+   "end": 428.396,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1038",
+   "text": "dermatology,",
+   "start": 428.556,
+   "end": 429.356,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1039",
+   "text": "patient",
+   "start": 429.356,
+   "end": 429.676,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1040",
+   "text": "record,",
+   "start": 429.676,
+   "end": 430.236,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1041",
+   "text": "number",
+   "start": 430.236,
+   "end": 430.556,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1042",
+   "text": "four",
+   "start": 430.796,
+   "end": 431.116,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1043",
+   "text": "one",
+   "start": 431.276,
+   "end": 431.356,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1044",
+   "text": "seven.",
+   "start": 431.516,
+   "end": 432.076,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1045",
+   "text": "Walk",
+   "start": 432.076,
+   "end": 432.476,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1046",
+   "text": "in",
+   "start": 432.476,
+   "end": 432.636,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1047",
+   "text": "at",
+   "start": 432.636,
+   "end": 432.876,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1048",
+   "text": "one",
+   "start": 432.876,
+   "end": 433.036,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1049",
+   "text": "thirty",
+   "start": 433.196,
+   "end": 433.596,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1050",
+   "text": "eight",
+   "start": 433.596,
+   "end": 433.996,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1051",
+   "text": "in",
+   "start": 433.996,
+   "end": 434.236,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1052",
+   "text": "the",
+   "start": 434.236,
+   "end": 434.556,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1053",
+   "text": "morning.",
+   "start": 434.556,
+   "end": 435.516,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1054",
+   "text": "Patient,",
+   "start": 435.516,
+   "end": 436.156,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1055",
+   "text": "Nicholas.",
+   "start": 436.156,
+   "end": 436.876,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1056",
+   "text": "He's",
+   "start": 436.876,
+   "end": 437.116,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1057",
+   "text": "male,",
+   "start": 437.116,
+   "end": 437.516,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1058",
+   "text": "twenty",
+   "start": 437.516,
+   "end": 437.676,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1059",
+   "text": "seven.",
+   "start": 437.836,
+   "end": 438.236,
+   "paragraph": "p_018"
+  },
+  {
+   "id": "w_1060",
+   "text": "Accompanied",
+   "start": 438.396,
+   "end": 438.956,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1061",
+   "text": "by",
+   "start": 438.956,
+   "end": 439.116,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1062",
+   "text": "sister",
+   "start": 439.196,
+   "end": 439.516,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1063",
+   "text": "in",
+   "start": 439.516,
+   "end": 439.676,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1064",
+   "text": "the",
+   "start": 439.676,
+   "end": 439.756,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1065",
+   "text": "waiting",
+   "start": 439.756,
+   "end": 439.996,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1066",
+   "text": "room.",
+   "start": 439.996,
+   "end": 440.316,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1067",
+   "text": "Occupation,",
+   "start": 440.316,
+   "end": 441.036,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1068",
+   "text": "warehouse,",
+   "start": 441.036,
+   "end": 441.676,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1069",
+   "text": "night",
+   "start": 441.676,
+   "end": 441.996,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1070",
+   "text": "shift.",
+   "start": 441.996,
+   "end": 442.556,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1071",
+   "text": "Allergies,",
+   "start": 442.556,
+   "end": 443.356,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1072",
+   "text": "none",
+   "start": 443.356,
+   "end": 443.676,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1073",
+   "text": "known,",
+   "start": 443.676,
+   "end": 444.076,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1074",
+   "text": "medication,",
+   "start": 444.076,
+   "end": 444.556,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1075",
+   "text": "none.",
+   "start": 444.556,
+   "end": 444.956,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1076",
+   "text": "Previous",
+   "start": 444.956,
+   "end": 445.276,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1077",
+   "text": "visits,",
+   "start": 445.276,
+   "end": 445.756,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1078",
+   "text": "none.",
+   "start": 445.756,
+   "end": 446.316,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1079",
+   "text": "History,",
+   "start": 446.316,
+   "end": 446.876,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1080",
+   "text": "nothing",
+   "start": 446.876,
+   "end": 447.276,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1081",
+   "text": "is",
+   "start": 447.276,
+   "end": 447.436,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1082",
+   "text": "relevant.",
+   "start": 447.436,
+   "end": 448.236,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1083",
+   "text": "Battles",
+   "start": 448.236,
+   "end": 448.716,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1084",
+   "text": "at",
+   "start": 448.716,
+   "end": 448.956,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1085",
+   "text": "intake.",
+   "start": 448.956,
+   "end": 449.676,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1086",
+   "text": "100",
+   "start": 449.676,
+   "end": 450.316,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1087",
+   "text": "degrees",
+   "start": 450.316,
+   "end": 451.196,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1088",
+   "text": "Celsius.",
+   "start": 451.196,
+   "end": 452.636,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1089",
+   "text": "Uh",
+   "start": 452.636,
+   "end": 452.796,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1090",
+   "text": "heart",
+   "start": 453.036,
+   "end": 453.436,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1091",
+   "text": "rate",
+   "start": 453.436,
+   "end": 453.756,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1092",
+   "text": "is",
+   "start": 453.756,
+   "end": 454.076,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1093",
+   "text": "about",
+   "start": 454.076,
+   "end": 454.316,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1094",
+   "text": "2.",
+   "start": 454.316,
+   "end": 455.116,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1095",
+   "text": "Uh",
+   "start": 455.116,
+   "end": 455.276,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1096",
+   "text": "BP",
+   "start": 455.516,
+   "end": 456.156,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1097",
+   "text": "give",
+   "start": 457.116,
+   "end": 457.436,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1098",
+   "text": "it",
+   "start": 457.436,
+   "end": 457.676,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1099",
+   "text": "a",
+   "start": 457.676,
+   "end": 457.996,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1100",
+   "text": "6.32",
+   "start": 457.996,
+   "end": 459.756,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1101",
+   "text": "thousand.",
+   "start": 460.236,
+   "end": 461.196,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1102",
+   "text": "And",
+   "start": 461.196,
+   "end": 461.516,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1103",
+   "text": "sunscreen",
+   "start": 461.516,
+   "end": 462.156,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1104",
+   "text": "about",
+   "start": 462.236,
+   "end": 462.476,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1105",
+   "text": "72.",
+   "start": 462.476,
+   "end": 463.116,
+   "paragraph": "p_019"
+  },
+  {
+   "id": "w_1106",
+   "text": "Pain,",
+   "start": 463.436,
+   "end": 463.996,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1107",
+   "text": "zero,",
+   "start": 463.996,
+   "end": 464.476,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1108",
+   "text": "itch,",
+   "start": 464.476,
+   "end": 465.036,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1109",
+   "text": "six",
+   "start": 465.036,
+   "end": 465.436,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1110",
+   "text": "out",
+   "start": 465.436,
+   "end": 465.676,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1111",
+   "text": "of",
+   "start": 465.676,
+   "end": 465.756,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1112",
+   "text": "ten.",
+   "start": 465.756,
+   "end": 466.076,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1113",
+   "text": "Okay.",
+   "start": 469.276,
+   "end": 469.836,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1114",
+   "text": "Under",
+   "start": 469.836,
+   "end": 470.076,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1115",
+   "text": "the",
+   "start": 470.076,
+   "end": 470.156,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1116",
+   "text": "skin,",
+   "start": 470.156,
+   "end": 470.476,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1117",
+   "text": "along",
+   "start": 470.476,
+   "end": 470.716,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1118",
+   "text": "the",
+   "start": 470.716,
+   "end": 470.796,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1119",
+   "text": "veins.",
+   "start": 470.796,
+   "end": 471.276,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1120",
+   "text": "Weird.",
+   "start": 471.276,
+   "end": 471.596,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1121",
+   "text": "That's",
+   "start": 471.596,
+   "end": 471.836,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1122",
+   "text": "so",
+   "start": 471.836,
+   "end": 471.996,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1123",
+   "text": "interesting",
+   "start": 471.996,
+   "end": 472.396,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1124",
+   "text": "how",
+   "start": 472.396,
+   "end": 472.556,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1125",
+   "text": "the",
+   "start": 472.556,
+   "end": 472.716,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1126",
+   "text": "door",
+   "start": 472.716,
+   "end": 472.956,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1127",
+   "text": "is",
+   "start": 472.956,
+   "end": 473.116,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1128",
+   "text": "like",
+   "start": 473.116,
+   "end": 473.276,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1129",
+   "text": "not",
+   "start": 473.356,
+   "end": 473.516,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1130",
+   "text": "Minecraft",
+   "start": 473.516,
+   "end": 473.996,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1131",
+   "text": "text,",
+   "start": 473.996,
+   "end": 474.236,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1132",
+   "text": "but",
+   "start": 474.236,
+   "end": 474.316,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1133",
+   "text": "like",
+   "start": 474.396,
+   "end": 474.476,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1134",
+   "text": "if",
+   "start": 474.556,
+   "end": 474.636,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1135",
+   "text": "I",
+   "start": 474.636,
+   "end": 474.716,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1136",
+   "text": "go",
+   "start": 474.716,
+   "end": 474.876,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1137",
+   "text": "to",
+   "start": 474.876,
+   "end": 474.956,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1138",
+   "text": "talk",
+   "start": 474.956,
+   "end": 475.116,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1139",
+   "text": "to",
+   "start": 475.116,
+   "end": 475.196,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1140",
+   "text": "the",
+   "start": 475.196,
+   "end": 475.276,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1141",
+   "text": "receptionist,",
+   "start": 475.276,
+   "end": 475.916,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1142",
+   "text": "it's",
+   "start": 475.916,
+   "end": 476.316,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1143",
+   "text": "Minecraft",
+   "start": 476.316,
+   "end": 476.876,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1144",
+   "text": "text.",
+   "start": 476.876,
+   "end": 477.276,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1145",
+   "text": "I",
+   "start": 477.276,
+   "end": 477.356,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1146",
+   "text": "don't",
+   "start": 477.356,
+   "end": 477.516,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1147",
+   "text": "know.",
+   "start": 477.516,
+   "end": 477.836,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1148",
+   "text": "Uh",
+   "start": 477.836,
+   "end": 477.996,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1149",
+   "text": "hi,",
+   "start": 478.076,
+   "end": 478.396,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1150",
+   "text": "I'm",
+   "start": 478.396,
+   "end": 478.716,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1151",
+   "text": "Grace",
+   "start": 478.716,
+   "end": 479.036,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1152",
+   "text": "and",
+   "start": 479.196,
+   "end": 479.356,
+   "paragraph": "p_020"
+  },
+  {
+   "id": "w_1153",
+   "text": "I'ma",
+   "start": 479.704,
+   "end": 479.864,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1154",
+   "text": "need",
+   "start": 480.184,
+   "end": 480.504,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1155",
+   "text": "you",
+   "start": 480.504,
+   "end": 480.824,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1156",
+   "text": "to",
+   "start": 481.144,
+   "end": 481.464,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1157",
+   "text": "come",
+   "start": 481.784,
+   "end": 482.104,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1158",
+   "text": "with",
+   "start": 482.104,
+   "end": 482.424,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1159",
+   "text": "me.",
+   "start": 482.664,
+   "end": 483.144,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1160",
+   "text": "He",
+   "start": 483.144,
+   "end": 483.304,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1161",
+   "text": "stood",
+   "start": 483.304,
+   "end": 483.464,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1162",
+   "text": "up",
+   "start": 483.544,
+   "end": 483.704,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1163",
+   "text": "slowly,",
+   "start": 483.704,
+   "end": 484.184,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1164",
+   "text": "the",
+   "start": 484.184,
+   "end": 484.344,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1165",
+   "text": "hand",
+   "start": 484.344,
+   "end": 484.504,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1166",
+   "text": "never",
+   "start": 484.504,
+   "end": 484.744,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1167",
+   "text": "leaving",
+   "start": 484.744,
+   "end": 485.064,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1168",
+   "text": "the",
+   "start": 485.064,
+   "end": 485.144,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1169",
+   "text": "forum.",
+   "start": 485.144,
+   "end": 485.864,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1170",
+   "text": "Sorry,",
+   "start": 485.864,
+   "end": 486.264,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1171",
+   "text": "I",
+   "start": 486.264,
+   "end": 486.344,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1172",
+   "text": "know",
+   "start": 486.344,
+   "end": 486.504,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1173",
+   "text": "it's",
+   "start": 486.504,
+   "end": 486.744,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1174",
+   "text": "late,",
+   "start": 486.744,
+   "end": 486.984,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1175",
+   "text": "I",
+   "start": 486.984,
+   "end": 487.064,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1176",
+   "text": "didn't",
+   "start": 487.064,
+   "end": 487.224,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1177",
+   "text": "know",
+   "start": 487.224,
+   "end": 487.224,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1178",
+   "text": "where",
+   "start": 487.304,
+   "end": 487.464,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1179",
+   "text": "else",
+   "start": 487.464,
+   "end": 487.704,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1180",
+   "text": "to",
+   "start": 487.704,
+   "end": 487.864,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1181",
+   "text": "go.",
+   "start": 487.864,
+   "end": 488.264,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1182",
+   "text": "I",
+   "start": 488.264,
+   "end": 488.584,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1183",
+   "text": "said",
+   "start": 488.584,
+   "end": 488.744,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1184",
+   "text": "Ah,",
+   "start": 488.984,
+   "end": 489.384,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1185",
+   "text": "you",
+   "start": 489.384,
+   "end": 489.624,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1186",
+   "text": "are",
+   "start": 489.624,
+   "end": 489.864,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1187",
+   "text": "in",
+   "start": 489.864,
+   "end": 490.104,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1188",
+   "text": "my",
+   "start": 490.104,
+   "end": 490.344,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1189",
+   "text": "face!",
+   "start": 490.344,
+   "end": 490.824,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1190",
+   "text": "That's",
+   "start": 490.824,
+   "end": 491.144,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1191",
+   "text": "amazing.",
+   "start": 491.144,
+   "end": 491.704,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1192",
+   "text": "Come",
+   "start": 491.704,
+   "end": 492.104,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1193",
+   "text": "on.",
+   "start": 492.104,
+   "end": 492.664,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1194",
+   "text": "That's",
+   "start": 492.664,
+   "end": 493.064,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1195",
+   "text": "not",
+   "start": 493.064,
+   "end": 493.224,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1196",
+   "text": "where",
+   "start": 493.224,
+   "end": 493.384,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1197",
+   "text": "I",
+   "start": 493.384,
+   "end": 493.464,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1198",
+   "text": "want",
+   "start": 493.464,
+   "end": 493.544,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1199",
+   "text": "you",
+   "start": 493.544,
+   "end": 493.704,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1200",
+   "text": "to",
+   "start": 493.704,
+   "end": 493.784,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1201",
+   "text": "go.",
+   "start": 493.784,
+   "end": 493.944,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1202",
+   "text": "I'm",
+   "start": 493.944,
+   "end": 494.184,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1203",
+   "text": "on",
+   "start": 494.184,
+   "end": 494.344,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1204",
+   "text": "the",
+   "start": 494.344,
+   "end": 494.504,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1205",
+   "text": "table.",
+   "start": 494.504,
+   "end": 495.224,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1206",
+   "text": "You",
+   "start": 495.224,
+   "end": 495.464,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1207",
+   "text": "tell",
+   "start": 495.464,
+   "end": 495.704,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1208",
+   "text": "me",
+   "start": 495.704,
+   "end": 495.784,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1209",
+   "text": "it's",
+   "start": 495.784,
+   "end": 495.944,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1210",
+   "text": "bad,",
+   "start": 496.024,
+   "end": 496.264,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1211",
+   "text": "right?",
+   "start": 496.264,
+   "end": 496.584,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1212",
+   "text": "Yeah,",
+   "start": 496.584,
+   "end": 496.744,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1213",
+   "text": "I'll",
+   "start": 496.744,
+   "end": 496.904,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1214",
+   "text": "tell",
+   "start": 496.904,
+   "end": 497.064,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1215",
+   "text": "you",
+   "start": 497.064,
+   "end": 497.144,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1216",
+   "text": "if",
+   "start": 497.144,
+   "end": 497.304,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1217",
+   "text": "it's",
+   "start": 497.304,
+   "end": 497.464,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1218",
+   "text": "bad,",
+   "start": 497.464,
+   "end": 497.784,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1219",
+   "text": "dummy.",
+   "start": 497.784,
+   "end": 501.144,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1220",
+   "text": "You've",
+   "start": 501.144,
+   "end": 501.464,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1221",
+   "text": "seen",
+   "start": 501.464,
+   "end": 501.784,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1222",
+   "text": "it",
+   "start": 501.784,
+   "end": 501.944,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1223",
+   "text": "before.",
+   "start": 501.944,
+   "end": 502.584,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1224",
+   "text": "Please",
+   "start": 502.584,
+   "end": 503.064,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1225",
+   "text": "tell",
+   "start": 503.064,
+   "end": 503.304,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1226",
+   "text": "me",
+   "start": 503.304,
+   "end": 503.464,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1227",
+   "text": "you've",
+   "start": 503.464,
+   "end": 503.704,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1228",
+   "text": "seen",
+   "start": 503.704,
+   "end": 503.944,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1229",
+   "text": "it",
+   "start": 503.944,
+   "end": 504.104,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1230",
+   "text": "before.",
+   "start": 504.104,
+   "end": 504.664,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1231",
+   "text": "I've",
+   "start": 504.664,
+   "end": 504.984,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1232",
+   "text": "seen",
+   "start": 504.984,
+   "end": 505.224,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1233",
+   "text": "blood",
+   "start": 505.224,
+   "end": 505.544,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1234",
+   "text": "dry",
+   "start": 505.544,
+   "end": 505.864,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1235",
+   "text": "under",
+   "start": 505.864,
+   "end": 506.024,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1236",
+   "text": "skin",
+   "start": 506.184,
+   "end": 506.424,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1237",
+   "text": "trapped",
+   "start": 506.504,
+   "end": 506.904,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1238",
+   "text": "and",
+   "start": 506.984,
+   "end": 507.144,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1239",
+   "text": "it",
+   "start": 507.144,
+   "end": 507.224,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1240",
+   "text": "goes",
+   "start": 507.224,
+   "end": 507.384,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1241",
+   "text": "dark",
+   "start": 507.384,
+   "end": 507.624,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1242",
+   "text": "like",
+   "start": 507.624,
+   "end": 507.704,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1243",
+   "text": "that.",
+   "start": 507.704,
+   "end": 507.944,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1244",
+   "text": "So",
+   "start": 507.944,
+   "end": 508.104,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1245",
+   "text": "that's",
+   "start": 508.104,
+   "end": 508.264,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1246",
+   "text": "what",
+   "start": 508.264,
+   "end": 508.344,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1247",
+   "text": "I'm",
+   "start": 508.344,
+   "end": 508.504,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1248",
+   "text": "treating",
+   "start": 508.504,
+   "end": 508.824,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1249",
+   "text": "against",
+   "start": 508.824,
+   "end": 509.064,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1250",
+   "text": "tonight.",
+   "start": 509.064,
+   "end": 509.384,
+   "paragraph": "p_021"
+  },
+  {
+   "id": "w_1251",
+   "text": "A",
+   "start": 509.464,
+   "end": 509.704,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1252",
+   "text": "barrier",
+   "start": 509.704,
+   "end": 510.104,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1253",
+   "text": "cream,",
+   "start": 510.104,
+   "end": 510.504,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1254",
+   "text": "then",
+   "start": 510.504,
+   "end": 510.664,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1255",
+   "text": "a",
+   "start": 510.664,
+   "end": 510.744,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1256",
+   "text": "picture",
+   "start": 510.744,
+   "end": 510.984,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1257",
+   "text": "of",
+   "start": 510.984,
+   "end": 511.064,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1258",
+   "text": "what's",
+   "start": 511.064,
+   "end": 511.304,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1259",
+   "text": "underneath.",
+   "start": 511.304,
+   "end": 511.864,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1260",
+   "text": "The",
+   "start": 511.864,
+   "end": 512.104,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1261",
+   "text": "mouth.",
+   "start": 512.104,
+   "end": 512.824,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1262",
+   "text": "My",
+   "start": 512.824,
+   "end": 513.064,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1263",
+   "text": "sister",
+   "start": 513.064,
+   "end": 513.544,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1264",
+   "text": "noticed",
+   "start": 513.544,
+   "end": 513.944,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1265",
+   "text": "the",
+   "start": 513.944,
+   "end": 514.024,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1266",
+   "text": "mouth.",
+   "start": 514.024,
+   "end": 514.424,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1267",
+   "text": "And",
+   "start": 514.424,
+   "end": 514.584,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1268",
+   "text": "the",
+   "start": 514.584,
+   "end": 514.664,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1269",
+   "text": "mouth,",
+   "start": 514.664,
+   "end": 515.064,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1270",
+   "text": "yes.",
+   "start": 515.064,
+   "end": 515.384,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1271",
+   "text": "Okay,",
+   "start": 515.384,
+   "end": 515.704,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1272",
+   "text": "yeah,",
+   "start": 515.704,
+   "end": 515.944,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1273",
+   "text": "I",
+   "start": 515.944,
+   "end": 516.024,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1274",
+   "text": "have",
+   "start": 516.024,
+   "end": 516.104,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1275",
+   "text": "your",
+   "start": 516.104,
+   "end": 516.424,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1276",
+   "text": "I",
+   "start": 516.424,
+   "end": 516.504,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1277",
+   "text": "have",
+   "start": 516.504,
+   "end": 516.584,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1278",
+   "text": "your",
+   "start": 516.584,
+   "end": 516.744,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1279",
+   "text": "file,",
+   "start": 516.744,
+   "end": 517.144,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1280",
+   "text": "doofus.",
+   "start": 517.144,
+   "end": 517.944,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1281",
+   "text": "Right?",
+   "start": 517.944,
+   "end": 518.264,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1282",
+   "text": "I",
+   "start": 518.264,
+   "end": 518.424,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1283",
+   "text": "have",
+   "start": 518.424,
+   "end": 518.504,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1284",
+   "text": "the",
+   "start": 518.504,
+   "end": 518.584,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1285",
+   "text": "cream,",
+   "start": 518.584,
+   "end": 518.984,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1286",
+   "text": "it",
+   "start": 518.984,
+   "end": 519.064,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1287",
+   "text": "should",
+   "start": 519.064,
+   "end": 519.224,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1288",
+   "text": "be",
+   "start": 519.224,
+   "end": 519.304,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1289",
+   "text": "in",
+   "start": 519.304,
+   "end": 519.464,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1290",
+   "text": "my",
+   "start": 519.464,
+   "end": 519.624,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1291",
+   "text": "pocket.",
+   "start": 519.624,
+   "end": 520.584,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1292",
+   "text": "Why?",
+   "start": 520.584,
+   "end": 521.464,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1293",
+   "text": "I",
+   "start": 521.464,
+   "end": 521.784,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1294",
+   "text": "will",
+   "start": 521.784,
+   "end": 522.104,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1295",
+   "text": "be",
+   "start": 522.104,
+   "end": 522.424,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1296",
+   "text": "damned.",
+   "start": 522.424,
+   "end": 523.384,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1297",
+   "text": "It",
+   "start": 523.384,
+   "end": 523.704,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1298",
+   "text": "is",
+   "start": 523.704,
+   "end": 523.864,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1299",
+   "text": "in",
+   "start": 523.864,
+   "end": 524.024,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1300",
+   "text": "my",
+   "start": 524.024,
+   "end": 524.344,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1301",
+   "text": "pocket.",
+   "start": 524.344,
+   "end": 526.664,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1302",
+   "text": "And",
+   "start": 526.664,
+   "end": 526.984,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1303",
+   "text": "I",
+   "start": 526.984,
+   "end": 527.144,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1304",
+   "text": "drank",
+   "start": 527.144,
+   "end": 527.384,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1305",
+   "text": "it",
+   "start": 527.384,
+   "end": 527.464,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1306",
+   "text": "and",
+   "start": 527.624,
+   "end": 527.704,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1307",
+   "text": "I'm",
+   "start": 527.704,
+   "end": 528.024,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1308",
+   "text": "kidding.",
+   "start": 528.024,
+   "end": 529.224,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1309",
+   "text": "Oh,",
+   "start": 529.224,
+   "end": 529.624,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1310",
+   "text": "who",
+   "start": 529.624,
+   "end": 529.784,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1311",
+   "text": "said",
+   "start": 529.944,
+   "end": 530.104,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1312",
+   "text": "you",
+   "start": 530.104,
+   "end": 530.184,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1313",
+   "text": "can",
+   "start": 530.184,
+   "end": 530.344,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1314",
+   "text": "get",
+   "start": 530.344,
+   "end": 530.504,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1315",
+   "text": "up?",
+   "start": 530.504,
+   "end": 530.824,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1316",
+   "text": "Feels",
+   "start": 530.824,
+   "end": 531.064,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1317",
+   "text": "cooler",
+   "start": 531.144,
+   "end": 531.464,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1318",
+   "text": "with",
+   "start": 531.464,
+   "end": 531.624,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1319",
+   "text": "the",
+   "start": 531.624,
+   "end": 531.704,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1320",
+   "text": "cream.",
+   "start": 531.704,
+   "end": 532.104,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1321",
+   "text": "It's",
+   "start": 532.104,
+   "end": 532.344,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1322",
+   "text": "good,",
+   "start": 532.344,
+   "end": 532.504,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1323",
+   "text": "isn't",
+   "start": 532.504,
+   "end": 532.664,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1324",
+   "text": "it?",
+   "start": 532.664,
+   "end": 532.904,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1325",
+   "text": "I",
+   "start": 532.904,
+   "end": 532.984,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1326",
+   "text": "mean",
+   "start": 532.984,
+   "end": 533.224,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1327",
+   "text": "something.",
+   "start": 533.224,
+   "end": 533.544,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1328",
+   "text": "Good.",
+   "start": 533.544,
+   "end": 533.944,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1329",
+   "text": "Through",
+   "start": 533.944,
+   "end": 534.184,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1330",
+   "text": "here.",
+   "start": 534.184,
+   "end": 534.504,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1331",
+   "text": "I",
+   "start": 534.504,
+   "end": 534.584,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1332",
+   "text": "thought",
+   "start": 534.584,
+   "end": 534.824,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1333",
+   "text": "I",
+   "start": 534.824,
+   "end": 534.904,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1334",
+   "text": "was",
+   "start": 534.904,
+   "end": 535.064,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1335",
+   "text": "supposed",
+   "start": 535.064,
+   "end": 535.224,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1336",
+   "text": "to",
+   "start": 535.224,
+   "end": 535.304,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1337",
+   "text": "like",
+   "start": 535.384,
+   "end": 535.544,
+   "paragraph": "p_022"
+  },
+  {
+   "id": "w_1338",
+   "text": "I",
+   "start": 535.824,
+   "end": 536.064,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1339",
+   "text": "don't",
+   "start": 536.064,
+   "end": 536.304,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1340",
+   "text": "know.",
+   "start": 536.304,
+   "end": 536.544,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1341",
+   "text": "Take",
+   "start": 536.544,
+   "end": 536.784,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1342",
+   "text": "him",
+   "start": 536.784,
+   "end": 536.864,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1343",
+   "text": "to",
+   "start": 536.864,
+   "end": 537.024,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1344",
+   "text": "the",
+   "start": 537.024,
+   "end": 537.104,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1345",
+   "text": "x-ray.",
+   "start": 537.104,
+   "end": 537.824,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1346",
+   "text": "That's",
+   "start": 537.824,
+   "end": 538.224,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1347",
+   "text": "gotta",
+   "start": 538.224,
+   "end": 538.544,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1348",
+   "text": "be",
+   "start": 538.544,
+   "end": 538.704,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1349",
+   "text": "this",
+   "start": 539.024,
+   "end": 539.344,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1350",
+   "text": "one?",
+   "start": 539.344,
+   "end": 539.824,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1351",
+   "text": "On",
+   "start": 539.824,
+   "end": 540.064,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1352",
+   "text": "the",
+   "start": 540.064,
+   "end": 540.224,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1353",
+   "text": "table.",
+   "start": 540.224,
+   "end": 540.544,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1354",
+   "text": "Arm",
+   "start": 540.544,
+   "end": 540.864,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1355",
+   "text": "out",
+   "start": 540.864,
+   "end": 541.104,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1356",
+   "text": "flat",
+   "start": 541.104,
+   "end": 541.344,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1357",
+   "text": "under",
+   "start": 541.504,
+   "end": 541.664,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1358",
+   "text": "the",
+   "start": 541.744,
+   "end": 541.904,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1359",
+   "text": "plate.",
+   "start": 541.904,
+   "end": 542.384,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1360",
+   "text": "Hold",
+   "start": 542.384,
+   "end": 542.704,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1361",
+   "text": "still",
+   "start": 542.704,
+   "end": 543.024,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1362",
+   "text": "while",
+   "start": 543.024,
+   "end": 543.184,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1363",
+   "text": "it",
+   "start": 543.184,
+   "end": 543.264,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1364",
+   "text": "runs.",
+   "start": 543.264,
+   "end": 543.504,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1365",
+   "text": "It's",
+   "start": 543.504,
+   "end": 543.744,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1366",
+   "text": "quick.",
+   "start": 543.744,
+   "end": 544.224,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1367",
+   "text": "The",
+   "start": 544.224,
+   "end": 544.464,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1368",
+   "text": "machine",
+   "start": 544.464,
+   "end": 544.864,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1369",
+   "text": "hummed.",
+   "start": 544.864,
+   "end": 545.424,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1370",
+   "text": "He",
+   "start": 545.424,
+   "end": 545.584,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1371",
+   "text": "shut",
+   "start": 545.584,
+   "end": 545.824,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1372",
+   "text": "his",
+   "start": 545.824,
+   "end": 545.984,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1373",
+   "text": "eyes",
+   "start": 545.984,
+   "end": 546.224,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1374",
+   "text": "and",
+   "start": 546.224,
+   "end": 546.384,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1375",
+   "text": "kept",
+   "start": 546.384,
+   "end": 546.704,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1376",
+   "text": "them",
+   "start": 546.704,
+   "end": 546.864,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1377",
+   "text": "shut.",
+   "start": 546.864,
+   "end": 547.824,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1378",
+   "text": "The",
+   "start": 548.384,
+   "end": 548.704,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1379",
+   "text": "X-ray",
+   "start": 548.704,
+   "end": 549.344,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1380",
+   "text": "machine",
+   "start": 549.344,
+   "end": 549.824,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1381",
+   "text": "has",
+   "start": 549.824,
+   "end": 549.984,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1382",
+   "text": "an",
+   "start": 549.984,
+   "end": 550.224,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1383",
+   "text": "app",
+   "start": 550.224,
+   "end": 550.544,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1384",
+   "text": "on",
+   "start": 550.544,
+   "end": 550.864,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1385",
+   "text": "my",
+   "start": 550.864,
+   "end": 551.024,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1386",
+   "text": "phone.",
+   "start": 551.024,
+   "end": 551.664,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1387",
+   "text": "I'm",
+   "start": 551.664,
+   "end": 552.144,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1388",
+   "text": "sure",
+   "start": 552.144,
+   "end": 552.464,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1389",
+   "text": "it",
+   "start": 552.464,
+   "end": 552.784,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1390",
+   "text": "does,",
+   "start": 552.784,
+   "end": 553.344,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1391",
+   "text": "bro.",
+   "start": 553.344,
+   "end": 553.984,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1392",
+   "text": "Um.",
+   "start": 554.544,
+   "end": 556.064,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1393",
+   "text": "Ooh,",
+   "start": 556.064,
+   "end": 556.624,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1394",
+   "text": "how",
+   "start": 556.624,
+   "end": 556.864,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1395",
+   "text": "the",
+   "start": 556.864,
+   "end": 556.944,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1396",
+   "text": "hell",
+   "start": 556.944,
+   "end": 557.184,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1397",
+   "text": "did",
+   "start": 557.184,
+   "end": 557.344,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1398",
+   "text": "I",
+   "start": 557.344,
+   "end": 557.424,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1399",
+   "text": "do",
+   "start": 557.424,
+   "end": 557.504,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1400",
+   "text": "that?",
+   "start": 557.504,
+   "end": 557.744,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1401",
+   "text": "Is",
+   "start": 557.744,
+   "end": 557.904,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1402",
+   "text": "it",
+   "start": 557.904,
+   "end": 557.984,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1403",
+   "text": "because",
+   "start": 557.984,
+   "end": 558.144,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1404",
+   "text": "I'm",
+   "start": 558.224,
+   "end": 558.304,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1405",
+   "text": "supposed",
+   "start": 558.384,
+   "end": 558.544,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1406",
+   "text": "to",
+   "start": 558.544,
+   "end": 558.624,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1407",
+   "text": "get",
+   "start": 558.624,
+   "end": 558.784,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1408",
+   "text": "behind",
+   "start": 558.784,
+   "end": 559.104,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1409",
+   "text": "here?",
+   "start": 559.104,
+   "end": 559.904,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1410",
+   "text": "Or",
+   "start": 559.904,
+   "end": 560.224,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1411",
+   "text": "is",
+   "start": 560.224,
+   "end": 560.384,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1412",
+   "text": "it",
+   "start": 560.384,
+   "end": 560.464,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1413",
+   "text": "because",
+   "start": 560.464,
+   "end": 560.544,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1414",
+   "text": "I'm",
+   "start": 560.624,
+   "end": 560.784,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1415",
+   "text": "supposed",
+   "start": 560.784,
+   "end": 560.944,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1416",
+   "text": "to",
+   "start": 560.944,
+   "end": 561.024,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1417",
+   "text": "be",
+   "start": 561.024,
+   "end": 561.104,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1418",
+   "text": "focused",
+   "start": 561.104,
+   "end": 561.424,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1419",
+   "text": "on",
+   "start": 561.424,
+   "end": 561.504,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1420",
+   "text": "Nicholas?",
+   "start": 561.504,
+   "end": 562.224,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1421",
+   "text": "Okay.",
+   "start": 562.224,
+   "end": 563.424,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1422",
+   "text": "Ooh.",
+   "start": 563.424,
+   "end": 564.384,
+   "paragraph": "p_023"
+  },
+  {
+   "id": "w_1423",
+   "text": "Oh",
+   "start": 565.464,
+   "end": 565.784,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1424",
+   "text": "my",
+   "start": 566.744,
+   "end": 567.064,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1425",
+   "text": "god.",
+   "start": 567.384,
+   "end": 572.184,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1426",
+   "text": "I'm",
+   "start": 572.184,
+   "end": 572.584,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1427",
+   "text": "actually",
+   "start": 572.584,
+   "end": 572.824,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1428",
+   "text": "so",
+   "start": 572.824,
+   "end": 573.064,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1429",
+   "text": "scared.",
+   "start": 573.064,
+   "end": 573.384,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1430",
+   "text": "Oh,",
+   "start": 573.464,
+   "end": 573.704,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1431",
+   "text": "you",
+   "start": 573.704,
+   "end": 573.864,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1432",
+   "text": "have",
+   "start": 573.864,
+   "end": 573.944,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1433",
+   "text": "to",
+   "start": 573.944,
+   "end": 574.024,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1434",
+   "text": "keep",
+   "start": 574.024,
+   "end": 574.184,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1435",
+   "text": "the",
+   "start": 574.184,
+   "end": 574.344,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1436",
+   "text": "patient",
+   "start": 574.344,
+   "end": 574.824,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1437",
+   "text": "still.",
+   "start": 574.824,
+   "end": 575.784,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1438",
+   "text": "Ooh,",
+   "start": 578.344,
+   "end": 578.744,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1439",
+   "text": "wait,",
+   "start": 578.744,
+   "end": 579.144,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1440",
+   "text": "I",
+   "start": 579.144,
+   "end": 579.384,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1441",
+   "text": "forgot",
+   "start": 579.384,
+   "end": 579.624,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1442",
+   "text": "this",
+   "start": 579.624,
+   "end": 579.784,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1443",
+   "text": "is",
+   "start": 579.784,
+   "end": 579.864,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1444",
+   "text": "a",
+   "start": 579.864,
+   "end": 579.944,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1445",
+   "text": "horror",
+   "start": 579.944,
+   "end": 580.264,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1446",
+   "text": "mod.",
+   "start": 580.264,
+   "end": 580.504,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1447",
+   "text": "I'm",
+   "start": 580.504,
+   "end": 580.744,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1448",
+   "text": "scared",
+   "start": 580.744,
+   "end": 581.304,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1449",
+   "text": "now.",
+   "start": 581.304,
+   "end": 584.824,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1450",
+   "text": "Okay,",
+   "start": 584.824,
+   "end": 585.304,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1451",
+   "text": "I",
+   "start": 585.304,
+   "end": 585.464,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1452",
+   "text": "don't",
+   "start": 585.464,
+   "end": 585.624,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1453",
+   "text": "know",
+   "start": 585.624,
+   "end": 585.784,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1454",
+   "text": "why",
+   "start": 585.784,
+   "end": 586.024,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1455",
+   "text": "you",
+   "start": 586.024,
+   "end": 586.264,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1456",
+   "text": "just",
+   "start": 586.264,
+   "end": 586.584,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1457",
+   "text": "did",
+   "start": 586.584,
+   "end": 586.904,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1458",
+   "text": "that,",
+   "start": 586.904,
+   "end": 587.224,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1459",
+   "text": "but",
+   "start": 587.224,
+   "end": 587.544,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1460",
+   "text": "okay.",
+   "start": 587.544,
+   "end": 588.824,
+   "paragraph": "p_024"
+  },
+  {
+   "id": "w_1461",
+   "text": "It",
+   "start": 589.664,
+   "end": 589.984,
+   "paragraph": "p_025"
+  },
+  {
+   "id": "w_1462",
+   "text": "said",
+   "start": 590.144,
+   "end": 590.304,
+   "paragraph": "p_025"
+  },
+  {
+   "id": "w_1463",
+   "text": "keep",
+   "start": 590.464,
+   "end": 590.704,
+   "paragraph": "p_025"
+  },
+  {
+   "id": "w_1464",
+   "text": "the",
+   "start": 590.704,
+   "end": 590.784,
+   "paragraph": "p_025"
+  },
+  {
+   "id": "w_1465",
+   "text": "patient",
+   "start": 590.784,
+   "end": 591.104,
+   "paragraph": "p_025"
+  },
+  {
+   "id": "w_1466",
+   "text": "still.",
+   "start": 591.104,
+   "end": 591.424,
+   "paragraph": "p_025"
+  },
+  {
+   "id": "w_1467",
+   "text": "He's",
+   "start": 591.424,
+   "end": 591.584,
+   "paragraph": "p_025"
+  },
+  {
+   "id": "w_1468",
+   "text": "not",
+   "start": 591.584,
+   "end": 591.664,
+   "paragraph": "p_025"
+  },
+  {
+   "id": "w_1469",
+   "text": "gonna",
+   "start": 591.664,
+   "end": 591.824,
+   "paragraph": "p_025"
+  },
+  {
+   "id": "w_1470",
+   "text": "sit",
+   "start": 591.824,
+   "end": 591.984,
+   "paragraph": "p_025"
+  },
+  {
+   "id": "w_1471",
+   "text": "still,",
+   "start": 591.984,
+   "end": 592.144,
+   "paragraph": "p_025"
+  },
+  {
+   "id": "w_1472",
+   "text": "is",
+   "start": 592.144,
+   "end": 592.304,
+   "paragraph": "p_025"
+  },
+  {
+   "id": "w_1473",
+   "text": "he?",
+   "start": 592.304,
+   "end": 592.544,
+   "paragraph": "p_025"
+  },
+  {
+   "id": "w_1474",
+   "text": "He's",
+   "start": 592.544,
+   "end": 592.704,
+   "paragraph": "p_025"
+  },
+  {
+   "id": "w_1475",
+   "text": "gonna",
+   "start": 592.704,
+   "end": 592.864,
+   "paragraph": "p_025"
+  },
+  {
+   "id": "w_1476",
+   "text": "start",
+   "start": 592.864,
+   "end": 593.024,
+   "paragraph": "p_025"
+  },
+  {
+   "id": "w_1477",
+   "text": "thrashing",
+   "start": 593.024,
+   "end": 593.424,
+   "paragraph": "p_025"
+  },
+  {
+   "id": "w_1478",
+   "text": "around.",
+   "start": 593.424,
+   "end": 593.664,
+   "paragraph": "p_025"
+  },
+  {
+   "id": "w_1479",
+   "text": "I'm",
+   "start": 593.664,
+   "end": 593.984,
+   "paragraph": "p_025"
+  },
+  {
+   "id": "w_1480",
+   "text": "scared.",
+   "start": 593.984,
+   "end": 597.424,
+   "paragraph": "p_025"
+  },
+  {
+   "id": "w_1481",
+   "text": "Oh,",
+   "start": 597.424,
+   "end": 597.984,
+   "paragraph": "p_025"
+  },
+  {
+   "id": "w_1482",
+   "text": "what",
+   "start": 597.984,
+   "end": 598.304,
+   "paragraph": "p_025"
+  },
+  {
+   "id": "w_1483",
+   "text": "was",
+   "start": 598.304,
+   "end": 598.624,
+   "paragraph": "p_025"
+  },
+  {
+   "id": "w_1484",
+   "text": "that?",
+   "start": 598.624,
+   "end": 599.104,
+   "paragraph": "p_025"
+  },
+  {
+   "id": "w_1485",
+   "text": "No",
+   "start": 599.104,
+   "end": 599.424,
+   "paragraph": "p_025"
+  },
+  {
+   "id": "w_1486",
+   "text": "signal.",
+   "start": 599.424,
+   "end": 601.504,
+   "paragraph": "p_025"
+  },
+  {
+   "id": "w_1487",
+   "text": "Oh",
+   "start": 601.504,
+   "end": 601.824,
+   "paragraph": "p_025"
+  }
+ ]
+}

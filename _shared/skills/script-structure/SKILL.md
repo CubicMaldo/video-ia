@@ -7,7 +7,7 @@ description: Paso R del método SCRIPT. Construye episodes/<ep>/script.md sobre 
 
 ## Estructuras por duración
 
-- **Short entretenimiento / animación faceless (sin rango fijo):** Hook 0–1 s · Setup mínimo (~15 %) · Escalada (~40 %) · Payoff (~45 %) → **«Comenta PALABRA» (≤ 2 s) escrito encima del remate y cortar en seco; a veces, en series, «Sigue para ver más»** (sin despedidas; un loop solo sirve si no añade 1–2 s muertos). En todos los formatos el video cierra con «Comenta PALABRA» (o, a veces, «Sigue para ver más»). Nunca usar CTAs manipulativos o *spammy* (*"dale like o te pasa X"*, política de interacción falsa de YouTube).
+- **Short entretenimiento / animación faceless (sin rango fijo):** Hook 0–1 s · Setup mínimo (~15 %) · Escalada (~40 %) · Payoff (~45 %) → **un solo CTA (≤ 2 s) encima del remate y cortar en seco** (sin despedidas; un loop solo sirve si no añade 1–2 s muertos). El CTA se elige en el brief (pregunta concreta sobre algo que se ve, «Comenta PALABRA» o «Sigue para…»), nunca dos seguidos. Nunca usar CTAs manipulativos o *spammy* (*"dale like o te pasa X"*, política de interacción falsa de YouTube).
 - **Short B2B / venta (15–90 s):** Hook 0–2 s · Problema/contexto ~15 % · Prueba real ~40 % · Solución ~35 % · CTA breve y directo (2–3 s).
 - **Largo (5 min+):** Hook en `0–30 s` (**protocolo abajo**) · 3–5 capítulos (cada uno con re-hook) · CTA medio (suscripción o recurso) · Payoff · Outro hacia el siguiente video.
 

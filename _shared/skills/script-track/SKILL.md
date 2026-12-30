@@ -36,7 +36,7 @@ Cada techo pide un arreglo distinto; aplicar el remedio del techo equivocado rom
 ## Procedimiento
 
 1. Pide al usuario (no inventes cifras) los últimos N videos: hook, vistas, *Viewed vs. Swiped Away* (Shorts) o CTR (largo), retención 30 s, tiempo promedio visto en segundos (`avd_sec`) y porcentaje (`avd_pct`), compartidos, punto de caída y (si es canal comercial) clics/leads.
-2. Actualiza `episodes/retention-tracker.csv` (plantilla en `_shared/templates/retention-tracker.csv`), calculando la **mediana de vistas de los últimos 20 Shorts** (`median_20_views`) y el ratio `views / mediana` (`hit_ratio`).
+2. Actualiza `episodes/retention-tracker.csv` (plantilla en `_shared/templates/retention-tracker.csv`), calculando la **mediana de vistas interesadas de los últimos 20 Shorts** (`median_20_views`) y el ratio `engaged_views / mediana` (`hit_ratio`).
 3. Marca como **hits** los episodios con `hit_ratio ≥ 3` (aunque sean pocos miles de vistas) y compáralos lado a lado: formato, primer segundo sin sonido y tipo de idea.
 4. Aplica las reglas de iteración:
    - **1 debilidad por subida:** elige **un único cuello de botella** del episodio recién medido (ej. intro `0–8 s`, portada, caída a mitad → falta progresión), escríbelo en `next_experiment` y **cópialo al campo «Único experimento» del siguiente `brief.md`**. No cambies 5 cosas a la vez.

@@ -73,7 +73,7 @@ face(p, 150, "triste")
 | Partículas planas: `burst` (cuadritos de color, solo episodios anteriores) y `particula` (corazón, llama, humo: cualquier textura de `textures/particle`) | `tools/blender/mc_particulas.py` |
 | Terreno real de un save, con bloques de mods | `tools/blender/mc_world.py` (`extraer`, `terreno`) |
 | Utilería con el modelo del juego y todas sus caras (cama, cofre, mesa…), en cualquier color | `bloques(col, celdas, nombre)` en `tools/blender/mc_world.py`; `cama` en `ep04-sift/blender/refugio.py` |
-| Mobs de un mod con sus animaciones, y armadura | `tools/blender/mc_mobs.py` (`mob`, `clip`, `mezcla`, `armadura`) |
+| Mobs de un mod con sus animaciones, y armadura | `tools/blender/mc_mobs.py` (`mob`, `clip`, `superpone`, `armadura`) |
 | The Sift: cielo y niebla por marea, ichor, portal y `Lugar` para colocar el terreno en cada plano | `tools/blender/mc_sift.py` |
 | **Explosión 2.5D con deformación pixelada de bordes** (nube/onda 2.5D sin humo realista + compositor que pixela y desplaza los bordes de los modelos situados enfrente + *impact flash* de 2–3 cuadros) | Receta en `references/skitlessq-style.md` §3 *(construir nodo reutilizable en `mc_episode.py` en el primer episodio con explosión)* |
 

@@ -78,6 +78,8 @@ El sol se prueba con rayos: si hay terreno delante del personaje, sube y despué
 
 **Fuentes de luz.** Todo lo que brilla en la historia emite de verdad: núcleo claro, borde de color, halo y luz sobre lo que tiene cerca. `K.emisor(plano, objeto, rgb)` convierte un objeto; con `alcance` sirve para rayos verticales, como los de los bloques de nota de la ciudad antigua. `fuentes` hace lo mismo con un farol del terreno. Si el color se pierde en blanco, baja `nucleo` o `fuerza`.
 
+**Rayos de luz.** Solo donde algo a la vista recorta la luz (huecos en el techo de una cueva, copas de árboles) y con el sol de lado o detrás, nunca de frente. Al aire libre no se ponen: en la entrada de la montaña de `ep04-sift` parecían pegados encima (usuario, 2026-12-27). Bajan desde fuera del encuadre durante toda la toma, también con paneo o zoom: nunca se ve dónde empiezan. Solo existen en calidad final, así que se miran en `lamina-final`, no en el borrador.
+
 **Oclusión ambiental.** `materiales()` oscurece los rincones a menos de 0,8 bloques, conservando su color. Las plantas no la llevan: van oscuras abajo y claras arriba.
 
 **Materiales.** Rugosidad y brillo: piel 0,55 y 0,35; armadura 0,3 y 0,7; mobs 0,6 y 0,3; objetos 0,4 y 0,5; bloques 0,82 y 0,22. Las texturas no se tocan. El bisel mide 0,003 bloques, con un solo corte: la arista se ve afilada y solo deja un hilo de luz. No aparece donde dos piezas se juntan.

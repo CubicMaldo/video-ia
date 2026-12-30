@@ -73,12 +73,15 @@ powershell -ExecutionPolicy Bypass -File tools\colab-render.ps1 -Blend episodes\
 |---|---|---|
 | `-Start`, `-End` | rango de la escena | Renderizar solo un tramo |
 | `-Gpu` | `T4` | `T4`, `L4`, `G4`, `A100`, `H100` (según la suscripción) |
-| `-Engine` | el de la escena | `CYCLES` o `BLENDER_EEVEE_NEXT` |
+| `-FallbackGpu` | `auto` (`T4` si `-Gpu` no es `T4`) | GPU de respaldo si la pedida sigue sin capacidad tras `-WaitGpuMinutes`; `''` para esperar solo la pedida |
+| `-WaitGpuMinutes` | `8` (o `60` sin respaldo) | Minutos sondeando la GPU pedida antes de cambiar al respaldo |
+| `-NoHighMem` | desactivado | Por defecto se pide `--high-mem` en `T4` (51 GB RAM y 8 vCPU para correr 2 Blender); si no hay cupo cae solo a `T4` estándar |
+| `-Engine` | el de la escena | `CYCLES` o `BLENDER_EEVEE_NEXT` (detecta `CYCLES` del `.blend` aunque no se pase) |
 | `-Chunk` | 50 | Frames por descarga, como mucho |
-| `-Blenders` | 2 | Cuántos Blender se reparten los frames, como mucho. Uno por cada 7 GB de RAM de la máquina: en una T4 normal queda en 1 |
+| `-Blenders` | 2 | Máximo de Blender en paralelo; `colab_render.py` mide RSS, RAM libre, VRAM y uso de GPU tras el primer cuadro antes de lanzar más |
 | `-OutDir` | `render_colab` junto al `.blend` | Carpeta de los PNG |
 
-El script empaqueta las texturas en una copia de la escena (el original no se toca), crea la máquina e instala Blender 4.5.18 mientras sube la escena, en partes de 16 MB porque Google corta los envíos grandes. Blender trabaja allí en segundo plano y los frames terminados se descargan sin que la GPU espere. Al acabar cierra la sesión.
+El script empaqueta las texturas en una copia de la escena (el original no se toca), crea la máquina e instala Blender 4.5.18 al vuelo (`curl | tar`) mientras sube la escena en partes de 16 MB. Dentro de Blender se aplican sin pérdida de calidad: `render_quieto` por toma, `use_persistent_data`, PNG `RGB` en escenas opacas, compositor en GPU (`FULL`), caché compartida de shaders y compilación paralela (`--gpu-compilation-subprocesses`). Al acabar cierra la sesión.
 
 **Reanudar:** solo se piden los frames que faltan en la carpeta, aunque estén salteados. Si cambias la escena, borra `render_colab` o usa otro `-OutDir`; si no, quedan frames viejos mezclados.
 
@@ -100,8 +103,8 @@ Consumo medido: T4 1,32 unidades por hora y L4 2,73. Como la L4 tardó la tercer
 
 - **EEVEE renderiza por CPU.** La máquina trae las librerías EGL de NVIDIA sin registrar y Blender cae en Mesa: no entrega frames en varios minutos. `_shared/tools/colab_render.py` escribe `/usr/share/glvnd/egl_vendor.d/10_nvidia.json` para corregirlo y aborta si la GPU no se usa.
 - **Se pierde la conexión y la CLI queda colgada** con la máquina encendida. Pasó 2 veces en un render de 781 frames. El script corta el comando al cumplirse su límite y vuelve a conectar con la misma máquina, que mientras tanto sigue renderizando. Solo pide otra (hasta 3 en total) si Google ya la cerró.
-- **Google no da la máquina** (error 503 o «Allocation refused»). El script insiste cada 2 minutos durante una hora.
-- **Una sola GPU a la vez por cuenta.** Con otra sesión abierta, aunque sea de otro render, Google rechaza la nueva.
+- **Google no da la máquina L4** (error `HTTP 503` por falta de capacidad en el pool de L4). Antes `colab-cli` reintentaba 3 veces por dentro (`10+20+40 s`) y el script dormía otros 2 min encima (~5,5 min por ciclo). Ahora se desactiva el backoff interno (`COLAB_CLI_ASSIGN_RETRIES=0`, UUID nuevo por intento) y se sondea cada 10–20 s; si tras `-WaitGpuMinutes` (8 min por defecto) no aparece L4, pasa automáticamente a `T4 --high-mem` (y si no hay, a `T4` estándar) con todas las optimizaciones sin pérdida.
+- **Una sola GPU a la vez por cuenta.** Antes daba `412` y reintentaba horas; ahora revisa `colab sessions` al inicio y avisa al instante qué sesión está abierta. También limpia sesiones huérfanas `[?]` si un `colab new` caduca por timeout.
 - **Texturas sin empaquetar o librerías enlazadas.** El script se detiene antes de crear la máquina.
 
-`colab-mcp`, que está en `.mcp.json`, es otra cosa: conecta el agente con un notebook abierto en el navegador. Este script no lo usa.
+`colab-mcp`, que está en `.mcp.json` pero desactivado en `_shared/claude-settings.json`, es otra cosa: conecta el agente con un notebook abierto en el navegador. Este script no lo usa.

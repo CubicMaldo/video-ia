@@ -88,7 +88,7 @@ El diálogo siempre manda (voz clara y por encima). Diseña tres pistas con inte
   - *Hits / impacts:* liberan tensión y anclan beats clave.
   - *Drones:* crean misterio o suspense en tramos oscuros/tensos.
 - **Análisis numérico de beats (si el agente no escucha):** extrae por código la sección de mayor energía y los timestamps de cada beat/golpe para alinear cortes y flashes con datos verificables, no a ojo.
-- **Música sin monotonía ni silencios muertos:** mapea cada bloque a un mood real de `_shared/assets/music/` (`ambient`, `cinematic`, `corporate`, `documentary`, `epic`, `instrumental`, `lofi`, `story`, `tension`) con *ducking* bajo la voz. **Evita repetir enseguida la misma pista o dejar varios segundos de silencio total involuntario**: varía la pista, ajusta percusión/energía o sostén con textura sonora (*room tone*, colas, *drones*).
+- **Música sin monotonía ni silencios muertos:** mapea cada bloque a un mood real de `_shared/assets/music/` (tabla, búsqueda y licencias en `_shared/workflow/sonido-y-montaje.md`, «Música») con *ducking* bajo la voz. **Evita repetir enseguida la misma pista o dejar varios segundos de silencio total involuntario**: varía la pista, ajusta percusión/energía o sostén con textura sonora (*room tone*, colas, *drones*).
   - **Corte en seco:** solo intencional, para sacudir la atención o poner un foco sobre una frase clave.
   - **Fade out lento:** señala final de segmento y abre anticipación para el siguiente.
   - **Sync a cambio de tema:** alinea drops/golpes/dips musicales al salto *problema → solución* o entre capítulos.

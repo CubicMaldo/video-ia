@@ -1,0 +1,69 @@
+{
+ "version": 1,
+ "duration": 1.93,
+ "source": {
+  "asr": "parakeet-ultra",
+  "device": "NVIDIA GeForce RTX 2050",
+  "language": "es",
+  "mode": "libre",
+  "times": "parakeet-ultra"
+ },
+ "words": [
+  {
+   "id": "w_0001",
+   "text": "hasta",
+   "start": 0.0,
+   "end": 0.16,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0002",
+   "text": "que",
+   "start": 0.16,
+   "end": 0.24,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0003",
+   "text": "Frijol",
+   "start": 0.24,
+   "end": 0.56,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0004",
+   "text": "salió",
+   "start": 0.64,
+   "end": 0.88,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0005",
+   "text": "disparado",
+   "start": 0.88,
+   "end": 1.28,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0006",
+   "text": "a",
+   "start": 1.28,
+   "end": 1.36,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0007",
+   "text": "la",
+   "start": 1.36,
+   "end": 1.44,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0008",
+   "text": "salida.",
+   "start": 1.44,
+   "end": 1.92,
+   "paragraph": "p_001"
+  }
+ ]
+}

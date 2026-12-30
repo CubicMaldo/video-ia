@@ -1,0 +1,104 @@
+{
+ "version": 1,
+ "duration": 3.16,
+ "source": {
+  "asr": "parakeet-ultra",
+  "device": "NVIDIA GeForce RTX 2050",
+  "language": "es",
+  "mode": "libre",
+  "times": "parakeet-ultra"
+ },
+ "words": [
+  {
+   "id": "w_0001",
+   "text": "Iba",
+   "start": 0.0,
+   "end": 0.32,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0002",
+   "text": "corriendo",
+   "start": 0.32,
+   "end": 0.64,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0003",
+   "text": "sin",
+   "start": 0.64,
+   "end": 0.8,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0004",
+   "text": "mirar",
+   "start": 0.8,
+   "end": 1.12,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0005",
+   "text": "y",
+   "start": 1.12,
+   "end": 1.2,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0006",
+   "text": "caí",
+   "start": 1.2,
+   "end": 1.6,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0007",
+   "text": "entero",
+   "start": 1.6,
+   "end": 1.84,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0008",
+   "text": "en",
+   "start": 1.92,
+   "end": 2.0,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0009",
+   "text": "un",
+   "start": 2.0,
+   "end": 2.16,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0010",
+   "text": "charco",
+   "start": 2.16,
+   "end": 2.48,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0011",
+   "text": "de",
+   "start": 2.48,
+   "end": 2.56,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0012",
+   "text": "ese",
+   "start": 2.56,
+   "end": 2.72,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0013",
+   "text": "líquido.",
+   "start": 2.72,
+   "end": 3.12,
+   "paragraph": "p_001"
+  }
+ ]
+}

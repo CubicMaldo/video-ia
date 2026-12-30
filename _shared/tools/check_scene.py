@@ -3,13 +3,14 @@
 Uso: blender -b escena.blend --python-exit-code 1 -P ../_shared/tools/check_scene.py
 FALLO: bloques que se encogen, extremidades dobladas, cámara a saltos, motion blur, planos sin cámara.
 AVISO: cámara que se detiene antes del corte, personajes que atraviesan paredes, puertas o bloques del terreno, pies que resbalan, piezas pegadas en el mismo plano que parpadean,
-utilería a la que le falta una cara, partículas cortadas en el aire por el corte, arranques en falso (unos cuadros quietos y luego el gesto), ichor a la vista que no suelta partículas y objetos translúcidos que dan sombra, que multiplican el tiempo de render.
+utilería a la que le falta una cara, texturas estiradas (píxeles de un lado 1,5 veces más largos que los del otro), partículas cortadas en el aire por el corte o que desaparecen todas a la vez, arranques en falso (unos cuadros quietos y luego el gesto), personajes que giran por el lado largo, ichor a la vista que no suelta partículas, rayos de luz con la punta a la vista y objetos translúcidos que dan sombra, que multiplican el tiempo de render.
 Excepciones a propósito, marcadas en la escena: objeto["encoge_ok"] = "motivo"; escena["motion_blur_ok"] = "motivo"; personaje["atraviesa_ok"] = "motivo" en su esqueleto;
-objeto["pegado_ok"], objeto["abierta_ok"], esqueleto["patina_ok"], cámara["corta_ok"], cámara["calma_ok"], cámara["ichor_ok"] y objeto["sombra_ok"] = "motivo". Antes de poner una excepción, mirar el cuadro.
+objeto["pegado_ok"], objeto["abierta_ok"], esqueleto["patina_ok"], cámara["corta_ok"], cámara["calma_ok"], cámara["ichor_ok"], objeto["haz_ok"], objeto["estirado_ok"], raíz["gira_ok"] y objeto["sombra_ok"] = "motivo". Antes de poner una excepción, mirar el cuadro.
 Lo que se mira con la cámara cuesta unos segundos por plano: REVISA=08,13 en el entorno revisa solo esos planos y REVISA=0, ninguno. Sin REVISA, todos.
 colab-render.ps1 lo ejecuta solo antes de crear la máquina.
 """
 import bpy
+import math
 import os
 import sys
 from contextlib import contextmanager
@@ -25,7 +26,10 @@ import sombras
 
 BLOCK, STILL, PASO = .5, 4, 2
 JUNTO, REJILLA, PIEZA, COLA, MONTON, CALMA, GESTO = .002, (100, 178), 120, 10, 12, (5, 14), 2.5
-DENTRO, PATINA, ICHOR = .06, .35, 32
+DENTRO, PATINA, ICHOR, SOL = .06, .35, 32, 100
+VUELTA, RAPIDO, LENTO = 190, 30, 1.5
+JUNTAS, GRANDE, SUBE, CERCA = 5, .08, .03, .15
+ESTIRA, ESTIRA_MIN = 1.5, .2
 
 
 def curves(o):
@@ -101,6 +105,27 @@ def shots(sc):
     m = sorted((m for m in sc.timeline_markers if m.camera), key=lambda m: m.frame)
     ends = [x.frame - 1 for x in m[1:]] + [sc.frame_end]
     return [(x.name, x.camera, x.frame, e) for x, e in zip(m, ends)]
+
+
+def estirada(o):
+    """Cuánto más largos son los píxeles de la textura de un lado de una cara que del otro, en la peor cara."""
+    if o.type != "MESH" or o.get("estirado_ok") or not o.data.uv_layers.active:
+        return 0
+    uv, peor = o.data.uv_layers.active.data, 0
+    for p in o.data.polygons:
+        m = o.data.materials[p.material_index] if p.material_index < len(o.data.materials) else None
+        image = m and m.use_nodes and next((n.image for n in m.node_tree.nodes if n.type == "TEX_IMAGE" and n.interpolation == "Closest" and n.image and not n.inputs["Vector"].is_linked), None)
+        if not image or p.loop_total != 4:
+            continue
+        a, b, _, d = (o.matrix_world @ o.data.vertices[v].co for v in p.vertices)
+        ua, ub, _, ud = (uv[i].uv for i in p.loop_indices)
+        lados = [((b - a).length, ub - ua), ((d - a).length, ud - ua)]
+        if min(largo for largo, _ in lados) < ESTIRA_MIN:
+            continue
+        x, y = (Vector((v.x * image.size[0], v.y * image.size[1])).length / largo for largo, v in lados)
+        if min(x, y):
+            peor = max(peor, max(x, y) / min(x, y))
+    return peor
 
 
 def raiz(o):
@@ -183,6 +208,26 @@ def apurados(sc, a, b):
     return out
 
 
+def cortadas(a, b):
+    """{cuadro: cuántas} partículas que miran a la cámara y desaparecen a la vez en el aire, antes del corte, sin que otra más pequeña siga en su sitio."""
+    nacen, mueren = {}, {}
+    for o in bpy.context.view_layer.objects:
+        if not any(c.type == "COPY_ROTATION" for c in o.constraints):
+            continue
+        fcs = curves(o)
+        v = [f for f in range(a, b + 1) if value(fcs, "hide_render", f, o.hide_render) < .5]
+        z = next((c for c in fcs if c.data_path == "location" and c.array_index == 2), None)
+        if not v or not z:
+            continue
+        en = lambda f: Vector([next((c.evaluate(f) for c in fcs if c.data_path == "location" and c.array_index == i), o.location[i]) for i in range(3)])
+        nacen.setdefault(v[0], []).append(en(v[0]))
+        ancho = max(max(p[i] for p in o.bound_box) - min(p[i] for p in o.bound_box) for i in range(2)) * abs(value(fcs, "scale", v[-1], o.scale.x))
+        if v[-1] < b and ancho >= GRANDE and z.evaluate(v[-1]) > z.evaluate(v[0]) + SUBE:
+            mueren.setdefault(v[-1], []).append(en(v[-1]))
+    out = {f: sum(all((p - q).length > CERCA for q in nacen.get(f + 1, ())) for p in ps) for f, ps in mueren.items()}
+    return {f: n for f, n in sorted(out.items()) if n >= JUNTAS}
+
+
 def gesto(sc, a, b):
     """Movimiento por cuadro (grados, o centímetros de más de uno) del personaje que más se mueve en el plano."""
     raices = {}
@@ -194,6 +239,33 @@ def gesto(sc, a, b):
     fcs = [(c, p) for v in vivos for o in v for c in curves(o) for p in [peso.get(c.data_path.rsplit(".", 1)[-1], 0)] if p]
     x = [[c.evaluate(f) * p for c, p in fcs] for f in range(a, b + 1)]
     return [sorted((abs(p - q) for p, q in zip(x[i], x[i + 2])), reverse=True)[3] / 2 if len(fcs) > 3 else 0 for i in range(len(x) - 2)]
+
+
+def vueltas(sc, a, b):
+    """{personaje: (cuadro inicial, cuadro final, grados)} de quien da más de VUELTA grados seguidos en un mismo sentido en RAPIDO cuadros o menos: iba a un ángulo que tenía más cerca por el otro lado."""
+    out = {}
+    for o in sc.objects:
+        if o.parent or not o.children or o.get("gira_ok"):
+            continue
+        z = next((c for c in curves(o) if c.data_path == "rotation_euler" and c.array_index == 2), None)
+        if not z or not any(visible(h, f) for h in o.children_recursive if h.type == "MESH" for f in (a, (a + b) // 2, b)):
+            continue
+        g = np.degrees([z.evaluate(f) for f in range(a, b + 1)])
+        d = np.array([math.remainder(x, 360) for x in np.diff(g)])
+        ini = fin = None
+        for i, x in enumerate(d):
+            if abs(x) < LENTO:
+                if ini is not None and i - fin > 2:
+                    ini = None
+                continue
+            if ini is None or d[fin] * x < 0:
+                ini = i
+            fin = i
+            while i - ini >= RAPIDO:
+                ini += 1
+            if abs(s := d[ini:i + 1].sum()) > max(VUELTA, abs(out.get(o.name, (0, 0, 0))[2])):
+                out[o.name] = (a + ini, a + i + 1, s)
+    return out
 
 
 def cerca(o, r):
@@ -277,16 +349,21 @@ def cuerpos(sc, a, b):
 
 
 @contextmanager
-def solo_lo_visible(a, b):
-    """Deja activas nada más las colecciones con algo a la vista en el plano: pasar de cuadro cuesta diez veces menos."""
+def solo_colecciones(sirve):
+    """Deja activas nada más las colecciones que cumplen `sirve`: pasar de cuadro cuesta diez veces menos."""
     capas = [(c, c.exclude) for c in bpy.context.view_layer.layer_collection.children]
     for c, _ in capas:
-        c.exclude = c.exclude or not any(visible(o, f) for o in c.collection.all_objects if o.type not in ("EMPTY", "ARMATURE", "CAMERA") for f in (a, (a + b) // 2, b))
+        c.exclude = c.exclude or not sirve(c.collection)
     try:
         yield
     finally:
         for c, antes in capas:
             c.exclude = antes
+
+
+def solo_lo_visible(a, b):
+    """Las colecciones con algo a la vista en el plano."""
+    return solo_colecciones(lambda c: any(visible(o, f) for o in c.all_objects if o.type not in ("EMPTY", "ARMATURE", "CAMERA") for f in (a, (a + b) // 2, b)))
 
 
 def tramos(fs, hueco=4, dura=4):
@@ -315,6 +392,23 @@ def ichor_mudo(sc, cam, a, b):
     return None
 
 
+def rayos_sueltos(sc, cam, a, b):
+    """{haz: primer cuadro} de los rayos de luz (`haz_*`) cuya punta entra en el encuadre a menos de SOL bloques: se ven cortados en el aire en vez de llegar hasta su origen.
+    Mira la toma cada PASO cuadros, porque un zoom o un paneo puede descubrir la punta a la mitad. La punta es el lado de la lámina más alejado de sus dos primeros vértices."""
+    out, haces = {}, [o for o in sc.objects if o.type == "MESH" and o.name.startswith("haz_") and not o.get("haz_ok") and visible(o, a)]
+    if not haces:
+        return out
+    sc.frame_set(a)
+    puntas = {o.name: [p.lerp(q, k / 4) for p, q in [[o.matrix_world @ v.co for v in o.data.vertices[-2:]]] for k in range(5)] for o in haces}
+    with solo_colecciones(lambda c: cam.name in c.all_objects):
+        for f in sorted({*range(a, b + 1, PASO), b}):
+            sc.frame_set(f)
+            for n, ps in puntas.items():
+                if any(0 < u.x < 1 and 0 < u.y < 1 and 0 < u.z < SOL for u in (world_to_camera_view(sc, cam, p) for p in ps)):
+                    out.setdefault(n, f)
+    return out
+
+
 def sombra_cara(sc, a, b):
     """Objetos translúcidos que dan sombra en el plano: EEVEE la rehace en cada muestra y sombras.py no puede dejarla fija."""
     return sorted(o.name for o in sc.objects if o.type == "MESH" and o.visible_shadow and not o.get("sombra_ok") and any(sombras.alfa(s.material) is False for s in o.material_slots) and any(visible(o, f) for f in (a, (a + b) // 2, b)))
@@ -333,6 +427,8 @@ def revisa(sc, name, cam, a, b):
         nacen = apurados(sc, a, b)
         if sum(nacen.values()) >= MONTON and not cam.get("corta_ok"):
             warn.append(f"{sum(nacen.values())} piezas aparecen desde el cuadro {min(f for _, _, f in nacen)} y el corte es en el {b}: dar tiempo a que caigan")
+        if (x := cortadas(a, b)) and not cam.get("corta_ok"):
+            warn.append(f"partículas que desaparecen a la vez en el aire: {', '.join(f'{n} en el cuadro {f}' for f, n in x.items())}. Que acaben cada una a su tiempo, pasando por sus sprites más pequeños, o al caer")
         g = gesto(sc, a, min(b, a + 40))
         quietos = next((i for i, x in enumerate(g) if x > .7), len(g))
         if CALMA[0] <= quietos <= CALMA[1] and max(g[quietos:quietos + 5], default=0) > GESTO and not cam.get("calma_ok"):
@@ -357,6 +453,9 @@ def main():
             bad.append(f"{o.name} puede doblar codos o rodillas: dejar cada extremidad en un solo hueso (rigid() en mc_lib de Minecraft)")
         if o.type == "CAMERA" and any(m.type == "STEPPED" for c in curves(o) + curves(o.data) for m in c.modifiers):
             bad.append(f"{o.name} se mueve a saltos (modificador Stepped)")
+    if x := {o.name: r for o in sc.objects if not o.hide_render and (r := estirada(o)) > ESTIRA}:
+        peores = sorted(x, key=x.get, reverse=True)[:4]
+        warn.append(f"textura estirada en {len(x)} objetos ({', '.join(f'{n} {x[n]:.1f}x' for n in peores)}): usar bloques enteros o recortar el UV a la medida")
     for n, (a, b) in crossings(sc).items():
         warn.append(f"{n} atraviesa una pared o una puerta entre los cuadros {a} y {b}")
     for name, cam, a, b in cuts:
@@ -366,7 +465,11 @@ def main():
             warn.append(f"plano {name}: la cámara se detiene en el cuadro {moving[-1] + 1} y el corte es en el {b}")
         if x := sombra_cara(sc, a, b):
             warn.append(f"plano {name}: {', '.join(x[:4])}{f' y {len(x) - 4} más' if len(x) > 4 else ''} deja pasar la luz y da sombra: el cuadro puede tardar varias veces más. En un líquido, use_transparent_shadow = False en el material; en lo pequeño, visible_shadow = False")
+        warn += [f"plano {name}: {n} gira {abs(g):.0f} grados seguidos en los cuadros {p}-{q}: ir por el lado corto" for n, (p, q, g) in vueltas(sc, a, b).items()]
     now, pide = sc.frame_current, os.environ.get("REVISA")
+    for name, cam, a, b in cuts:
+        if x := rayos_sueltos(sc, cam, a, b):
+            warn.append(f"plano {name}: {len(x)} rayos de luz se cortan a la vista (desde el cuadro {min(x.values())}: {', '.join(x)}): alargarlos hasta que salgan del encuadre en toda la toma")
     for x in cuts:
         if pide is None or x[0] in pide.split(","):
             warn += revisa(sc, *x)

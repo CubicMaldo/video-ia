@@ -288,17 +288,33 @@ def render(ep, mode, shots, frames_of, force):
     return sorted(todo), name, cierra
 
 
+def cuadros_de(video):
+    """Los cuadros de un rótulo animado, extraídos una sola vez en .cache/rotulos."""
+    out = ROOT / ".cache/rotulos" / hashlib.md5(f"{video}{firma(video)}".encode()).hexdigest()[:16]
+    if not (out / "listo").exists():
+        out.mkdir(parents=True, exist_ok=True)
+        ffmpeg("-i", video, "-vf", "scale=540:-2", "-pix_fmt", "rgba", out / "%04d.png")
+        (out / "listo").touch()
+    return sorted(out.glob("*.png"))
+
+
 def labels(ep, name):
     """Lee un cuadro con su rótulo plano encima, según edit/rotulos.json: [[primer cuadro, último, "rotulo.png"], ...]. Sin ese archivo, el cuadro tal cual.
     El rótulo no entra en el render de Blender: en FilmCraft es un clip suelto."""
     p = ep / "edit/rotulos.json"
     table = json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
-    rotulo = functools.lru_cache(None)(lambda png, size: Image.open(ep / "edit" / png).resize(size, Image.LANCZOS))
+    fijo = functools.lru_cache(None)(lambda png, size: Image.open(ep / "edit" / png).resize(size, Image.LANCZOS))
+    sueltos = {t: cuadros_de(ep / "edit" / t) for *_, t in table if t.endswith(".mov")}
+
+    def rotulo(png, size, k):
+        if png not in sueltos:
+            return fijo(png, size)
+        return Image.open(sueltos[png][min(k, len(sueltos[png]) - 1)]).convert("RGBA").resize(size, Image.LANCZOS)
 
     def frame(f, other=None):
         im = Image.open(name(f)).convert("RGB")
-        for png in [other] if other else [t for a, b, t in table if a <= f <= b]:
-            top = rotulo(png, im.size)
+        for png, k in [(other, 0)] if other else [(t, f - a) for a, b, t in table if a <= f <= b]:
+            top = rotulo(png, im.size, k)
             im.paste(top, (0, 0), top)
         return im
     return frame, table

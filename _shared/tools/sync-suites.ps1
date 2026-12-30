@@ -122,6 +122,21 @@ foreach ($suite in $Suites) {
     }
 }
 
+# 6. .claude/settings.json de la raiz y de cada suite: copia exacta de _shared/claude-settings.json
+$settings = [System.IO.File]::ReadAllText((Join-Path $SharedRoot 'claude-settings.json'), $utf8).Replace('__SHARED__', $SharedRoot.Replace('\', '/'))
+foreach ($dir in @($RepoRoot) + @($Suites | ForEach-Object { $_.FullName })) {
+    $target = Join-Path $dir '.claude\settings.json'
+    $current = if (Test-Path -LiteralPath $target) { [System.IO.File]::ReadAllText($target, $utf8) } else { '' }
+    if ($current -ceq $settings) { continue }
+    if ($Check) {
+        $issues.Add("$(Split-Path -Leaf $dir): .claude/settings.json no coincide con _shared/claude-settings.json")
+    } else {
+        New-Item -ItemType Directory -Force -Path (Join-Path $dir '.claude') | Out-Null
+        [System.IO.File]::WriteAllText($target, $settings, $utf8)
+        $fixed.Add("$(Split-Path -Leaf $dir): escrito .claude/settings.json")
+    }
+}
+
 foreach ($f in $fixed) { Write-Output "FIXED: $f" }
 foreach ($i in $issues) { Write-Output "ISSUE: $i" }
 

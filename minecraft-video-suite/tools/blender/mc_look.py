@@ -9,7 +9,8 @@ animación. Final, cuando mc_shots.py construye con CALIDAD=final (`lamina-final
 En final, finish() aplica a cada plano su situación de SITUACIONES más los ajustes de ese plano. Los planos sin
 situación quedan como estaban. Guía y valores medidos: references/minecraft-official-trailers-style.md.
 Los ángulos de luz se dan respecto a la cámara del plano: az 0 = desde la cámara, 90 = de lado, 180 = contraluz;
-`lado` 1 = derecha de la pantalla, -1 = izquierda. El foco es el jugador del plano en su cuadro clave.
+`lado` 1 = derecha de la pantalla, -1 = izquierda. El foco es el jugador del plano en su cuadro clave;
+`sigue` = cuadro desde el que el enfoque lo acompaña, si al final se aleja o se acerca.
 """
 import ast
 import hashlib
@@ -33,8 +34,8 @@ import mc_sift as S
 FINAL = os.environ.get("CALIDAD") == "final"
 
 BASE = dict(
-    lado=1, foco=None, lamparas=1, sol=None, sol_az=50, sol_el=36, sol_angulo=2.5, ambiente=None, niebla=None, tramo=None, resplandor=.35,
-    luces=(), follaje=None, haces=None, motas=None, volumen=None, aire=.25, fuentes=(), desenfoque=None,
+    lado=1, foco=None, lamparas=1, sol=None, sol_az=50, sol_el=36, sol_angulo=2.5, sol_brillo=1, ambiente=None, niebla=None, tramo=None, resplandor=.35,
+    luces=(), follaje=None, haces=None, motas=None, volumen=None, aire=.25, fuentes=(), desenfoque=None, sigue=None,
     saturacion=1.12, levanta=(1, 1, 1), gamma=(1, 1, 1), gana=(1, 1, 1), vineta=.4, brillo=(1.0, .2, .6))
 
 BRILLO, POLVO = ("glitter_0", "glitter_0", "glitter_1", "glitter_3"), ("generic_0", "generic_0", "generic_1", "generic_2")
@@ -44,7 +45,7 @@ SITUACIONES = {
                 luces=(dict(az=155, el=35, w=60, color=(.75, .88, 1), solo=True),), desenfoque=1.4, vineta=.3),
     "pradera": dict(sol=((1, .83, .62), 5.4), ambiente=((.8, .72, 1), .62), tramo=(12, 75, .85),
                     luces=(dict(az=-150, el=30, w=70, color=(.55, 1, .9), solo=True), dict(az=-25, el=12, w=10, color=(.8, .75, 1), solo=True)),
-                    follaje=.5, haces=((1, .86, .66), .1), motas=(BRILLO, (255, 232, 190), 20), volumen=(.006, (1, .8, .86), .6), desenfoque=1.1, saturacion=1.05, vineta=.4),
+                    follaje=.5, motas=(BRILLO, (255, 232, 190), 20), volumen=(.006, (1, .8, .86), .6), desenfoque=1.1, saturacion=1.05, vineta=.4),
     "atardecer": dict(sol=((1, .58, .26), 6), sol_az=140, sol_el=16, ambiente=((.55, .42, .95), .34), tramo=(10, 50, .9), niebla=(236, 160, 110), resplandor=.9,
                       luces=(dict(az=-35, el=15, w=22, color=(.8, .62, .9), solo=True),), motas=(BRILLO, (255, 214, 150), 40), desenfoque=1.2, vineta=.4),
     "bosque": dict(sol=((1, .86, .55), 6), ambiente=((.42, .55, .95), .24), tramo=(7, 34, .88), niebla=(84, 104, 140),
@@ -233,6 +234,14 @@ def _centro(objs, dg):
     return lo.lerp(hi, .5) + Vector((0, 0, (hi.z - lo.z) * .15))
 
 
+def _acompana(sc, f, objs, foco, desde, hasta, paso=15):
+    """Lleva el objeto de enfoque desde el foco fijo hasta los personajes en `paso` cuadros y lo deja con ellos."""
+    for q in range(desde, hasta + 1):
+        sc.frame_set(q)
+        f.location = foco.lerp(_centro(objs, bpy.context.evaluated_depsgraph_get()), min(1, (q - desde) / paso))
+        f.keyframe_insert("location", frame=q)
+
+
 def _radio(objs, dg, foco, d):
     """Radio del claro de luz que cubre a los personajes visto desde el sol."""
     r = [(q - foco - d * (q - foco).dot(d)).length for o in objs for q in [o.evaluated_get(dg).matrix_world @ Vector(v) for v in o.evaluated_get(dg).bound_box]]
@@ -278,7 +287,7 @@ def _aplica(sc):
                 o.data.energy *= c["lamparas"]
                 o.data.volume_factor = c["aire"]
         if c["sol"] and sol:
-            tocados |= {_clava(sol.data, "color", c["sol"][0], a), _clava(sol.data, "energy", c["sol"][1], a), _clava(sol.data, "angle", math.radians(c["sol_angulo"]), a),
+            tocados |= {_clava(sol.data, "color", c["sol"][0], a), _clava(sol.data, "energy", c["sol"][1], a), _clava(sol.data, "angle", math.radians(c["sol_angulo"]), a), _clava(sol.data, "specular_factor", c["sol_brillo"], a),
                         _clava(sol, "rotation_euler", hacia.to_track_quat("Z", "Y").to_euler(), a)}
         if c["ambiente"]:
             col, fuerza = c["ambiente"]
@@ -306,6 +315,9 @@ def _aplica(sc):
             f.location = foco
             E.SH[n].objects.link(f)
             cam.data.dof.use_dof, cam.data.dof.focus_object, cam.data.dof.aperture_fstop = True, f, c["desenfoque"]
+            if c["sigue"]:
+                _acompana(sc, f, [o for o in act if ".player" in o.name] or act, foco, c["sigue"], b)
+                sc.frame_set(E.KEY[n])
         biselar(n)
         _color(comp, c, a)
     for t in tocados:
@@ -321,13 +333,13 @@ def _ambiente(w):
     return mx.inputs[1].links[0].from_node
 
 
-def _luz(n, sc, dg, cam, foco, act, lado, az, el, w, color, dist=3.2, tam=1.6, solo=False):
-    """Luz de área alrededor del foco; solo=True ilumina únicamente a los personajes del plano. Si una pared la taparía, se acerca y baja su potencia en la misma proporción."""
-    d = _hacia(cam, lado * az, el)
+def _luz(n, sc, dg, cam, foco, act, lado, az, el, w, color, dist=3.2, tam=1.6, solo=False, en=None, brillo=1):
+    """Luz de área alrededor del foco, o del punto `en` si el personaje pasa lejos de él; solo=True ilumina únicamente a los personajes del plano y brillo=0 quita su reflejo, que de frente deja blanca la armadura. Si una pared la taparía, se acerca y baja su potencia en la misma proporción."""
+    foco, d = Vector(en) if en else foco, _hacia(cam, lado * az, el)
     pared = _pared(sc, dg, foco, d, dist)
     w, dist = w * (pared / dist) ** 2, pared
     o = L.lamp(E.SH[n], "AREA", foco + d * dist, foco, w, color, tam)
-    o.data.volume_factor = 0
+    o.data.volume_factor, o.data.specular_factor = 0, brillo
     if solo:
         r = bpy.data.collections.get(f"reciben_{n:02d}") or bpy.data.collections.new(f"reciben_{n:02d}")
         for x in act:
@@ -465,8 +477,25 @@ def _gradiente():
     return im
 
 
-def haces(n, foco, hacia, cam, color, fuerza, cuantos=4, largo=13, ancho=None):
-    """Rayos de luz: láminas que solo suman, detrás del personaje y paralelas al sol. Con `ancho`, un solo halo que envuelve un rayo vertical."""
+def _sale(sc, dg, c, ancho, w, hacia, desde=1.5):
+    """Altura a la que una lámina de luz ya no corta el suelo ni los objetos de alrededor: baja por ella en columnas y se queda con el choque más alto. No mira por encima de `desde`: los techos y copas sí los cruza."""
+    alto = -2
+    for k in range(-8, 9):
+        p, h = c + ancho * w * k / 8, desde
+        while h > alto:
+            ok, q, _, _, o, _ = sc.ray_cast(dg, p + hacia * h, -hacia, distance=h - alto)
+            if not ok:
+                break
+            h = (q - p).dot(hacia)
+            if not re.match(r"C\d\d\.[a-z_]+\d+\.|haz_|halo_|follaje_", o.name) and "plantas" not in o.name:
+                alto = h
+                break
+            h -= .02
+    return alto + .05
+
+
+def haces(n, foco, hacia, cam, color, fuerza, cuantos=4, largo=200, ancho=None):
+    """Rayos de luz: láminas que solo suman, detrás del personaje y paralelas al sol. Nacen apagadas justo encima de lo que atraviesan (suelo, cofres, barriles), para que no se vea el corte, llegan a su brillo 10 bloques después y siguen así hasta `largo`, lejos de cualquier encuadre: la punta no se ve aunque la cámara se abra o se mueva. Con `ancho`, un solo halo que envuelve un rayo vertical."""
     m = bpy.data.materials.new(f"haz_{n:02d}")
     m.use_nodes, m.surface_render_method = True, "BLENDED"
     nt = m.node_tree
@@ -490,12 +519,14 @@ def haces(n, foco, hacia, cam, color, fuerza, cuantos=4, largo=13, ancho=None):
         return [o]
     rnd, ver, made = random.Random(n), (foco - cam.matrix_world.translation).normalized(), []
     ancho = hacia.cross(ver).normalized()
+    sc, dg = bpy.context.scene, bpy.context.evaluated_depsgraph_get()
     for i in range(cuantos):
         me = bpy.data.meshes.new("haz")
         w = rnd.uniform(.5, 1.5)
         c = foco + ver * (1.2 + 1.6 * i) + ancho * rnd.uniform(-2.6, 2.6)
-        me.from_pydata([c + ancho * s * w + hacia * h for s, h in ((-1, -2), (1, -2), (1, largo - 2), (-1, largo - 2))], [], [(0, 1, 2, 3)])
-        for d, uv in zip(me.uv_layers.new(name="UVMap").data, ((0, 0), (1, 0), (1, 1), (0, 1))):
+        base = _sale(sc, dg, c, ancho, w, hacia)
+        me.from_pydata([c + ancho * s * w + hacia * h for h in (base, base + 10, largo) for s in (-1, 1)], [], [(0, 1, 3, 2), (2, 3, 5, 4)])
+        for d, uv in zip(me.uv_layers.new(name="UVMap").data, ((0, 0), (1, 0), (1, .78), (0, .78), (0, .78), (1, .78), (1, .78), (0, .78))):
             d.uv = uv
         me.materials.append(m)
         o = bpy.data.objects.new(f"haz_{n:02d}", me)
@@ -649,12 +680,15 @@ def ichor(n, almas=.8, gotas=1.2, lejos=32):
 
 def motas(n, foco, cam, sprites, rgb, cuantas, alza=None, capas=5, semilla=0):
     """Partículas del juego que flotan en capas, planas y de cara a la cámara: muchas al fondo y pocas cerca del lente. rgb: un color, o varios para repartirlos.
+    Se quitan las que en algún cuadro del plano quedarían a menos de 1,1 bloques de la cámara, porque taparían la escena.
     El campo `motas` acepta un grupo (sprites, rgb, cuantas[, alza]) o una tupla de grupos; alza: bloques mínimos por encima del foco."""
     colores = rgb if isinstance(rgb[0], tuple) else (rgb,)
     rnd, made, (a, b) = random.Random(n * 7 + semilla * 1009), [], E.SHOTS[n]
     m = cam.matrix_world.copy()
     lejos = (foco - m.translation).length
     alto = 18 / cam.data.lens
+    curvas = {c.array_index: c for c in cam.animation_data.action.fcurves if c.data_path == "location"} if cam.animation_data and cam.animation_data.action else {}
+    ojo = {f: Vector([curvas[k].evaluate(f) if k in curvas else cam.location[k] for k in range(3)]) for f in range(a, b + 1, 2)}
     for i in range(capas):
         d0, piezas = lejos * (.6 + .5 * i), []
         for _ in range(max(1, round(cuantas * (.08 + .12 * i)))):
@@ -663,14 +697,18 @@ def motas(n, foco, cam, sprites, rgb, cuantas, alza=None, capas=5, semilla=0):
             while alza is not None and v < .9 and (m @ Vector((u * alto * d, v * alto * d, -d))).z < foco.z + alza:
                 v += .05
             piezas.append((u * alto * d, v * alto * d, d0 - d, rnd.choice(sprites), colores[0] if len(colores) == 1 else rnd.choice(colores)))
+        w = Vector((rnd.uniform(-1, 1), rnd.uniform(-1, 1), rnd.uniform(.3, 1))) * .0035 * d0 ** .5
+        deriva = lambda f: w * (f - E.KEY[n]) + Vector((math.sin((f - E.KEY[n]) * .045 + i), math.cos((f - E.KEY[n]) * .04 + i * 2), math.sin((f - E.KEY[n]) * .06 + i))) * .05
+        piezas = [q for q in piezas if all((m @ Vector((q[0], q[1], q[2] - d0)) + deriva(f) - e).length > 1.1 for f, e in ojo.items())]
+        if not piezas:
+            continue
         o = bpy.data.objects.new(f"motas_{n:02d}_{i}", _laminas("motas", piezas))
         o.visible_shadow = False
         E.SH[n].objects.link(o)
         o.matrix_world = m @ Matrix.Translation((0, 0, -d0))
-        p, w = o.location.copy(), Vector((rnd.uniform(-1, 1), rnd.uniform(-1, 1), rnd.uniform(.3, 1))) * .0035 * d0 ** .5
+        p = o.location.copy()
         for f in range(a, b + 9, 8):
-            t = f - E.KEY[n]
-            o.location = p + w * t + Vector((math.sin(t * .045 + i), math.cos(t * .04 + i * 2), math.sin(t * .06 + i))) * .05
+            o.location = p + deriva(f)
             o.keyframe_insert("location", frame=f)
         made.append(o)
     return made

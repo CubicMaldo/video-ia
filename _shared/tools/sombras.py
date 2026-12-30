@@ -7,6 +7,7 @@ Lo que sí es translúcido (vidrio, humo) sigue dando la suya como siempre.
 
 Se pueden lanzar varios a la vez con los mismos cuadros: cada uno salta los que otro ya apartó con un archivo vacío. No guarda el .blend.
 """
+import contextlib
 import ctypes
 import functools
 import hashlib
@@ -18,6 +19,14 @@ from pathlib import Path
 import bmesh
 import bpy
 import numpy as np
+
+_DIR = str(Path(__file__).resolve().parent)
+if _DIR not in sys.path:
+    sys.path.insert(0, _DIR)
+try:
+    import render_quieto as Q
+except ImportError:
+    Q = None
 
 FIJA, RECORTE, OTRA = range(3)
 
@@ -343,34 +352,60 @@ def dice(hacer):
         return t.read().decode(errors="replace")
 
 
+def _orden_cuadros(toma, modo):
+    if modo == "rev":
+        return list(reversed(toma))
+    if modo.startswith("rot:"):
+        k, n = map(int, modo[4:].split("/"))
+        i = len(toma) * k // max(n, 1)
+        return toma[i:] + toma[:i]
+    return list(toma)
+
+
 def dibuja(cuadros, salida):
     sc = bpy.context.scene
+    sc.render.use_persistent_data = True
+    if sc.use_nodes and sc.render.engine == "BLENDER_EEVEE_NEXT" and os.environ.get("GPU_COMPOSITOR", "1") != "0":
+        if hasattr(sc.render, "compositor_device"):
+            sc.render.compositor_device = "GPU"
+        if hasattr(sc.render, "compositor_precision"):
+            sc.render.compositor_precision = "FULL"
     callados, copias = fija(cuadros) if sc.render.engine == "BLENDER_EEVEE_NEXT" else ([], [])
     puestas = bool(callados)
-    for f in cuadros:
-        p = Path(salida % f)
-        try:
-            p.open("xb").close()
-        except FileExistsError:
+    modo = os.environ.get("ORDEN_CUADROS", "fwd")
+    grupos = Q.tomas(sc, cuadros) if Q else [list(cuadros)]
+    for toma in grupos:
+        if not any(not Path(salida % f).exists() for f in toma):
             continue
-        parcial = p.with_name(f"_{p.name}")
-        # Los Blender que comparten una toma usan todos las mismas sombras.
-        nota = p.with_name(f"_toma_{max((m.frame for m in sc.timeline_markers if m.frame <= f), default=0)}")
-        sc.render.image_settings.file_format, sc.render.filepath = "JPEG" if p.suffix == ".jpg" else "PNG", str(parcial)
-        sc.frame_set(f)
-        while True:
-            if callados and puestas == nota.exists():
-                puestas = not puestas
-                for o in callados:
-                    o.visible_shadow = not puestas
-                for o in copias:
-                    o.visible_shadow = puestas
-            if "Shadow buffer full" not in dice(lambda: bpy.ops.render.render(write_still=True)) or not puestas:
-                break
-            # Sin sitio para todas, EEVEE deja algunas a baja resolución: rehechas en cada muestra se promedian, pero fijas se ven como rayas.
-            nota.touch()
-            print(f"I| cuadro {f}: las sombras no caben en la memoria; la toma sigue con las de siempre, más lentas", flush=True)
-        os.replace(parcial, p)
+        with (Q.quieto(sc, toma) if Q else contextlib.nullcontext()):
+            for f in _orden_cuadros(toma, modo):
+                p = Path(salida % f)
+                try:
+                    p.open("xb").close()
+                except FileExistsError:
+                    continue
+                parcial = p.with_name(f"_{p.name}")
+                # Los Blender que comparten una toma usan todos las mismas sombras.
+                nota = p.with_name(f"_toma_{max((m.frame for m in sc.timeline_markers if m.frame <= f), default=0)}")
+                es_jpg = p.suffix.lower() == ".jpg"
+                sc.render.image_settings.file_format = "JPEG" if es_jpg else "PNG"
+                if not es_jpg and not sc.render.film_transparent:
+                    sc.render.image_settings.color_mode = "RGB"
+                sc.render.filepath = str(parcial)
+                sc.frame_set(f)
+                while True:
+                    if callados and puestas == nota.exists():
+                        puestas = not puestas
+                        for o in callados:
+                            o.visible_shadow = not puestas
+                        for o in copias:
+                            o.visible_shadow = puestas
+                    if "Shadow buffer full" not in dice(lambda: bpy.ops.render.render(write_still=True)) or not puestas:
+                        break
+                    # Sin sitio para todas, EEVEE deja algunas a baja resolución: rehechas en cada muestra se promedian, pero fijas se ven como rayas.
+                    nota.touch()
+                    print(f"I| cuadro {f}: las sombras no caben en la memoria; la toma sigue con las de siempre, más lentas", flush=True)
+                os.replace(parcial, p)
 
 
 if __name__ == "__main__":

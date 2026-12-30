@@ -115,17 +115,23 @@ def escribe(d, xy, texto, ancho, f, fill):
     return y
 
 
+def alto_franja(t):
+    """Alto de la franja, para que la voz de una toma larga no salga cortada."""
+    lineas = lambda s, f: len(textwrap.wrap(s, int((INFO - 30) / (f * .5)))) * round(f * 1.3)
+    return max(H + 210, 96 + MAPA + 40 + lineas(t.get("quiere", ""), 19) + lineas(f"«{t.get('voz', '')}»", 18))
+
+
 def dibuja(ficha, shots, plantas, frame, fps, salida):
     """Escribe salida-1.jpg, salida-2.jpg… y devuelve (archivos, avisos)."""
     nombres, tomas, avisos = ficha.get("personajes", {}), ficha["tomas"], []
     seg = lambda f: f"{f / fps:.1f}".replace(".", ",")
     cols = max(len(cuadros(t, shots)) for t in tomas)
-    ancho, alto = G * 2 + INFO + cols * (W + G), H + 210
+    ancho = G * 2 + INFO + cols * (W + G)
     franjas = []
     for i, t in enumerate(tomas):
         n, p, v = t["plano"], plantas[str(t["plano"])], cuadros(t, shots)
         a, b = shots[n][:2]
-        im = Image.new("RGB", (ancho, alto), PAPEL)
+        im = Image.new("RGB", (ancho, alto_franja(t)), PAPEL)
         d = ImageDraw.Draw(im)
         saltos = [f"{nombres.get(tipo(x[0]), tipo(x[0]))} {x[1]}" if isinstance(x, tuple) else x for x in enlaces(plantas[str(tomas[i - 1]["plano"])], p)] if i else []
         mal = saltos and not t.get("enlace")
@@ -152,10 +158,10 @@ def dibuja(ficha, shots, plantas, frame, fps, salida):
     hechos = []
     for k in range(0, len(franjas), POR_PAGINA):
         grupo = franjas[k:k + POR_PAGINA]
-        im = Image.new("RGB", (ancho, alto * len(grupo) + 44), PAPEL)
+        im = Image.new("RGB", (ancho, sum(x.height for x in grupo) + 44), PAPEL)
         ImageDraw.Draw(im).text((G, 12), "Mapa visto desde arriba: círculo hueco = empieza, flecha = termina, blanco = lo que ve la cámara. En rojo, un salto sin explicar.", font=fuente(18), fill=GRIS)
         for j, x in enumerate(grupo):
-            im.paste(x, (0, 44 + j * alto))
+            im.paste(x, (0, 44 + sum(y.height for y in grupo[:j])))
         hechos.append(salida.with_name(f"{salida.name}-{k // POR_PAGINA + 1}.jpg"))
         im.save(hechos[-1], quality=88)
     return hechos, avisos
@@ -169,4 +175,5 @@ if __name__ == "__main__":
     assert [x[1] for x in enlaces(A, dict(lugar="P", quien={"player1": camina([6, 3, 0])}))] == ["llega en sentido contrario en pantalla"]
     assert enlaces(A, dict(lugar="Q", quien={})) == ["cambia de escenario"]
     assert [f for f, _ in cuadros(dict(plano=1, cuadros=[[50, ""]]), {1: (1, 100)})] == [1, 50, 100]
+    assert alto_franja({"quiere": "a", "voz": "b"}) == H + 210 < alto_franja({"voz": "palabra " * 90})
     print("bien")

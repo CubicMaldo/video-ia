@@ -1,0 +1,102 @@
+{
+  "enabledPlugins": {
+    "unslop@heydamir": false,
+    "ponytail@ponytail": false,
+    "hallmark@synced": false,
+    "anthropic-skills@inline": false,
+    "hallmark@inline": false
+  },
+  "disableBundledSkills": true,
+  "skillOverrides": {
+    "critique": "off",
+    "impeccable": "off",
+    "layout": "off",
+    "polish": "off",
+    "typeset": "off",
+    "second-brain": "off",
+    "seo-fix": "off",
+    "seo-jury": "off",
+    "taste-copywriting": "off",
+    "taste-skill": "off",
+    "design-taste-frontend": "off",
+    "anthropic-skills:android-widget-builder": "off",
+    "anthropic-skills:built-in-browser": "off",
+    "anthropic-skills:chrome-browser": "off",
+    "anthropic-skills:computer-use": "off",
+    "anthropic-skills:deep-research": "off",
+    "anthropic-skills:docs": "off",
+    "anthropic-skills:docx": "off",
+    "anthropic-skills:import-memory": "off",
+    "anthropic-skills:iphone-widget-builder": "off",
+    "anthropic-skills:pdf": "off",
+    "anthropic-skills:pptx": "off",
+    "anthropic-skills:skill-creator": "off",
+    "anthropic-skills:xlsx": "off"
+  },
+  "permissions": {
+    "deny": [
+      "mcp__51c66975-218e-49b1-81cd-25ad03667aac",
+      "mcp__db0c74f1-ea72-4a2e-9743-f426781e45cd",
+      "mcp__eb6eafda-1242-45cc-9462-618fd737d185",
+      "mcp__2ed30ab0-572c-425b-8024-98e29db81246",
+      "mcp__1a59c906-04da-521d-bda7-7f71b9f9e01c",
+      "mcp__claude_ai_Vercel",
+      "mcp__claude_ai_Supabase",
+      "mcp__claude_ai_Canva",
+      "mcp__claude_ai_Google_Drive",
+      "mcp__claude_ai_Claude_Docs",
+      "mcp__claude_ai_Fiverr",
+      "mcp__claude_ai_Microsoft_365",
+      "mcp__claude_ai_Google_Calendar",
+      "mcp__claude_ai_Gmail",
+      "mcp__computer-use",
+      "mcp__claude-artifacts",
+      "mcp__scheduled-tasks",
+      "mcp__mcp-registry",
+      "mcp__visualize",
+      "mcp__ccd_sidebar",
+      "mcp__ccd_window",
+      "mcp__claude-code-remote",
+      "mcp__ccd_pr",
+      "mcp__ccd_directory",
+      "mcp__plugin_claude-platform_docs",
+      "Workflow",
+      "ReportFindings",
+      "ScheduleWakeup",
+      "SearchPlugins",
+      "SuggestPluginInstall",
+      "SuggestSkills",
+      "NotebookEdit"
+    ]
+  },
+  "autoCompactWindow": 250000,
+  "disableClaudeAiConnectors": true,
+  "disableWorkflows": true,
+  "disabledMcpjsonServers": [
+    "colab-mcp"
+  ],
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"__SHARED__/tools/freno_gasto.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"__SHARED__/tools/freno_gasto.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

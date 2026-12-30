@@ -1,0 +1,489 @@
+{
+ "version": 1,
+ "duration": 22.013,
+ "source": {
+  "asr": "parakeet-ultra",
+  "device": "NVIDIA GeForce RTX 2050",
+  "language": "es",
+  "mode": "libre",
+  "times": "parakeet-ultra"
+ },
+ "words": [
+  {
+   "id": "w_0001",
+   "text": "En",
+   "start": 0.0,
+   "end": 0.32,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0002",
+   "text": "este",
+   "start": 0.32,
+   "end": 0.56,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0003",
+   "text": "gran",
+   "start": 0.56,
+   "end": 0.8,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0004",
+   "text": "SMP",
+   "start": 0.8,
+   "end": 1.44,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0005",
+   "text": "llamado",
+   "start": 1.44,
+   "end": 1.76,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0006",
+   "text": "Litecraft",
+   "start": 1.76,
+   "end": 2.4,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0007",
+   "text": "suele",
+   "start": 2.48,
+   "end": 2.8,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0008",
+   "text": "haber",
+   "start": 2.8,
+   "end": 2.96,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0009",
+   "text": "una",
+   "start": 2.96,
+   "end": 3.12,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0010",
+   "text": "economía.",
+   "start": 3.12,
+   "end": 3.76,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0011",
+   "text": "O",
+   "start": 3.76,
+   "end": 3.84,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0012",
+   "text": "sea,",
+   "start": 3.84,
+   "end": 4.08,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0013",
+   "text": "cada",
+   "start": 4.08,
+   "end": 4.32,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0014",
+   "text": "jugador",
+   "start": 4.32,
+   "end": 4.8,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0015",
+   "text": "tiene",
+   "start": 4.8,
+   "end": 5.04,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0016",
+   "text": "tiendas",
+   "start": 5.04,
+   "end": 5.28,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0017",
+   "text": "donde",
+   "start": 5.44,
+   "end": 5.68,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0018",
+   "text": "vende",
+   "start": 5.68,
+   "end": 6.0,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0019",
+   "text": "un",
+   "start": 6.0,
+   "end": 6.08,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0020",
+   "text": "producto.",
+   "start": 6.08,
+   "end": 6.56,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0021",
+   "text": "Shadowne,",
+   "start": 6.56,
+   "end": 7.2,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0022",
+   "text": "por",
+   "start": 7.2,
+   "end": 7.28,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0023",
+   "text": "ejemplo,",
+   "start": 7.28,
+   "end": 7.52,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0024",
+   "text": "se",
+   "start": 7.6,
+   "end": 7.76,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0025",
+   "text": "prostituye.",
+   "start": 7.76,
+   "end": 8.24,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0026",
+   "text": "Por",
+   "start": 8.24,
+   "end": 8.32,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0027",
+   "text": "ejemplo,",
+   "start": 8.32,
+   "end": 8.56,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0028",
+   "text": "Shadowne",
+   "start": 8.56,
+   "end": 9.12,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0029",
+   "text": "venderá",
+   "start": 9.12,
+   "end": 9.6,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0030",
+   "text": "cosas",
+   "start": 9.6,
+   "end": 9.84,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0031",
+   "text": "de",
+   "start": 9.84,
+   "end": 9.92,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0032",
+   "text": "pólvora.",
+   "start": 9.92,
+   "end": 10.56,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0033",
+   "text": "Vicky",
+   "start": 10.56,
+   "end": 10.88,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0034",
+   "text": "vende",
+   "start": 10.96,
+   "end": 11.28,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0035",
+   "text": "todos",
+   "start": 11.28,
+   "end": 11.44,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0036",
+   "text": "los",
+   "start": 11.44,
+   "end": 11.52,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0037",
+   "text": "tintes",
+   "start": 11.52,
+   "end": 11.92,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0038",
+   "text": "de",
+   "start": 11.92,
+   "end": 12.0,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0039",
+   "text": "colores",
+   "start": 12.0,
+   "end": 12.48,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0040",
+   "text": "y",
+   "start": 12.64,
+   "end": 12.8,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0041",
+   "text": "yo",
+   "start": 12.8,
+   "end": 13.04,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0042",
+   "text": "también",
+   "start": 13.04,
+   "end": 13.28,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0043",
+   "text": "tengo",
+   "start": 13.28,
+   "end": 13.68,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0044",
+   "text": "mi",
+   "start": 13.68,
+   "end": 13.84,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0045",
+   "text": "propio",
+   "start": 13.84,
+   "end": 14.24,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0046",
+   "text": "producto.",
+   "start": 14.24,
+   "end": 14.96,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0047",
+   "text": "Merca.",
+   "start": 15.12,
+   "end": 15.76,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0048",
+   "text": "Así",
+   "start": 15.92,
+   "end": 16.16,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0049",
+   "text": "que",
+   "start": 16.16,
+   "end": 16.32,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0050",
+   "text": "hoy",
+   "start": 16.32,
+   "end": 16.64,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0051",
+   "text": "vamos",
+   "start": 16.88,
+   "end": 17.04,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0052",
+   "text": "a",
+   "start": 17.04,
+   "end": 17.2,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0053",
+   "text": "construir",
+   "start": 17.2,
+   "end": 17.68,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0054",
+   "text": "mi",
+   "start": 17.68,
+   "end": 17.84,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0055",
+   "text": "tienda.",
+   "start": 17.84,
+   "end": 18.32,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0056",
+   "text": "A",
+   "start": 18.32,
+   "end": 18.4,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0057",
+   "text": "ver,",
+   "start": 18.4,
+   "end": 18.72,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0058",
+   "text": "un",
+   "start": 18.72,
+   "end": 18.8,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0059",
+   "text": "poco",
+   "start": 18.8,
+   "end": 19.04,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0060",
+   "text": "de",
+   "start": 19.04,
+   "end": 19.12,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0061",
+   "text": "adelanto",
+   "start": 19.12,
+   "end": 19.52,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0062",
+   "text": "del",
+   "start": 19.6,
+   "end": 19.76,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0063",
+   "text": "imperio",
+   "start": 19.76,
+   "end": 20.24,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0064",
+   "text": "antes",
+   "start": 20.32,
+   "end": 20.56,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0065",
+   "text": "de",
+   "start": 20.56,
+   "end": 20.72,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0066",
+   "text": "comenzar,",
+   "start": 20.72,
+   "end": 21.2,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0067",
+   "text": "mi",
+   "start": 21.2,
+   "end": 21.36,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0068",
+   "text": "parcela...",
+   "start": 21.36,
+   "end": 22.0,
+   "paragraph": "p_001"
+  }
+ ]
+}

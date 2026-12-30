@@ -1,0 +1,2512 @@
+{
+ "version": 1,
+ "duration": 119.767,
+ "source": {
+  "asr": "parakeet-ultra",
+  "device": "NVIDIA GeForce RTX 2050",
+  "language": "es",
+  "mode": "libre",
+  "times": "parakeet-ultra"
+ },
+ "words": [
+  {
+   "id": "w_0001",
+   "text": "Ni",
+   "start": 0.0,
+   "end": 0.16,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0002",
+   "text": "con",
+   "start": 0.16,
+   "end": 0.32,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0003",
+   "text": "nederita",
+   "start": 0.32,
+   "end": 0.8,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0004",
+   "text": "encantada",
+   "start": 0.8,
+   "end": 1.2,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0005",
+   "text": "sobrevives",
+   "start": 1.2,
+   "end": 1.76,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0006",
+   "text": "a",
+   "start": 1.76,
+   "end": 1.84,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0007",
+   "text": "este",
+   "start": 1.84,
+   "end": 2.08,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0008",
+   "text": "charco.",
+   "start": 2.08,
+   "end": 3.04,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0009",
+   "text": "Yo",
+   "start": 3.44,
+   "end": 3.76,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0010",
+   "text": "no",
+   "start": 3.76,
+   "end": 4.0,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0011",
+   "text": "sabía",
+   "start": 4.0,
+   "end": 4.4,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0012",
+   "text": "eso,",
+   "start": 4.4,
+   "end": 4.64,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0013",
+   "text": "pero",
+   "start": 4.64,
+   "end": 4.88,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0014",
+   "text": "Frijol",
+   "start": 4.88,
+   "end": 5.28,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0015",
+   "text": "dejó",
+   "start": 5.44,
+   "end": 5.68,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0016",
+   "text": "de",
+   "start": 5.68,
+   "end": 5.76,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0017",
+   "text": "roncar.",
+   "start": 5.76,
+   "end": 6.64,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0018",
+   "text": "Creí",
+   "start": 6.64,
+   "end": 6.96,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0019",
+   "text": "que",
+   "start": 7.04,
+   "end": 7.2,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0020",
+   "text": "extrañaba",
+   "start": 7.2,
+   "end": 7.68,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0021",
+   "text": "su",
+   "start": 7.76,
+   "end": 8.0,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0022",
+   "text": "casa.",
+   "start": 8.0,
+   "end": 8.64,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0023",
+   "text": "Así",
+   "start": 8.64,
+   "end": 8.88,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0024",
+   "text": "que",
+   "start": 8.88,
+   "end": 9.04,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0025",
+   "text": "me",
+   "start": 9.04,
+   "end": 9.28,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0026",
+   "text": "puse",
+   "start": 9.28,
+   "end": 9.6,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0028",
+   "text": "nederita",
+   "start": 9.6,
+   "end": 10.08,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0029",
+   "text": "y",
+   "start": 10.24,
+   "end": 10.32,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0030",
+   "text": "volvimos",
+   "start": 10.32,
+   "end": 10.64,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0031",
+   "text": "al",
+   "start": 10.64,
+   "end": 10.72,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0032",
+   "text": "shift.",
+   "start": 10.72,
+   "end": 11.2,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0033",
+   "text": "Salimos",
+   "start": 11.2,
+   "end": 11.6,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0034",
+   "text": "a",
+   "start": 11.6,
+   "end": 11.76,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0035",
+   "text": "un",
+   "start": 11.76,
+   "end": 11.84,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0036",
+   "text": "bosque",
+   "start": 11.84,
+   "end": 12.08,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0037",
+   "text": "de",
+   "start": 12.08,
+   "end": 12.16,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0038",
+   "text": "coral.",
+   "start": 12.16,
+   "end": 12.88,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0039",
+   "text": "Frijol",
+   "start": 12.88,
+   "end": 13.52,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0040",
+   "text": "se",
+   "start": 13.52,
+   "end": 13.6,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0041",
+   "text": "echó",
+   "start": 13.6,
+   "end": 13.84,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0042",
+   "text": "al",
+   "start": 13.84,
+   "end": 13.92,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0043",
+   "text": "primer",
+   "start": 13.92,
+   "end": 14.08,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0044",
+   "text": "charco",
+   "start": 14.08,
+   "end": 14.32,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0045",
+   "text": "como",
+   "start": 14.32,
+   "end": 14.48,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0046",
+   "text": "si",
+   "start": 14.48,
+   "end": 14.56,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0047",
+   "text": "fuera",
+   "start": 14.56,
+   "end": 14.8,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0048",
+   "text": "jacuzzi.",
+   "start": 14.8,
+   "end": 16.0,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0049",
+   "text": "Yo",
+   "start": 16.0,
+   "end": 16.24,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0050",
+   "text": "metí",
+   "start": 16.24,
+   "end": 16.64,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0051",
+   "text": "un",
+   "start": 16.64,
+   "end": 16.72,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0052",
+   "text": "pie,",
+   "start": 16.72,
+   "end": 17.12,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0053",
+   "text": "confiado.",
+   "start": 17.12,
+   "end": 18.08,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0054",
+   "text": "Me",
+   "start": 18.32,
+   "end": 18.56,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0055",
+   "text": "quemó",
+   "start": 18.56,
+   "end": 19.04,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0056",
+   "text": "igual.",
+   "start": 19.04,
+   "end": 19.92,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0057",
+   "text": "Segunda",
+   "start": 19.92,
+   "end": 20.48,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0058",
+   "text": "regla",
+   "start": 20.48,
+   "end": 20.72,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0059",
+   "text": "del",
+   "start": 20.72,
+   "end": 20.8,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0060",
+   "text": "shift.",
+   "start": 20.8,
+   "end": 21.2,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0061",
+   "text": "La",
+   "start": 21.2,
+   "end": 21.28,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0062",
+   "text": "armadura",
+   "start": 21.28,
+   "end": 21.68,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0063",
+   "text": "no",
+   "start": 21.68,
+   "end": 21.84,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0064",
+   "text": "cuenta.",
+   "start": 21.84,
+   "end": 22.32,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0065",
+   "text": "Más",
+   "start": 22.32,
+   "end": 22.48,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0066",
+   "text": "adelante",
+   "start": 22.48,
+   "end": 22.72,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0067",
+   "text": "vimos",
+   "start": 22.88,
+   "end": 23.2,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0068",
+   "text": "un",
+   "start": 23.2,
+   "end": 23.28,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0069",
+   "text": "campamento",
+   "start": 23.28,
+   "end": 23.6,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0070",
+   "text": "abandonado.",
+   "start": 23.68,
+   "end": 24.48,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0071",
+   "text": "Alguien",
+   "start": 24.48,
+   "end": 24.88,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0072",
+   "text": "ahí",
+   "start": 24.88,
+   "end": 25.12,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0073",
+   "text": "tenía",
+   "start": 25.12,
+   "end": 25.44,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0074",
+   "text": "que",
+   "start": 25.44,
+   "end": 25.52,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0075",
+   "text": "saber",
+   "start": 25.52,
+   "end": 25.68,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0076",
+   "text": "cómo",
+   "start": 25.68,
+   "end": 25.92,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0077",
+   "text": "aguantar",
+   "start": 25.92,
+   "end": 26.4,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0078",
+   "text": "ese",
+   "start": 26.4,
+   "end": 26.56,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0079",
+   "text": "líquido.",
+   "start": 26.56,
+   "end": 27.04,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0080",
+   "text": "Revisé",
+   "start": 27.04,
+   "end": 27.76,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0081",
+   "text": "todo.",
+   "start": 27.76,
+   "end": 28.0,
+   "paragraph": "p_001"
+  },
+  {
+   "id": "w_0082",
+   "text": "Frijol",
+   "start": 28.16,
+   "end": 28.56,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0083",
+   "text": "se",
+   "start": 28.72,
+   "end": 28.8,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0084",
+   "text": "sentó",
+   "start": 28.8,
+   "end": 28.88,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0085",
+   "text": "encima",
+   "start": 28.96,
+   "end": 29.12,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0086",
+   "text": "de",
+   "start": 29.2,
+   "end": 29.28,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0087",
+   "text": "un",
+   "start": 29.28,
+   "end": 29.36,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0088",
+   "text": "cofre",
+   "start": 29.36,
+   "end": 29.6,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0089",
+   "text": "escondido.",
+   "start": 29.6,
+   "end": 30.96,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0090",
+   "text": "Adentro",
+   "start": 30.96,
+   "end": 31.6,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0091",
+   "text": "solo",
+   "start": 31.68,
+   "end": 31.84,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0092",
+   "text": "había",
+   "start": 32.0,
+   "end": 32.16,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0093",
+   "text": "un",
+   "start": 32.16,
+   "end": 32.4,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0094",
+   "text": "mapa.",
+   "start": 32.4,
+   "end": 33.44,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0095",
+   "text": "El",
+   "start": 34.0,
+   "end": 34.24,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0096",
+   "text": "mapa",
+   "start": 34.24,
+   "end": 34.4,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0097",
+   "text": "llevaba",
+   "start": 34.56,
+   "end": 34.96,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0098",
+   "text": "a",
+   "start": 34.96,
+   "end": 35.04,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0099",
+   "text": "una",
+   "start": 35.04,
+   "end": 35.2,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0100",
+   "text": "guarida",
+   "start": 35.2,
+   "end": 35.76,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0101",
+   "text": "enterrada,",
+   "start": 35.76,
+   "end": 36.24,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0102",
+   "text": "todo",
+   "start": 36.24,
+   "end": 36.4,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0103",
+   "text": "oscuro,",
+   "start": 36.4,
+   "end": 36.8,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0104",
+   "text": "lleno",
+   "start": 36.8,
+   "end": 37.04,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0105",
+   "text": "de",
+   "start": 37.04,
+   "end": 37.12,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0106",
+   "text": "skulk",
+   "start": 37.12,
+   "end": 37.6,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0107",
+   "text": "y",
+   "start": 37.6,
+   "end": 37.76,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0108",
+   "text": "ni",
+   "start": 37.76,
+   "end": 37.92,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0109",
+   "text": "un",
+   "start": 37.92,
+   "end": 38.0,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0110",
+   "text": "ruido.",
+   "start": 38.0,
+   "end": 38.56,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0111",
+   "text": "Hasta",
+   "start": 38.56,
+   "end": 38.8,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0112",
+   "text": "que",
+   "start": 38.8,
+   "end": 38.96,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0113",
+   "text": "algo",
+   "start": 38.96,
+   "end": 39.12,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0114",
+   "text": "me",
+   "start": 39.12,
+   "end": 39.28,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0115",
+   "text": "arañó.",
+   "start": 39.28,
+   "end": 39.92,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0116",
+   "text": "La",
+   "start": 39.92,
+   "end": 40.08,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0117",
+   "text": "nederita",
+   "start": 40.08,
+   "end": 40.64,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0118",
+   "text": "aguantó.",
+   "start": 40.64,
+   "end": 41.76,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0119",
+   "text": "Me",
+   "start": 41.76,
+   "end": 42.0,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0120",
+   "text": "sentí",
+   "start": 42.0,
+   "end": 42.4,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0121",
+   "text": "intocable.",
+   "start": 42.4,
+   "end": 43.2,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0122",
+   "text": "Entonces",
+   "start": 43.2,
+   "end": 43.6,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0123",
+   "text": "otro",
+   "start": 43.6,
+   "end": 43.92,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0124",
+   "text": "me",
+   "start": 43.92,
+   "end": 44.0,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0125",
+   "text": "disparó",
+   "start": 44.0,
+   "end": 44.48,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0126",
+   "text": "un",
+   "start": 44.48,
+   "end": 44.56,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0127",
+   "text": "alma",
+   "start": 44.56,
+   "end": 44.72,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0128",
+   "text": "desde",
+   "start": 44.72,
+   "end": 44.96,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0129",
+   "text": "lejos.",
+   "start": 44.96,
+   "end": 45.28,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0130",
+   "text": "Esa",
+   "start": 45.28,
+   "end": 45.52,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0131",
+   "text": "sí",
+   "start": 45.6,
+   "end": 45.76,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0132",
+   "text": "atravesó.",
+   "start": 45.76,
+   "end": 46.32,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0133",
+   "text": "Tres",
+   "start": 46.32,
+   "end": 46.48,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0134",
+   "text": "corazones",
+   "start": 46.48,
+   "end": 47.04,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0135",
+   "text": "menos.",
+   "start": 47.04,
+   "end": 47.52,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0136",
+   "text": "Primer",
+   "start": 47.52,
+   "end": 47.68,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0137",
+   "text": "cofre,",
+   "start": 47.84,
+   "end": 48.32,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0138",
+   "text": "carne",
+   "start": 48.32,
+   "end": 48.64,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0139",
+   "text": "cruda.",
+   "start": 48.64,
+   "end": 49.12,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0140",
+   "text": "Segundo,",
+   "start": 49.12,
+   "end": 49.44,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0141",
+   "text": "skulk.",
+   "start": 49.52,
+   "end": 50.48,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0142",
+   "text": "En",
+   "start": 50.48,
+   "end": 50.72,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0143",
+   "text": "el",
+   "start": 50.72,
+   "end": 50.88,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0144",
+   "text": "tercero,",
+   "start": 50.88,
+   "end": 51.36,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0145",
+   "text": "un",
+   "start": 51.36,
+   "end": 51.52,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0146",
+   "text": "libro",
+   "start": 51.52,
+   "end": 51.76,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0147",
+   "text": "que",
+   "start": 51.76,
+   "end": 51.84,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0148",
+   "text": "decía",
+   "start": 51.84,
+   "end": 52.24,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0149",
+   "text": "Absorción",
+   "start": 52.24,
+   "end": 52.72,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0150",
+   "text": "de",
+   "start": 52.88,
+   "end": 52.96,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0151",
+   "text": "almas",
+   "start": 52.96,
+   "end": 53.28,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0152",
+   "text": "2.",
+   "start": 53.36,
+   "end": 53.92,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0153",
+   "text": "Ni",
+   "start": 53.92,
+   "end": 54.08,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0154",
+   "text": "idea",
+   "start": 54.08,
+   "end": 54.32,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0155",
+   "text": "de",
+   "start": 54.32,
+   "end": 54.4,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0156",
+   "text": "qué",
+   "start": 54.4,
+   "end": 54.64,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0157",
+   "text": "hacía.",
+   "start": 54.64,
+   "end": 55.52,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0158",
+   "text": "Y",
+   "start": 55.52,
+   "end": 55.76,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0159",
+   "text": "arranqué",
+   "start": 55.76,
+   "end": 56.24,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0160",
+   "text": "un",
+   "start": 56.24,
+   "end": 56.32,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0161",
+   "text": "bloque",
+   "start": 56.32,
+   "end": 56.64,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0162",
+   "text": "bonito,",
+   "start": 56.64,
+   "end": 56.96,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0163",
+   "text": "de",
+   "start": 56.96,
+   "end": 57.12,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0164",
+   "text": "recuerdo.",
+   "start": 57.12,
+   "end": 57.6,
+   "paragraph": "p_002"
+  },
+  {
+   "id": "w_0165",
+   "text": "Igual",
+   "start": 57.64,
+   "end": 57.96,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0166",
+   "text": "se",
+   "start": 57.96,
+   "end": 58.04,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0167",
+   "text": "lo",
+   "start": 58.04,
+   "end": 58.12,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0168",
+   "text": "puse",
+   "start": 58.12,
+   "end": 58.36,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0169",
+   "text": "a",
+   "start": 58.36,
+   "end": 58.44,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0170",
+   "text": "la",
+   "start": 58.44,
+   "end": 58.52,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0171",
+   "text": "pechera.",
+   "start": 58.52,
+   "end": 59.0,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0172",
+   "text": "Planté",
+   "start": 59.0,
+   "end": 59.48,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0173",
+   "text": "un",
+   "start": 59.48,
+   "end": 59.56,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0174",
+   "text": "yunque",
+   "start": 59.56,
+   "end": 59.96,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0175",
+   "text": "en",
+   "start": 59.96,
+   "end": 60.04,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0176",
+   "text": "una",
+   "start": 60.04,
+   "end": 60.12,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0177",
+   "text": "cueva",
+   "start": 60.12,
+   "end": 60.36,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0178",
+   "text": "de",
+   "start": 60.36,
+   "end": 60.44,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0179",
+   "text": "Skulk.",
+   "start": 60.52,
+   "end": 61.64,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0180",
+   "text": "No",
+   "start": 63.24,
+   "end": 63.56,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0181",
+   "text": "fue",
+   "start": 63.56,
+   "end": 63.88,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0182",
+   "text": "mi",
+   "start": 63.88,
+   "end": 64.04,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0183",
+   "text": "mejor",
+   "start": 64.04,
+   "end": 64.36,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0184",
+   "text": "idea.",
+   "start": 64.36,
+   "end": 65.32,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0185",
+   "text": "Salimos",
+   "start": 65.32,
+   "end": 65.88,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0186",
+   "text": "corriendo.",
+   "start": 65.88,
+   "end": 66.76,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0187",
+   "text": "Iba",
+   "start": 66.76,
+   "end": 67.16,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0188",
+   "text": "corriendo",
+   "start": 67.16,
+   "end": 67.56,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0189",
+   "text": "sin",
+   "start": 67.56,
+   "end": 67.72,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0190",
+   "text": "mirar",
+   "start": 67.72,
+   "end": 67.96,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0191",
+   "text": "y",
+   "start": 67.96,
+   "end": 68.04,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0192",
+   "text": "caí",
+   "start": 68.04,
+   "end": 68.36,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0193",
+   "text": "entero",
+   "start": 68.36,
+   "end": 68.52,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0194",
+   "text": "en",
+   "start": 68.6,
+   "end": 68.76,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0195",
+   "text": "un",
+   "start": 68.76,
+   "end": 68.84,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0196",
+   "text": "charco",
+   "start": 68.84,
+   "end": 69.08,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0197",
+   "text": "de",
+   "start": 69.08,
+   "end": 69.16,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0198",
+   "text": "ese",
+   "start": 69.16,
+   "end": 69.32,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0199",
+   "text": "líquido.",
+   "start": 69.32,
+   "end": 70.2,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0200",
+   "text": "Me",
+   "start": 70.44,
+   "end": 70.68,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0201",
+   "text": "quedaban",
+   "start": 70.68,
+   "end": 71.16,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0202",
+   "text": "seis",
+   "start": 71.16,
+   "end": 71.4,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0203",
+   "text": "corazones.",
+   "start": 71.4,
+   "end": 72.2,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0204",
+   "text": "Cerré",
+   "start": 72.2,
+   "end": 72.68,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0205",
+   "text": "los",
+   "start": 72.68,
+   "end": 72.76,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0206",
+   "text": "ojos",
+   "start": 72.76,
+   "end": 73.0,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0207",
+   "text": "y",
+   "start": 73.0,
+   "end": 73.08,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0208",
+   "text": "me",
+   "start": 73.08,
+   "end": 73.24,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0209",
+   "text": "despedí",
+   "start": 73.24,
+   "end": 73.64,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0210",
+   "text": "de",
+   "start": 73.64,
+   "end": 73.64,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0211",
+   "text": "frijol.",
+   "start": 73.8,
+   "end": 74.68,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0212",
+   "text": "Pero",
+   "start": 74.68,
+   "end": 74.92,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0213",
+   "text": "no",
+   "start": 74.92,
+   "end": 75.08,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0214",
+   "text": "me",
+   "start": 75.08,
+   "end": 75.32,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0215",
+   "text": "morí.",
+   "start": 75.32,
+   "end": 75.8,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0216",
+   "text": "Mis",
+   "start": 75.8,
+   "end": 75.96,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0217",
+   "text": "corazones",
+   "start": 75.96,
+   "end": 76.44,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0218",
+   "text": "empezaron",
+   "start": 76.44,
+   "end": 76.84,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0219",
+   "text": "a",
+   "start": 76.84,
+   "end": 76.92,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0220",
+   "text": "subir.",
+   "start": 76.92,
+   "end": 77.32,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0221",
+   "text": "Lento,",
+   "start": 77.32,
+   "end": 77.72,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0222",
+   "text": "pero",
+   "start": 77.72,
+   "end": 77.88,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0223",
+   "text": "subían",
+   "start": 77.88,
+   "end": 78.28,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0224",
+   "text": "toda",
+   "start": 78.44,
+   "end": 78.6,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0225",
+   "text": "esa",
+   "start": 78.6,
+   "end": 78.84,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0226",
+   "text": "nederita",
+   "start": 78.9,
+   "end": 79.48,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0227",
+   "text": "y",
+   "start": 79.48,
+   "end": 79.56,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0228",
+   "text": "me",
+   "start": 79.56,
+   "end": 79.64,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0229",
+   "text": "salvó",
+   "start": 79.64,
+   "end": 79.96,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0230",
+   "text": "el",
+   "start": 79.96,
+   "end": 80.04,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0231",
+   "text": "libro.",
+   "start": 80.04,
+   "end": 80.36,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0232",
+   "text": "Yo",
+   "start": 80.36,
+   "end": 80.52,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0233",
+   "text": "ya",
+   "start": 80.52,
+   "end": 80.68,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0234",
+   "text": "me",
+   "start": 80.68,
+   "end": 80.76,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0235",
+   "text": "sentía",
+   "start": 80.76,
+   "end": 81.08,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0236",
+   "text": "invencible,",
+   "start": 81.08,
+   "end": 81.56,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0237",
+   "text": "flotando",
+   "start": 81.56,
+   "end": 82.04,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0238",
+   "text": "como",
+   "start": 82.04,
+   "end": 82.2,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0239",
+   "text": "rey,",
+   "start": 82.2,
+   "end": 82.52,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0240a",
+   "text": "Hasta",
+   "start": 82.52,
+   "end": 82.72,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0240",
+   "text": "que",
+   "start": 82.72,
+   "end": 82.88,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0241",
+   "text": "Frijol",
+   "start": 82.88,
+   "end": 83.2,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0242",
+   "text": "salió",
+   "start": 83.28,
+   "end": 83.52,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0243",
+   "text": "disparado",
+   "start": 83.52,
+   "end": 83.92,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0244",
+   "text": "a",
+   "start": 83.92,
+   "end": 84.0,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0245",
+   "text": "la",
+   "start": 84.0,
+   "end": 84.08,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0246",
+   "text": "salida.",
+   "start": 84.08,
+   "end": 84.44,
+   "paragraph": "p_003"
+  },
+  {
+   "id": "w_0247",
+   "text": "Corrí",
+   "start": 84.52,
+   "end": 85.0,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0248",
+   "text": "detrás,",
+   "start": 85.0,
+   "end": 85.48,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0249",
+   "text": "empapado.",
+   "start": 85.48,
+   "end": 86.04,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0250",
+   "text": "Pensé",
+   "start": 86.12,
+   "end": 86.44,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0251",
+   "text": "que",
+   "start": 86.44,
+   "end": 86.52,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0252",
+   "text": "había",
+   "start": 86.52,
+   "end": 86.68,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0253",
+   "text": "encontrado",
+   "start": 86.68,
+   "end": 87.16,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0254",
+   "text": "su",
+   "start": 87.16,
+   "end": 87.4,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0255",
+   "text": "casa.",
+   "start": 87.4,
+   "end": 87.88,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0256",
+   "text": "Que",
+   "start": 87.88,
+   "end": 88.04,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0257",
+   "text": "ahora",
+   "start": 88.04,
+   "end": 88.28,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0258",
+   "text": "sí",
+   "start": 88.28,
+   "end": 88.44,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0259",
+   "text": "me",
+   "start": 88.44,
+   "end": 88.52,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0260",
+   "text": "tocaba",
+   "start": 88.52,
+   "end": 88.92,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0261",
+   "text": "dejarlo",
+   "start": 88.92,
+   "end": 89.32,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0262",
+   "text": "ir.",
+   "start": 89.32,
+   "end": 90.28,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0263",
+   "text": "Frenó",
+   "start": 90.52,
+   "end": 91.16,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0264",
+   "text": "en",
+   "start": 91.16,
+   "end": 91.32,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0265",
+   "text": "seco.",
+   "start": 91.32,
+   "end": 91.72,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0266",
+   "text": "No",
+   "start": 91.72,
+   "end": 91.96,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0267",
+   "text": "extrañaba",
+   "start": 91.96,
+   "end": 92.44,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0268",
+   "text": "su",
+   "start": 92.44,
+   "end": 92.6,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0269",
+   "text": "casa.",
+   "start": 92.6,
+   "end": 93.0,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0270",
+   "text": "Extrañaba",
+   "start": 93.0,
+   "end": 93.56,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0271",
+   "text": "a",
+   "start": 93.56,
+   "end": 93.64,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0272",
+   "text": "otro",
+   "start": 93.64,
+   "end": 93.88,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0273",
+   "text": "redondo.",
+   "start": 93.88,
+   "end": 94.44,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0274",
+   "text": "Se",
+   "start": 94.44,
+   "end": 94.6,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0275",
+   "text": "subieron",
+   "start": 94.6,
+   "end": 95.08,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0276",
+   "text": "uno",
+   "start": 95.08,
+   "end": 95.24,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0277",
+   "text": "encima",
+   "start": 95.24,
+   "end": 95.48,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0278",
+   "text": "del",
+   "start": 95.48,
+   "end": 95.64,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0279",
+   "text": "otro",
+   "start": 95.64,
+   "end": 95.88,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0280",
+   "text": "y",
+   "start": 95.88,
+   "end": 95.96,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0281",
+   "text": "los",
+   "start": 95.96,
+   "end": 96.04,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0282",
+   "text": "dos",
+   "start": 96.04,
+   "end": 96.2,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0283",
+   "text": "voltearon",
+   "start": 96.2,
+   "end": 96.68,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0284",
+   "text": "a",
+   "start": 96.68,
+   "end": 96.76,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0285",
+   "text": "verme.",
+   "start": 96.76,
+   "end": 97.32,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0286",
+   "text": "Les",
+   "start": 97.32,
+   "end": 97.64,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0287",
+   "text": "expliqué,",
+   "start": 97.64,
+   "end": 98.12,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0288",
+   "text": "muy",
+   "start": 98.12,
+   "end": 98.28,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0289",
+   "text": "serio,",
+   "start": 98.28,
+   "end": 98.6,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0290",
+   "text": "que",
+   "start": 98.6,
+   "end": 98.76,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0291",
+   "text": "en",
+   "start": 98.76,
+   "end": 98.84,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0292",
+   "text": "mi",
+   "start": 98.84,
+   "end": 98.92,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0293",
+   "text": "casa",
+   "start": 98.92,
+   "end": 99.08,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0294",
+   "text": "no",
+   "start": 99.08,
+   "end": 99.24,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0295",
+   "text": "cabían",
+   "start": 99.24,
+   "end": 99.72,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0296",
+   "text": "dos.",
+   "start": 99.72,
+   "end": 100.36,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0297",
+   "text": "Antes",
+   "start": 101.32,
+   "end": 101.72,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0298",
+   "text": "de",
+   "start": 101.72,
+   "end": 101.88,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0299",
+   "text": "dormir",
+   "start": 101.88,
+   "end": 102.12,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0300",
+   "text": "decoré",
+   "start": 102.2,
+   "end": 102.6,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0301",
+   "text": "el",
+   "start": 102.68,
+   "end": 102.76,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0302",
+   "text": "patio.",
+   "start": 102.76,
+   "end": 103.08,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0303",
+   "text": "Puse",
+   "start": 103.08,
+   "end": 103.32,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0304",
+   "text": "mi",
+   "start": 103.4,
+   "end": 103.48,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0305",
+   "text": "bloque",
+   "start": 103.48,
+   "end": 103.8,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0306",
+   "text": "y",
+   "start": 103.8,
+   "end": 103.88,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0307",
+   "text": "le",
+   "start": 103.88,
+   "end": 104.04,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0308",
+   "text": "encajé",
+   "start": 104.04,
+   "end": 104.36,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0309",
+   "text": "una",
+   "start": 104.44,
+   "end": 104.52,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0310",
+   "text": "calabaza.",
+   "start": 104.52,
+   "end": 105.8,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0311",
+   "text": "Ahora",
+   "start": 106.2,
+   "end": 106.6,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0312",
+   "text": "roncan",
+   "start": 106.6,
+   "end": 107.08,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0313",
+   "text": "en",
+   "start": 107.08,
+   "end": 107.24,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0314",
+   "text": "estéreo.",
+   "start": 107.24,
+   "end": 107.8,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0315",
+   "text": "Yo",
+   "start": 107.8,
+   "end": 107.96,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0316",
+   "text": "duermo",
+   "start": 107.96,
+   "end": 108.28,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0317",
+   "text": "en",
+   "start": 108.28,
+   "end": 108.36,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0318",
+   "text": "la",
+   "start": 108.36,
+   "end": 108.44,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0319",
+   "text": "esquina.",
+   "start": 108.44,
+   "end": 109.8,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0320",
+   "text": "Hasta",
+   "start": 109.8,
+   "end": 110.2,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0321",
+   "text": "que",
+   "start": 110.2,
+   "end": 110.36,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0322",
+   "text": "dejaron",
+   "start": 110.36,
+   "end": 110.76,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0323",
+   "text": "de",
+   "start": 110.76,
+   "end": 110.84,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0324",
+   "text": "roncar.",
+   "start": 110.84,
+   "end": 111.32,
+   "paragraph": "p_004"
+  },
+  {
+   "id": "w_0325",
+   "text": "Afuera",
+   "start": 111.4,
+   "end": 111.72,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0326",
+   "text": "mi",
+   "start": 111.8,
+   "end": 111.96,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0327",
+   "text": "adorno",
+   "start": 111.96,
+   "end": 112.44,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0328",
+   "text": "estaba",
+   "start": 112.44,
+   "end": 112.6,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0329",
+   "text": "cantando",
+   "start": 112.6,
+   "end": 113.0,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0330",
+   "text": "y",
+   "start": 113.08,
+   "end": 113.24,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0331",
+   "text": "del",
+   "start": 113.24,
+   "end": 113.4,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0332",
+   "text": "suelo",
+   "start": 113.4,
+   "end": 113.72,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0333",
+   "text": "salió",
+   "start": 113.72,
+   "end": 114.12,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0334",
+   "text": "alguien.",
+   "start": 114.12,
+   "end": 114.36,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0335",
+   "text": "Era",
+   "start": 114.44,
+   "end": 114.68,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0336",
+   "text": "el",
+   "start": 114.68,
+   "end": 114.76,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0337",
+   "text": "mob",
+   "start": 114.76,
+   "end": 115.0,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0338",
+   "text": "que",
+   "start": 115.08,
+   "end": 115.16,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0339",
+   "text": "vi",
+   "start": 115.16,
+   "end": 115.32,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0340",
+   "text": "en",
+   "start": 115.32,
+   "end": 115.4,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0341",
+   "text": "la",
+   "start": 115.4,
+   "end": 115.56,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0342",
+   "text": "Ancient",
+   "start": 115.56,
+   "end": 115.8,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0343",
+   "text": "City",
+   "start": 115.8,
+   "end": 116.04,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0344",
+   "text": "y",
+   "start": 116.12,
+   "end": 116.2,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0345",
+   "text": "trae",
+   "start": 116.2,
+   "end": 116.52,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0346",
+   "text": "algo",
+   "start": 116.52,
+   "end": 116.68,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0347",
+   "text": "que",
+   "start": 116.84,
+   "end": 117.0,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0348",
+   "text": "quiere",
+   "start": 117.0,
+   "end": 117.32,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0349",
+   "text": "a",
+   "start": 117.32,
+   "end": 117.4,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0350",
+   "text": "cambio.",
+   "start": 117.4,
+   "end": 117.96,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0351",
+   "text": "Comenta",
+   "start": 118.067,
+   "end": 118.387,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0352",
+   "text": "Frijol",
+   "start": 118.387,
+   "end": 118.787,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0353",
+   "text": "y",
+   "start": 118.787,
+   "end": 118.867,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0354",
+   "text": "sigue",
+   "start": 118.867,
+   "end": 119.107,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0355",
+   "text": "para",
+   "start": 119.107,
+   "end": 119.267,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0356",
+   "text": "ver",
+   "start": 119.267,
+   "end": 119.427,
+   "paragraph": "p_005"
+  },
+  {
+   "id": "w_0357",
+   "text": "más.",
+   "start": 119.427,
+   "end": 119.687,
+   "paragraph": "p_005"
+  }
+ ]
+}

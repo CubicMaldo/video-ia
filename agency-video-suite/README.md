@@ -1,13 +1,14 @@
 # Agency Video Suite (Webs & SaaS)
 
-Suite modular (Skills + Hooks + estructura de carpetas) para producir videos enfocados en **vender páginas web, servicios de agencia y productos SaaS**, **sin Blender** para ahorrar tokens.
+Suite modular (Skills + Hooks + estructura de carpetas) para producir videos enfocados en **vender páginas web, servicios de agencia y productos SaaS**. Cada video se dirige por planos y animación ([docs/WORKFLOW.md](docs/WORKFLOW.md)).
 
 ## Enfoque actual (diciembre 2026)
 
-- **Estructura de carpetas + 3 motores de primera clase (sin harness, sin Higgsfield):** cada episodio vive en `episodes/<ep>/` (`brief.md`, `script.md`, `facts.md`, `boards/`, `motion/`, `edit/`, `exports/`) y usa las herramientas que mejor resuelvan cada plano:
+- **Estructura de carpetas + motores de primera clase (sin harness, sin Higgsfield):** cada episodio vive en `episodes/<ep>/` (`brief.md`, `script.md`, `facts.md`, `boards/`, `motion/`, `edit/`, `exports/`) y usa las herramientas que mejor resuelvan cada plano:
   - **HyperFrames (`motion-kit` v4 `window.AM` + catálogo local de `452` moves @ `60 fps`):** UI motion programático, demos HTML, mapas reales, auditorías y gráficas (`episodes/test-01/`, `episodes/candela-promo-v2/`).
   - **EffectCraft (`effectcraft` MCP `9877` / `.ectemplate`):** planos *hero*, motion blur óptico, cámara 3D, reflejos físicos y compositing avanzado.
   - **FilmCraft (`filmcraft` MCP `9878` + `montaje.py`):** **timeline editable** para voz grabada, talking-head, B-roll, capas sueltas de SFX, subtítulos y ensamblaje híbrido.
+  - **Blender (`blender` MCP):** solo objetos 3D de verdad, compuestos después en EffectCraft.
   - **FigCraft (`figcraft` MCP `9879`):** diseño estático, comparativas y miniaturas.
 - **Paridad Claude Code y Antigravity:** abre siempre esta carpeta (`agency-video-suite/`) como workspace activo para cargar `AGENTS.md` + `CLAUDE.md`, `.mcp.json` / `.agents/plugins/agency-video-mcp/`, `.agents/hooks.json` y los skills compartidos.
 
@@ -18,7 +19,7 @@ agency-video-suite/
 ├── README.md                              # Este mapa
 ├── AGENTS.md                              # Reglas operativas para cualquier agente
 ├── CLAUDE.md                              # Enlace @AGENTS.md para paridad en Claude Code
-├── .mcp.json                              # 3 MCPs ArtCraft en vivo para Claude Code (sin Blender)
+├── .mcp.json                              # MCPs en vivo para Claude Code (ArtCraft y Blender)
 ├── .agents/
 │   ├── hooks.json                         # Hook SessionStart (suite-session-check)
 │   ├── plugins/
@@ -67,8 +68,8 @@ agency-video-suite/
    ```powershell
    powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\new-episode.ps1 -Name ep-02 -Duration 22
    ```
-3. Escribir `brief.md`, `script.md` y `facts.md` con el método SCRIPT; construir las escenas en `motion/compositions/` con el kit; colocar los SFX en `motion/cues.json` (buscar sonidos con `node ..\_shared\tools\sfx-find.mjs whoosh --free --max-dur 1.5`).
-4. Render, master de audio y QA en un comando:
+3. Llenar la dirección en `brief.md`, la lista de planos en `boards/storyboard.md` y `facts.md` (`script.md` con el método SCRIPT si hay voz); construir las escenas de HyperFrames en `motion/compositions/` con el kit. Los sonidos van en FilmCraft; en una pieza sin timeline, en `motion/cues.json` (buscar sonidos con `node ..\_shared\tools\sfx-find.mjs whoosh --free --max-dur 1.5`).
+4. En una pieza sin timeline, render, master de audio y QA en un comando:
    ```powershell
    powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\render-episode.ps1 -Name ep-02
    ```

@@ -610,6 +610,58 @@
       tl.to(sel, { scale: 1 + amp, y, duration: half, ease: "sine.inOut" }, at);
       return tl.to(sel, { scale: 1, y: 0, duration: half, ease: "sine.inOut" }, at + half);
     },
+    sceneCamera(tl, layersSel, at, duration, o = {}) {
+      const settle = Math.min(o.settle ?? 1.3, duration);
+      for (const layer of nodes(layersSel)) {
+        const depth = 1 + Number(layer.dataset.z ?? 0);
+        const from = { scale: (o.from ?? 1.12) ** depth, y: (o.y ?? 50) * depth };
+        tl.fromTo(layer, from, { scale: 1, y: 0, duration: settle, ease: ease.travel }, at);
+        tl.to(layer, { scale: (o.creep ?? 1.04) ** depth, y: (o.driftY ?? -12) * depth, duration: duration - settle, ease: "none" }, at + settle);
+      }
+      return at + duration;
+    },
+
+    landOn(tl, sel, at, o = {}) {
+      const fall = o.fall ?? 0.38;
+      tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.01 }, at - fall);
+      tl.fromTo(sel, { y: -(o.height ?? 1920) }, { y: 0, duration: fall, ease: "power2.in" }, at - fall);
+      tl.to(sel, { y: -(o.bounce ?? 16), duration: 0.09, ease: "power2.out" }, at);
+      tl.to(sel, { y: 0, duration: 0.14, ease: "power2.in" }, at + 0.09);
+      return at;
+    },
+
+    sayWords(tl, sel, words, o = {}) {
+      const list = nodes(sel);
+      if (words.length !== list.length) throw new Error(`sayWords ${sel}: ${list.length} palabras y ${words.length} tiempos`);
+      const duration = o.duration ?? 0.5;
+      const times = words.map((w) => (w.start ?? w) + (o.offset ?? 0));
+      list.forEach((word, i) => {
+        tl.fromTo(
+          word,
+          { opacity: 0, scale: o.pop ?? 0.86, filter: `blur(${o.blur ?? 8}px)` },
+          { opacity: 1, scale: 1, filter: "blur(0px)", duration, ease: ease.expo },
+          times[i],
+        );
+      });
+      return Math.max(...times) + duration;
+    },
+
+    cutoutLight(tl, sel, at, o = {}) {
+      const duration = o.duration ?? 2.4;
+      for (const cutout of nodes(sel)) {
+        let light = cutout.querySelector(":scope > .am-cutout__light");
+        if (!light) {
+          light = span("am-cutout__light");
+          light.setAttribute("data-layout-ignore", "");
+          cutout.append(light);
+        }
+        const mask = `url("${cutout.querySelector("img").getAttribute("src")}")`;
+        light.style.webkitMaskImage = mask;
+        light.style.maskImage = mask;
+        tl.fromTo(light, { backgroundPosition: "100% 0%" }, { backgroundPosition: "0% 0%", duration, ease: "sine.inOut" }, at);
+      }
+      return at + duration;
+    },
   };
 
   window.AM = AM;

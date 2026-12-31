@@ -6,11 +6,12 @@ Flujo: `_shared/WORKFLOW.md`.
 
 Marcar solo cuando el usuario apruebe, con la fecha.
 
-- [ ] Historia (guion y storyboard escrito)
-- [ ] Boceto animado (historia y ritmo)
+- [ ] Dirección (tono, fichas y lo que no se puede perder)
+- [ ] Lista de planos (y guion, si hay voz)
+- [ ] Boceto animado (planos y ritmo)
 - [ ] Lámina
 - [ ] Borrador del video
-- [ ] Borrador limpio en el timeline
+- [ ] Borrador limpio en el timeline, un clip por plano
 - [ ] Sonidos propios y externos, y música
 - [ ] Voz
 - [ ] Montaje editable
@@ -18,11 +19,17 @@ Marcar solo cuando el usuario apruebe, con la fecha.
 - [ ] Exportar (cuando lo pida)
 - [ ] Publicado (fecha, título y enlace)
 
+## Dirección
+
+- **Tono:** `sobrio` / `expresivo` / `demo pura`
+- **Fichas de referencia (2 o 3):**
+- **Lo que no se puede perder:**
+
 ## Datos
 
 - **Título provisional:**
 - **Trabajo del video:** `Vender (web / SaaS)` / `Enseñar (autoridad)`
-- **Motor elegido:** `HyperFrames` / `EffectCraft` / `FilmCraft` / `Híbrido`
+- **Herramientas:** por plano, en `boards/storyboard.md`
 - **Formato / Duración / Palabras objetivo (`script-brief`):**
 - **Feel / Motion Verb (1 frase):**
 - **Audiencia (qué problema le cuesta dinero o tiempo):**
@@ -31,7 +38,7 @@ Marcar solo cuando el usuario apruebe, con la fecha.
 - **CTA único (1 línea):**
 - **Trial Reels *(si aplica)*:** cuello de botella (`skip rate` / `watch time` / `saves-sends`) · arquetipo de variante (`Straight In` / `Micro Demo` / `Visual Breakdown`)
 
-## Validación de idea y packaging *(antes del guion)*
+## Validación de idea y packaging *(antes de la lista de planos)*
 
 Si no pasa el test de 1 oración, vuelve al tablero antes de abrir HyperFrames o EffectCraft.
 

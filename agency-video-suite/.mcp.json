@@ -1,5 +1,11 @@
 {
   "mcpServers": {
+    "blender": {
+      "command": "uvx",
+      "args": [
+        "mcp-for-blender"
+      ]
+    },
     "effectcraft": {
       "command": "C:\\Program Files\\ArtCraft\\EffectCraft\\effectcraft-cli.exe",
       "args": [

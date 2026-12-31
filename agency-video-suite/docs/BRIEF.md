@@ -8,7 +8,9 @@ Producir videos de alta confianza y buena factura visual para **vender páginas 
 - **FilmCraft** (`filmcraft` MCP + `montaje.py`) para **timeline editable** (voz grabada, talking-head, B-roll, capas sueltas de SFX, subtítulos y ensamblaje híbrido).
 - **FigCraft** (`figcraft` MCP) para diseño estático, comparativas y miniaturas.
 
-*(Sin Blender por defecto salvo exigencia explícita de un objeto 3D físico; cero Higgsfield.)*
+- **Blender** (`blender` MCP) solo para objetos 3D de verdad.
+
+*(Cero Higgsfield.)*
 
 ## Formatos objetivo
 

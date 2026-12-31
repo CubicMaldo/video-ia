@@ -2,7 +2,7 @@
 
 Fuente única de verdad para **todos** los proyectos/canales de video bajo `C:\Users\Maldonado\Documents\Projects\video-ia\`:
 - `minecraft-video-suite\` — Canal *faceless* de Minecraft (Blender + MCPrep + ArtCraft en vivo).
-- `agency-video-suite\` — Videos comerciales para vender páginas web y SaaS (HyperFrames + ArtCraft `EffectCraft` / `FilmCraft` / `FigCraft` en vivo, **sin Blender** salvo exigencia 3D explícita).
+- `agency-video-suite\` — Videos comerciales para vender páginas web y SaaS (HyperFrames + ArtCraft `EffectCraft` / `FilmCraft` / `FigCraft` en vivo, y Blender solo para objetos 3D de verdad).
 - *(futuros canales)* — Solo agregan sus 1–2 skills propios, sus referencias y su `.mcp.json` / plugin local.
 
 > **Flujo único y paridad Claude Code / Antigravity (obligatorio en todos los proyectos):** [`WORKFLOW.md`](WORKFLOW.md) — etapas con aprobación, aislamiento de subsesiones por bloque en ambos agentes, disciplina común de ejecución, montaje editable, sonido por capas y errores que ya pasaron. Cada suite añade solo lo de su nicho en `docs/WORKFLOW.md` y enlaza `CLAUDE.md` → `@AGENTS.md`.

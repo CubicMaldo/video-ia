@@ -88,6 +88,18 @@ Ubicación canónica: `assets/hud-templates/agency-kit/assets/` (copiada automá
 | `AM.waveform` | `(tl, barsSel, at, duration, { seed, min, max, speed })` | Barras de audio deterministas (`U5`) |
 | `AM.scrubber` | `(tl, fillsSel, durations, { labelEl, labels })` | Progreso por capítulos (`C3`) |
 
+**Reel de fotos recortadas** (flujo en [WORKFLOW.md](WORKFLOW.md))
+
+| Pieza | Firma | Qué hace |
+| :--- | :--- | :--- |
+| `.am-layer[data-z]` | capa a pantalla completa | `data-z` negativo = lejos, positivo = cerca. La mueve la cámara; anima el hijo, no la capa |
+| `.am-cutout` (`--mono`) | `<div class="am-cutout" style="left; top; width"><img src="assets/img/x.png"></div>` | Foto recortada con sombra desplazada. Si pisa una palabra a propósito, añade `data-layout-allow-occlusion` o el check bloquea el render (`text_occluded`) |
+| `.am-huge` / `.am-line` | palabras en `<span>` | Palabra gigante detrás del objeto y línea de apoyo |
+| `AM.sceneCamera` | `(tl, capas, at, duracion, { from = 1.12, settle = 1.3, creep = 1.04, y, driftY })` → fin | Llega, asienta y sigue avanzando, con paralaje por `data-z` |
+| `AM.landOn` | `(tl, sel, at, { fall = 0.38, height = 1920, bounce = 16 })` → `at` | El objeto cae y **aterriza** en `at` |
+| `AM.sayWords` | `(tl, spans, tiempos, { offset, duration = 0.5, pop, blur })` → fin | Cada palabra entra en su segundo; acepta números o palabras de `words.json` |
+| `AM.cutoutLight` | `(tl, sel, at, { duration = 2.4 })` → fin | Luz que cruza solo la silueta del recorte |
+
 ### Reglas de uso v4
 
 - **Fuentes primero.** `cursorArc` con selector, `segSwitch` con `xTo: null`, `morphPill` con `width: "auto"`, `sharedMorph`, `pillSwap`, `typeCaret` con `handoff`, `trimConnect` y `focusLoupe` miden el DOM al montar. Monta la línea de tiempo dentro de `AM.ready().then(() => { ... })` y registra `window.__timelines[...]` al final de ese bloque.

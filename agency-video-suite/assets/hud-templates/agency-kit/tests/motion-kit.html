@@ -48,6 +48,12 @@
         <svg id="cursor" class="am-cursor" viewBox="0 0 48 58"></svg>
         <div id="dot" class="am-dot"></div>
         <div id="label"></div>
+        <div id="layer" class="am-layer" data-z="0.3">
+          <div id="cut" class="am-cutout" style="left: 1500px; top: 700px; width: 200px">
+            <img src="data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27200%27%20height=%27200%27%3E%3Ccircle%20cx=%27100%27%20cy=%27100%27%20r=%2790%27%20fill=%27%23c9a56a%27/%3E%3C/svg%3E" alt="" />
+          </div>
+        </div>
+        <p id="say" class="am-line" style="top: 960px"><span>Elige</span> <span>una</span></p>
       </div>
     </div>
     <pre id="out">pendiente</pre>
@@ -79,6 +85,10 @@
         AM.focusLoupe(tl, "#loupe", "#src", [[40, 40], [300, 120]], 2);
         AM.directionalBlur(tl, "#src", 4, { axis: "x", from: 30 });
         AM.scrubber(tl, ["#dev"], [2, 2], {});
+        AM.sceneCamera(tl, "#layer", 0, 4);
+        AM.landOn(tl, "#cut", 2.5);
+        AM.sayWords(tl, "#say > span", [{ start: 1 }, { start: 1.6 }]);
+        AM.cutoutLight(tl, "#cut", 1);
         tl.set("#label", { textContent: "Escena 1 · a" }, 0).set("#label", { textContent: "Escena 2 · b" }, 3);
 
         const xy = (s) => [gsap.getProperty(s, "x"), gsap.getProperty(s, "y")];
@@ -142,6 +152,22 @@
         const s = AM.spring({ stiffness: 170, damping: 22 });
         const peak = Math.max(...Array.from({ length: 500 }, (_, i) => s(i / 499)));
         ok("spring: termina en 1 y rebota menos de 2 %", s(0) === 0 && s(1) === 1 && peak < 1.02 && near(s(0.999), 1, 0.002), `pico ${peak.toFixed(4)}, ${s.duration.toFixed(2)} s`);
+
+        const op = (e) => +getComputedStyle(e).opacity;
+        const word = $("#say > span:last-child");
+        tl.totalTime(1.55, false);
+        ok("sayWords: la palabra no aparece antes de decirse", op(word) === 0, op(word));
+        tl.totalTime(2.1, false);
+        ok("sayWords: ya esta entera tras decirse", op(word) === 1, op(word));
+        tl.totalTime(2.0, false);
+        ok("landOn: invisible antes de caer", op($("#cut")) === 0, op($("#cut")));
+        tl.totalTime(2.5, false);
+        ok("landOn: aterriza en el segundo pedido", near(gsap.getProperty("#cut", "y"), 0) && op($("#cut")) === 1, gsap.getProperty("#cut", "y"));
+        tl.totalTime(1.3, false);
+        ok("sceneCamera: la capa cercana asienta en escala 1", near(gsap.getProperty("#layer", "scaleX"), 1, 0.001), gsap.getProperty("#layer", "scaleX"));
+        tl.totalTime(4, false);
+        ok("sceneCamera: avanza mas que la escala base", near(gsap.getProperty("#layer", "scaleX"), 1.04 ** 1.3, 0.001), gsap.getProperty("#layer", "scaleX"));
+        ok("cutoutLight: la luz usa la silueta", $("#cut > .am-cutout__light").style.maskImage.includes("data:image/svg"));
 
         $("#out").textContent = out.join("\n");
         document.title = out.some((l) => l.startsWith("FALLA")) ? "FALLA" : "OK";

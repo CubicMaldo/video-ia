@@ -9,30 +9,62 @@ Las etapas, las aprobaciones y el ahorro de contexto están en [`../../_shared/W
 
 ---
 
-## Elección de motor (HyperFrames · EffectCraft · FilmCraft · Híbrido)
+## Se dirige por planos, no por guion
 
-Los tres motores son **de primera clase** en `agency-video-suite` (más **FigCraft** para diseño estático/miniaturas). Decide en `brief.md` y `boards/storyboard.md` qué herramienta lleva cada plano — **cero Higgsfield**:
+El flujo es el mismo que en Minecraft, pero un video de motion graphics no parte de una historia, sino de **qué planos y qué animación se buscan** *(decisión del usuario, 2026-12-31)*. El método SCRIPT solo entra cuando el video lleva voz o guion hablado. El texto en pantalla y las cifras pasan siempre por `humanizer` + `facts.md`.
 
-| Motor | Cuándo manda | Entregable / integración |
-| :-- | :-- | :-- |
-| **HyperFrames (`motion-kit` v4 + `catalog`)** | UI motion programático a **`60 fps`**, demos HTML de producto, mapas reales, auditorías de landings, tipografía cinética y gráficas de datos | `motion/` → `exports/borrador-<ep>.mp4` o clips limpios hacia FilmCraft |
-| **EffectCraft (`effectcraft` MCP / `.ectemplate`)** | Planos *hero* con motion blur óptico, cámara 3D, iluminación/reflejos físicos, zooms cinematográficos de pantalla, compositing avanzado o piezas completas en timeline de motion | `edit/<ep>.ecproj` o `.ectemplate` → MP4 / ProRes / PNG alfa hacia FilmCraft o HyperFrames |
-| **FilmCraft (`filmcraft` MCP + `montaje.py`)** | **Timeline editable** para voz grabada, talking-head, B-roll (`broll.json`), ensamblaje híbrido (HyperFrames + EffectCraft + capturas), capas sueltas de SFX y subtítulos (`assets/subtitulos.json`) | `edit/<ep>.fcproj` → `tools/export-timeline.ps1` (solo al pedir exportar) |
+**Dirección** (en `brief.md`, antes de pensar ningún plano):
+- **Tono:** `sobrio` (empresarial, puro), `expresivo` (psicodélico, poco empresarial) o `demo pura` (lo que hace la aplicación, sin adorno). En los tres valen los *bans* del piso Anti-Slop; en `expresivo`, el color y la textura los marcan las fichas.
+- **2 o 3 fichas de referencia** de `references/**/*_planos.md`. Un estilo sin ficha se documenta antes, plano por plano.
+- **Lo que no se puede perder:** la información y los momentos que tienen que salir.
+
+**Lista de planos** (en `boards/storyboard.md`), una fila por plano:
+
+| # | Segundos | Qué muestra | Tipo de plano | Animación | Ficha y plano | Herramienta |
+| :- | :-- | :-- | :-- | :-- | :-- | :-- |
 
 ---
 
 ## Etapas en Agency Video Suite
 
-| Etapa común | En esta suite (HyperFrames · EffectCraft · FilmCraft) |
-| :-- | :-- |
-| 1. Setup y fuentes | `tools/new-episode.ps1 -Name <ep> -Duration <s_totales>`. Leer `PIEZAS.md`, `references/INDEX.json` (para elegir referentes reales por categoría/slug), `agency-animation-patterns.md` y revisar licencias (`sources.txt`) y coordenadas reales de todo asset del cliente antes de diseñar. En v2/rediseños, llenar **Base medida vs. Meta** en `brief.md`. |
-| 2. Historia | Método SCRIPT (`script-brief` → `script-hooks` → `script-structure` → `script-retention` → `script-proof` con `humanizer` + `facts.md`) y `boards/storyboard.md` indicando el **nivel visual (1, 2 o 3)**, el **motor por plano** (HyperFrames / EffectCraft / captura), los **IDs de patrón (`M*`, `U*`, `C*`)**, el **trabajo de cada visual** (*One Job Rule*) y el **objeto firma**. |
-| 2b. Boceto animado | Las escenas con cajas grises, el texto real y los tiempos reales, sin acabado: `tools/render-episode.ps1 -Name <ep> -Quality draft -SkipCues`, guardado como `exports/boceto-v1.mp4`. El Estándar v3 no se le exige: solo se juzgan historia y ritmo. |
-| 3. Lámina | Un cuadro clave por beat renderizado desde la herramienta real (HyperFrames, EffectCraft o FigCraft → `boards/lamina.jpg`) — **aprobación obligatoria** antes de animar todo. |
-| 4. Borrador | HyperFrames: `tools/render-episode.ps1 -Name <ep> -Quality draft -SkipCues -Fps 60 -Width <W> -Height <H>` → `exports/borrador-<ep>.mp4` (mudo). EffectCraft/FilmCraft: render ligero del tramo/comp. En iteraciones, **preview solo del tramo tocado** (`3–5 s`). Correr `python ..\_shared\tools\tempo.py exports\borrador-<ep>.mp4 --tail 1.2` y revisar contra **Estándar v3** + **Drop-off check**. |
-| 5–7. Sonido y montaje | **Solo HyperFrames sin voz:** escribir `motion/cues.json` tras aprobar el borrador (`sfx-find.mjs --free`, sin lechos en bucle). **Con voz, talking-head, B-roll, EffectCraft o pedido de timeline editable:** `voice-clean.py` + `montaje.py` en **FilmCraft** (`tools/open-suite.ps1 -Only FilmCraft`, capas sueltas de sonido y `assets/subtitulos.json` obligatorio). |
-| 8–9. Ajustes y QA | En HyperFrames: `node ..\_shared\tools\hf-check.mjs episodes\<ep>\motion` sin errores críticos. En todos los motores: verificar `freezedetect`, `blackdetect`, **estancamiento visual > 3 s**, zona segura inferior `20 %` en 9:16, cola `≤ 0.5 s` y lectura móvil. |
-| 10. Export | Solo cuando el usuario pida exportar: `tools/render-episode.ps1 -Name <ep> -Quality delivery -Fps 60 -Width <W> -Height <H>` (HyperFrames) o `tools/export-timeline.ps1 -EpisodeDir episodes\<ep>` (FilmCraft) → master `-14 LUFS / ≤ -1.5 dBTP` + `qa/report.json` + auditoría ciega `video-jury`. |
+Las aprobaciones son las del flujo común. El bloque `1 Historia` de sus sesiones es aquí `1 Dirección`.
+
+| Etapa aquí | Etapa común | Qué se hace y qué se entrega |
+| :-- | :-- | :-- |
+| 1. Dirección | 1 y 2 | `tools/new-episode.ps1 -Name <ep> -Duration <s_totales>`. Leer `PIEZAS.md`, `references/INDEX.json`, `agency-animation-patterns.md` y las fichas. Revisar licencias (`sources.txt`) y coordenadas reales de todo material del cliente. Llenar tono, fichas y lo que no se puede perder. En v2 o rediseños, además, **Base medida vs. Meta**. |
+| 2. Lista de planos | 2 | `boards/storyboard.md` con la tabla de arriba, los **IDs de patrón (`M*`, `U*`, `C*`)**, el **trabajo de cada visual** (*One Job Rule*) y el **objeto firma**. Con voz: `script.md` por SCRIPT (`script-brief` → `script-hooks` → `script-structure` → `script-retention` → `script-proof`). |
+| 3. Boceto animado | 2b | El video entero con formas simples, el texto real, las cámaras y los tiempos reales → `exports/boceto-v1.mp4` (`tools/render-episode.ps1 -Name <ep> -Quality draft -SkipCues`). El Estándar v3 no se le exige: solo se juzgan planos y ritmo. |
+| 4. Lámina | 3 | `boards/lamina.jpg`: un cuadro clave por plano, con el acabado final y renderizado desde la herramienta que llevará ese plano. |
+| 5. Animación por secuencias | 4 | `exports/borrador-<ep>.mp4`, mudo, a `60 fps`. Al corregir, preview solo del tramo tocado (`3–5 s`). Una sola lista de cambios por versión. |
+| 6. Montaje en FilmCraft | 5 | Borrador aprobado y limpio en `edit/<ep>.fcproj` (`montaje.py`), con **cada plano en su clip**. `montaje.py` pone el render como un solo clip: se corta en los tiempos de la lista de planos. El usuario ajusta, guarda y avisa. |
+| 7. Sonido, voz y subtítulos | 6 a 8 | Capas en clips sueltos (`sfx_mix.py` + `montaje.py`). La voz, si hay, va la última (`voice-clean.py`), con `assets/subtitulos.json`. `motion/cues.json` queda para una pieza que el usuario pida sin timeline. |
+| 8. Render final y export | 9 y 10 | El render definitivo sustituye al borrador con el mismo nombre. Exportar solo cuando el usuario lo pida: `tools/export-timeline.ps1 -EpisodeDir episodes\<ep>` → `-14 LUFS / ≤ -1.5 dBTP`, `qa/report.json` y auditoría ciega `video-jury`. |
+
+**Antes de enseñar un borrador:**
+- Cada plano puesto al lado de su ficha, y «lo que no se puede perder» repasado punto por punto.
+- `node ..\_shared\tools\hf-check.mjs episodes\<ep>\motion` sin errores críticos (planos HyperFrames).
+- `python ..\_shared\tools\tempo.py exports\borrador-<ep>.mp4 --tail 1.2`, contra el **Estándar v3** y el *Drop-off check*.
+- Sin congelados (`freezedetect`), negros (`blackdetect`) ni **estancamiento visual > 3 s**; zona segura inferior del `20 %` en 9:16; cola `≤ 0.5 s`; lectura en móvil.
+
+---
+
+## Qué herramienta lleva cada plano
+
+Se decide en la lista de planos. **Cero Higgsfield.**
+
+| El plano necesita | Herramienta | Entrega |
+| :-- | :-- | :-- |
+| Mapa que aparece y se abre, interfaz real, demos HTML, datos, texto exacto, tipografía cinética | **HyperFrames** (`motion-kit` v4 + `catalog`) | `motion/` → MP4 a `60 fps`, o capa suelta para EffectCraft |
+| Transiciones, cartas, elementos que viajan en curva, cámara 3D, luz, *motion blur* y composición final | **EffectCraft** (`effectcraft` MCP / `.ectemplate`) | `edit/<ep>.ecproj` → MP4, ProRes o PNG alfa |
+| Un objeto 3D de verdad (teléfono, producto con volumen) | **Blender** (`blender` MCP; se abre aparte y se conecta en *View3D > Sidebar > MCP for Blender*) | Render del plano con alfa, para componer en EffectCraft |
+| Cortes, orden, ritmo, sonido, voz y subtítulos | **FilmCraft** (`filmcraft` MCP + `montaje.py`) | `edit/<ep>.fcproj` |
+| Diseño estático y miniaturas | **FigCraft** (`figcraft` MCP) | Imagen |
+
+HyperFrames se usa siempre que resuelva bien el plano, pero el acabado no se queda ahí: un plano protagonista se compone en EffectCraft.
+
+**Sin probar todavía:** agency no tiene ningún plano hecho en EffectCraft ni en Blender, ni ha pasado una capa de HyperFrames con transparencia a EffectCraft. El primer episodio que lo necesite lo prueba con un solo plano antes de dar por buena la lista.
+
+**Lo que ajusta el usuario:** en FilmCraft, cortar, mover, alargar o quitar un plano y el sonido, y sus cortes mandan. Lo que pasa dentro de un plano (movimiento, cámara, color, texto) se pide con palabras, con plano y segundo.
 
 ---
 
@@ -50,13 +82,33 @@ Los tres motores son **de primera clase** en `agency-video-suite` (más **FigCra
 - **Reglas cinematográficas (`cinetic` — ver `agency-animation-patterns.md` §5):** aplicar el **test de desnudez** (ocultar titular y cursor; nunca repetir 3–4 beats seguidos con el mismo split izq/der), **un solo lugar de lectura** (nunca cruzar dos titulares con blur encima), **relojes separados**, **cambios de escala reales** y **música/beat antes de cerrar imagen** en *launch films*.
 - **1 movimiento protagonista por golpe + reglas antes que efectos:** evita disparar cámara, pill, toast y texto compitiendo en el mismo segundo. Si un borrador se ve plano o sobrecargado, añade restricciones y corrige encuadre/ritmo; nunca apiles efectos decorativos.
 - **Primero catálogo y piezas antes de escribir desde cero:** antes de codificar un componente UI, dispositivo, gráfica o transición nueva, consulta [`PIEZAS.md`](PIEZAS.md) (incluye `motion-kit` v4, catálogo local de HyperFrames `catalog` con `452` moves, plantillas `.ectemplate` de EffectCraft y librerías MIT locales).
-- **Nivel 3 (*hero* / compositing avanzado):** cuando el brief exige cámara 3D real, motion blur físico, iluminación compleja o compositing de pantalla de alto acabado, pásalo a **EffectCraft** (MCP `9877` / `.ectemplate`) — y reserva Blender solo si un proyecto comercial exige un modelo 3D físico fuera del alcance de EffectCraft o `vfx-iphone-device`. **No intentes simular 3D físico con `div` planos.**
+- **Nivel 3 (*hero* / compositing avanzado):** cámara 3D, *motion blur* físico, iluminación o composición de pantalla van en **EffectCraft** (MCP `9877` / `.ectemplate`); un objeto 3D de verdad va en **Blender**. **No intentes simular 3D físico con `div` planos.**
 - **Prueba visual de `5 s` en estilos nuevos y preview parcial en ajustes:** antes de animar 20–45 s de un estilo nuevo, renderiza ~`5 s` reales; al corregir un tramo en borrador, muestra primero solo el tramo tocado.
 
 **Identidad y honestidad**
 - **Un solo lugar para tokens:** colores, fuentes y radios viven en `.k { ... }` de `episodes/<ep>/motion/assets/kit.css`. Las escenas usan `var(--k-*)`.
 - **Respetar invariantes del cliente/producto:** nunca inventar descargas, badges de tiendas, ratings, clientes ni métricas. Cifras de prueba siempre rotuladas (`DEMO · ...`).
 - **Auditar licencias y geografía antes del storyboard:** revisar `sources.txt` de fotos y coordenadas reales de mapas (no asumir que un asset viejo en el repo tiene licencia o ubicación correcta).
+
+---
+
+## Reel de fotos recortadas (9:16)
+
+Para una idea que se cuenta con objetos reales y palabras grandes. Técnicas tomadas de [claude-cinematic-reels](https://github.com/ClaudeWorkflows/claude-cinematic-reels) (MIT), sin su motor: se hace en HyperFrames y sigue las etapas de siempre.
+
+**Las 5 reglas, escena por escena:**
+1. **Cada línea tiene su escena:** la imagen cambia cuando cambia la idea, y dos escenas no se parecen.
+2. **Un color dominante por escena** (`--k-ground` en esa escena), siempre uno de los 3 fijos del reel.
+3. **Fotos reales recortadas**, con licencia anotada en `sources.csv`. Sin íconos, emojis, gente de banco de imágenes ni logos ajenos.
+4. **Profundidad:** palabra gigante detrás (`.am-huge`), objeto delante, luz que cruza el objeto despacio.
+5. **Tiempo:** ninguna palabra aparece antes de decirse y cada objeto aterriza en la palabra que le toca.
+
+**Cómo se arma:**
+- Unas 5 líneas de menos de 12 palabras, 20–30 s. La primera hace que la persona se reconozca; la última pide una sola acción.
+- Recorte: `python tools\recorte.py episodes\<ep> foto.jpg ...` y revisar `qa/recortes.jpg` antes de maquetar. Los objetos blancos sobre fondo blanco suelen perder borde: cambia de foto.
+- Tiempos: en borrador, estimados; con la voz grabada, `..\_shared\tools\transcribe.ps1 -AudioPath <voz> -Language es -Text <guion.txt> -Out <words.json>` y se copian los `start` a la escena (sin `fetch` en render).
+- Cada escena: `.am-stage`, capas `.am-layer[data-z]` de atrás hacia delante (`-0.3` la palabra, `0.1` el objeto) y `AM.sceneCamera`, `AM.landOn`, `AM.sayWords`, `AM.cutoutLight` (ver [PIEZAS.md](PIEZAS.md)). En la primera escena la palabra gigante ya está en pantalla en el segundo 0 (sin `sayWords`): ese cuadro es la miniatura. Los avisos `container_overflow` de `.am-layer` son normales: la cámara escala las capas más allá del cuadro.
+- Antes de mostrar: nada tapa una palabra que deba leerse, nada toca el borde a menos de 60 px, ninguna pantalla casi vacía más de 0,5 s, ninguna escena quieta más de 2 s.
 
 ---
 
@@ -74,7 +126,7 @@ powershell -ExecutionPolicy Bypass -File tools\new-episode.ps1 -Name ep01-slug -
 # 3. Buscar SFX libres (CC0 / generated)
 node ..\_shared\tools\sfx-find.mjs click --free --max-dur 0.6
 
-# 4. Inyectar cues y validar HTML/GSAP/zonas seguras
+# 4. Validar HTML/GSAP/zonas seguras (los cues solo si la pieza va sin timeline)
 node ..\_shared\tools\sfx-cues.mjs episodes\ep01-slug\motion
 node ..\_shared\tools\hf-check.mjs episodes\ep01-slug\motion
 
@@ -82,7 +134,7 @@ node ..\_shared\tools\hf-check.mjs episodes\ep01-slug\motion
 powershell -ExecutionPolicy Bypass -File tools\render-episode.ps1 -Name ep01-slug -Quality draft -SkipCues -Fps 60 -Width 1920 -Height 1080
 python ..\_shared\tools\tempo.py episodes\ep01-slug\exports\borrador-ep01-slug.mp4 --tail 1.2
 
-# 6. Export final HyperFrames (solo cuando el usuario lo pida)
+# 6. Export final de una pieza sin timeline (solo cuando el usuario lo pida)
 powershell -ExecutionPolicy Bypass -File tools\render-episode.ps1 -Name ep01-slug -Quality delivery -Fps 60 -Width 1920 -Height 1080
 
 # 7. Buscar bloques/componentes ya hechos en el catálogo local de HyperFrames (query en inglés)
@@ -91,7 +143,7 @@ node ..\_shared\skills\hyperframes\scripts\plugin-cli.mjs catalog --query "befor
 # 8. Abrir ArtCraft en vivo con control MCP (EffectCraft 9877, FilmCraft 9878, FigCraft 9879)
 powershell -ExecutionPolicy Bypass -File tools\open-suite.ps1
 
-# 9. Montaje editable en FilmCraft y export final desde timeline (cuando haya voz, B-roll o híbrido)
+# 9. Montaje editable en FilmCraft y export final desde el timeline
 python ..\_shared\tools\montaje.py episodes\ep01-slug
 powershell -ExecutionPolicy Bypass -File tools\export-timeline.ps1 -EpisodeDir episodes\ep01-slug
 ```

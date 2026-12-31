@@ -18,7 +18,7 @@ Las escenas se escriben como HTML + CSS + GSAP en `episodes/<ep>/motion/` y se r
 | `python ..\_shared\tools\tempo.py <mp4> --tail 1.2` | Mide `%` de área visual cambiando cada `200 ms` (adaptado de `Leonxlnx/cinetic`, MIT) y detecta tramos dormidos que `freezedetect` no atrapa. |
 | `node ..\_shared\tools\sfx-catalog.mjs` | Reconstruye `_shared/assets/sfx/catalog.json` tras añadir SFX nuevos. |
 
-### 2. ArtCraft en vivo y CLI (`EffectCraft`, `FilmCraft`, `FigCraft` — SIN Blender)
+### 2. ArtCraft en vivo y CLI (`EffectCraft`, `FilmCraft`, `FigCraft`)
 
 Usables solas o combinadas con HyperFrames en cualquier episodio. Lánzalas siempre con `tools/open-suite.ps1` para activar el control MCP:
 
@@ -32,6 +32,9 @@ Lanzador rápido (abre las 3 o usa `-Only FilmCraft` / `-Only EffectCraft`):
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\open-suite.ps1
 ```
+
+### 3. Blender (`blender` MCP, `uvx mcp-for-blender`)
+Solo para objetos 3D de verdad. `open-suite.ps1` no lo abre aquí: se abre aparte y se conecta en *View3D > Sidebar > MCP for Blender*.
 
 ## Paridad Claude Code y Antigravity
 

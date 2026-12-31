@@ -436,3 +436,59 @@
   overflow: hidden;
   background: var(--k-paper, #f4f3f0);
 }
+
+.am-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.am-cutout {
+  position: absolute;
+  --am-cutout-shadow: drop-shadow(-24px 34px 40px rgba(0, 0, 0, 0.42));
+}
+.am-cutout > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: var(--am-cutout-shadow);
+}
+.am-cutout--mono > img {
+  filter: grayscale(1) contrast(1.15) var(--am-cutout-shadow);
+}
+.am-cutout__light {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: linear-gradient(112deg, transparent 38%, rgba(255, 255, 255, 0.7) 50%, transparent 62%);
+  background-size: 300% 100%;
+  background-position: 100% 0%;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  mix-blend-mode: soft-light;
+}
+
+.am-huge,
+.am-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  text-align: center;
+  white-space: nowrap;
+  font-family: var(--k-font-display, sans-serif);
+  line-height: 1;
+}
+.am-huge {
+  font-size: 380px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+.am-line {
+  font-size: 84px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.am-huge > span,
+.am-line > span {
+  display: inline-block;
+}
